@@ -9,6 +9,38 @@ This repository contains the free, open-source Windows and Linux edition of note
 - On **macOS**, download the app for free and purchase Pro in the app to unlock advanced features. [Explore notePad++++ for Mac](https://notepad-plus-plus-mac.com/en/) · **[Download on the Mac App Store](https://apps.apple.com/us/app/notepad-code-markdown/id6759166160?mt=12)**
 - On **Windows and Linux**, you can build the free edition from source. Installer links will appear here when available. [Build instructions](#development)
 
+**Mac App Store rating snapshot** · 4.8 out of 5 from 611 ratings
+
+![macOS rating screenshot showing 4.8 out of 5 from 611 ratings](docs/screenshots/macos-rating.png)
+
+## Feature highlights
+
+These screenshots show notePad++++ on macOS.
+
+### Tabs and syntax highlighting
+
+Keep related files open in tabs and read highlighted JSON beside its structure tree.
+
+![notePad++++ on macOS showing tabs, highlighted JSON, and a JSON tree](docs/screenshots/macos-tabs.webp)
+
+### Column editing
+
+Select a rectangular block to change the same part of several aligned lines at once.
+
+![Column selection highlighting the same prefix across five lines in notePad++++ on macOS](docs/screenshots/macos-column-editing.webp)
+
+### Folder search
+
+Search across the files in a workspace and open a match to see it in context.
+
+![Workspace search for customer IDs in sample log files in notePad++++ on macOS](docs/screenshots/macos-folder-search.webp)
+
+### Live Markdown preview
+
+Write Markdown beside a live preview of your headings, checklists, tables, and code.
+
+![Markdown source beside the rendered checklist and table in notePad++++ on macOS](docs/screenshots/macos-markdown-preview.webp)
+
 ## Features
 
 Open up to 100 tabs. When you quit, the editor keeps unsaved new documents and changes to existing files so you can pick up where you left off. If it fails to save the drafts, it shows a warning and keeps the window open.

@@ -9,6 +9,38 @@
 - **macOS** 免费下载，可在应用内购买 Pro。[了解 notePad++++ Mac 版](https://notepad-plus-plus-mac.com) · **[从 Mac App Store 下载](https://apps.apple.com/us/app/notepad-code-markdown/id6759166160?mt=12)**
 - **Windows 和 Linux** 目前可以从源码构建。安装包发布后会在这里提供下载。[构建说明](#开发)
 
+**macOS 评分截图** · 4.8 / 5，611 个评分
+
+![macOS 评分截图显示 611 个评分，平均 4.8 分，满分 5 分](docs/screenshots/macos-rating.png)
+
+## 功能截图
+
+以下截图来自 notePad++++ 的 macOS 版。
+
+### 多标签与语法高亮
+
+把相关文件放在多个标签里，编辑器左侧显示带语法高亮的 JSON，右侧展示结构树。
+
+![notePad++++ macOS 版中的文件标签、JSON 语法高亮和结构树](docs/screenshots/macos-tabs.webp)
+
+### 列编辑
+
+选中矩形区域，一次修改多行中对齐的文字。
+
+![notePad++++ macOS 版通过列选择同时选中五行相同的前缀](docs/screenshots/macos-column-editing.webp)
+
+### 文件夹搜索
+
+在整个工作区里搜索内容，打开任意匹配结果查看上下文。
+
+![notePad++++ macOS 版在工作区中搜索示例日志里的客户编号](docs/screenshots/macos-folder-search.webp)
+
+### Markdown 实时预览
+
+一边编写 Markdown，一边预览标题、任务清单、表格和代码块。
+
+![notePad++++ macOS 版将 Markdown 源码与渲染后的清单和表格并排显示](docs/screenshots/macos-markdown-preview.webp)
+
 ## 功能
 
 最多可打开 100 个标签。退出时会保留未保存的新文档和现有文件里的修改，下次打开后可继续编辑。暂存失败时，编辑器会提示并保留窗口。
