@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/vnd.notepadpppp.script+json">
+    <comment>notePad++++ script package</comment>
+    <sub-class-of type="application/json"/>
+    <glob pattern="*.nppscript"/>
+  </mime-type>
+  <mime-type type="text/x-jsonc">
+    <comment>JSON with comments</comment>
+    <sub-class-of type="application/json"/>
+    <glob pattern="*.jsonc"/>
+  </mime-type>
+  <mime-type type="text/x-json5">
+    <comment>JSON5 document</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.json5"/>
+  </mime-type>
+  <mime-type type="text/x-mdx">
+    <comment>MDX document</comment>
+    <sub-class-of type="text/markdown"/>
+    <glob pattern="*.mdx"/>
+  </mime-type>
+</mime-info>

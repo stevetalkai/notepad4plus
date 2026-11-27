@@ -1,0 +1,30 @@
+{
+  "locale": "sv",
+  "monacoVersion": "0.54.0",
+  "origin": "project-translation",
+  "modules": 172,
+  "positions": 2033,
+  "uniqueModuleKeys": 1986,
+  "missingPositions": 0,
+  "protectedSyntaxErrors": 0,
+  "keysSha256": "62c60e49fd1c000402eba046296308a31095d175ccd95deca4a854f39f7ac0ff",
+  "englishMessagesSha256": "34ad485d1f31320f19f0f341d55d7ee293f42bd2089c49578ce6983c31bd8052",
+  "translationSourceSha256": "f0391cb79ea075e4fa529bc0cd1736a5a059bd136723ea7438541940a762a369",
+  "translatedContentSha256": "793f4dfba9062a1964e21ddadbd49e282230e793f64b22e9a6c1b6205c3061b8",
+  "resourceSha256": "bd7391871d7ce4d54d478a2a200625e0ae4d53e39a88f1ef53632e33a1cff214",
+  "resourceBytes": 115268,
+  "semanticReview": {
+    "status": "project-draft-not-native-reviewed",
+    "nativeSpeakerReviewed": false,
+    "generatedBy": "Codex development agents",
+    "checked": "All module/key identities and protected syntax; sampled command, clipboard, comparison, read-only and setting meanings"
+  },
+  "source": "sv.translations.json",
+  "license": {
+    "name": "MIT",
+    "notice": "sv.LICENSE.txt",
+    "sha256": "33e4ff1a06ef62ba21788ea162564ee8165269a24a9ce6ef301837447eab0ac6",
+    "documentation": "sv.sources.md",
+    "url": "https://github.com/microsoft/monaco-editor/blob/main/LICENSE.txt"
+  }
+}

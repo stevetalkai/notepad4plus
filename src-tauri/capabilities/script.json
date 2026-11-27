@@ -1,0 +1,12 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "script",
+  "description": "独立脚本窗口只能接收自己的界面状态、提交指定脚本操作；所有文件、正文、执行和剪贴板工作由主窗口处理。",
+  "windows": ["script"],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "allow-read-script-window-state",
+    "allow-send-script-window-action"
+  ]
+}

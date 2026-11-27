@@ -1,0 +1,21 @@
+.script-package-import-dialog.app-dialog { width: min(470px, calc(100vw - 48px)); min-width: 0; max-width: none;
+  padding: 0; border-radius: var(--radius-xl); overflow: hidden; }
+.script-package-import-dialog form { display: flex; flex-direction: column; max-height: calc(100vh - 48px); }
+.script-package-heading { display: flex; align-items: center; gap: 12px; padding: 14px 22px;
+  border-bottom: 1px solid var(--hairline); background: var(--toolbar); flex-shrink: 0; }
+.script-package-heading > svg { color: var(--file); flex-shrink: 0; }
+.script-package-heading h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.script-package-body { display: flex; flex-direction: column; gap: 12px; padding: 16px 22px; overflow-y: auto; min-height: 0; }
+.script-package-details p { margin: 0 0 4px; font-size: 12px; line-height: 1.5; white-space: pre-wrap;
+  overflow-wrap: anywhere; user-select: text; }
+.script-package-details p:last-child { margin-bottom: 0; }
+.script-package-source-preview { box-sizing: border-box; width: 420px; max-width: 100%; height: 180px; min-height: 180px;
+  flex-shrink: 0; resize: none; overflow: auto; padding: 10px; color: var(--text); background: var(--canvas);
+  border: 1px solid var(--hairline); border-radius: var(--radius-md); font: 11px/1.5 "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+.script-package-error, .script-package-progress { margin: 0; font-size: 12px; overflow-wrap: anywhere; }
+.script-package-error { color: #d34d51; }
+.script-package-progress { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+.script-package-import-dialog .dialog-actions { flex-shrink: 0; margin: 0; padding: 12px 22px;
+  border-top: 1px solid var(--hairline); background: var(--toolbar); }
+.script-package-menu .script-future-menu-content button:not(:disabled) { opacity: 1; }
+.script-package-menu > summary[aria-disabled="true"] { opacity: .4; cursor: default; }

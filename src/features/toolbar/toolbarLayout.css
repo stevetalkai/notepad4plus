@@ -1,0 +1,7 @@
+.toolbar > * { flex-shrink: 0; }
+.toolbar[data-density="compact"] button[data-command]:not([data-command="open"], [data-command="save"], [data-command="new"], [data-command="find"]) > span:not(.pack-icon),
+.toolbar[data-density="icons"] button[data-command] > span:not(.pack-icon) { display: none; }
+.toolbar:not([data-density="regular"]) button[data-command] { padding-inline: 5px; }
+.toolbar-separator { width: 1px; height: 18px; margin: 0 6px; background: var(--hairline); opacity: .85; }
+.toolbar-open-file { display: inline-flex; align-items: center; gap: 2px; }
+.toolbar .app-popover > .popover-content { max-width: calc(100vw - 24px); }

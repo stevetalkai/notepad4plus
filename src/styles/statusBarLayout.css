@@ -1,0 +1,25 @@
+.status-bar { height: auto; min-height: 25px; flex-wrap: wrap; row-gap: 5px; padding-top: 4px; padding-bottom: 4px; }
+.status-bar > * { flex-shrink: 0; }
+/* The path and selection share one flex item. Its wrapping width must not
+   depend on the selection, or Monaco can lose a drag when the footer resizes. */
+.status-file-selection { display: flex; align-items: center; gap: 6px; flex: 1 1 12em; min-width: 0; font-variant-numeric: tabular-nums; }
+.status-file-selection > .status-message-history { flex: 1 1 0; min-width: 26px; }
+.status-file-selection > .status-path { max-width: none; }
+.status-selection-count { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.status-size-sample { visibility: hidden; user-select: none; }
+.status-cursor-position { display: inline-grid; font-variant-numeric: tabular-nums; }
+.status-cursor-position > span { grid-area: 1 / 1; }
+.status-bar .status-message-trigger > span { min-width: 0; flex: 1; }
+.status-bar .app-popover .popover-content { max-width: calc(100vw - 24px); }
+@media (max-width: 1200px) {
+  .status-bar { column-gap: 2px; padding-inline: 7px; }
+  .status-bar > span:not(:first-child):not(.status-path) { padding-inline: 2px; }
+  .status-bar > .app-popover > summary, .status-bar .status-toggle { padding-inline: 3px; }
+}
+.status-bar svg.lucide { color: color-mix(in srgb, var(--muted) 85%, transparent); }
+.status-bar button:not(:disabled):hover svg.lucide, .status-bar summary:hover svg.lucide { color: var(--text); }
+.status-bar svg.lucide-bookmark { color: var(--icon-amber); stroke: var(--icon-amber); }
+.status-bar button:not(:disabled):hover svg.lucide-bookmark { color: var(--icon-amber); stroke: var(--icon-amber); }
+.status-bar .status-message-trigger > svg.lucide-history { color: var(--icon-teal); opacity: .85; }
+.status-bar .status-message-trigger:hover > svg.lucide-history { color: var(--icon-teal); opacity: 1; }
+.tab-context-menu, .workspace-node-menu { max-height: calc(100vh - 24px); overflow-y: auto; }

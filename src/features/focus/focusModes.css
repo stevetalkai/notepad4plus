@@ -1,0 +1,41 @@
+.display-mode-button { display: flex; align-items: center; gap: 4px; height: 30px; padding: 0 8px; border: 1px solid var(--hairline); border-radius: 8px; color: var(--text); background: var(--control-surface); box-shadow: var(--control-shadow); font-size: 11px; font-weight: 550; white-space: nowrap; }
+.display-mode-button .pack-icon { color: var(--edit); }
+.display-mode-button:not(:disabled):hover .pack-icon > svg { transform: scale(1.06); }
+.display-mode-menu[open] .display-mode-button, .display-mode-menu.is-active .display-mode-button { border-color: color-mix(in srgb, var(--edit) 42%, var(--border)); background: color-mix(in srgb, var(--edit) 14%, var(--toolbar)); }
+.display-mode-menu[open] > .popover-content { top: 35px; left: 0; width: 236px; padding: 0; }
+.display-mode-heading { margin: 0; padding: 12px 14px 0; font-size: 12px; font-weight: 600; }
+.display-mode-divider { height: 1px; background: var(--hairline); margin: 7px 0; }
+.display-mode-options { display: flex; flex-direction: column; gap: 2px; padding: 0 6px 6px; }
+.display-mode-options .display-mode-option { --mode-color: var(--muted); min-height: 36px; gap: 10px; padding: 5px 8px; border-radius: var(--radius-md); color: var(--text); font-size: 12px; }
+.display-mode-option[data-display-mode="zen"] { --mode-color: rgb(46, 158, 107); }
+.display-mode-option[data-display-mode="minimal"] { --mode-color: rgb(140, 89, 242); }
+.display-mode-options .display-mode-option[aria-checked="true"] { color: var(--text); background: color-mix(in srgb, var(--mode-color) 9%, transparent); font-weight: 550; }
+.display-mode-option-icon { display: flex; width: 26px; height: 26px; flex: 0 0 auto; align-items: center; justify-content: center; border-radius: var(--radius-sm); color: var(--mode-color); background: color-mix(in srgb, var(--mode-color) 12%, transparent); }
+.display-mode-option[aria-checked="true"] .display-mode-option-icon { background: color-mix(in srgb, var(--mode-color) 18%, transparent); }
+.display-mode-check { margin-left: auto; color: var(--mode-color); }
+.focus-controls { position: fixed; top: 14px; right: 16px; z-index: 50; }
+.zen-mode-exit { width: 32px; height: 32px; padding: 0; border: 1px solid var(--hairline); border-radius: var(--radius-md); color: var(--text); background: color-mix(in srgb, var(--dialog) 90%, transparent); backdrop-filter: blur(12px); opacity: .45; transition: opacity var(--dur-fast) ease, box-shadow var(--dur-fast) ease; }
+.zen-mode-exit:hover, .zen-mode-exit:focus-visible { opacity: 1; box-shadow: var(--popover-shadow); }
+.minimal-mode-controls { display: flex; align-items: center; gap: 9px; padding: 7px 10px; border-radius: 10px; color: var(--text); background: color-mix(in srgb, var(--dialog) 90%, transparent); backdrop-filter: blur(18px); box-shadow: inset 0 0 0 1px var(--hairline), var(--popover-shadow); }
+.focus-control-divider { width: 1px; height: 20px; margin: 0 2px; background: var(--hairline); flex: 0 0 auto; }
+.focus-icon-button { width: 26px; height: 26px; padding: 0; border: 0; border-radius: var(--radius-sm); color: inherit; background: transparent; }
+.focus-icon-button:disabled { opacity: .4; }
+.minimal-font-size { width: 28px; text-align: center; font: 600 12px "SF Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+.focus-color-trigger { display: flex; align-items: center; justify-content: center; gap: 2px; width: 34px; height: 26px; border-radius: var(--radius-sm); }
+.focus-control-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.focus-background-swatch { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--hairline); box-shadow: 0 1px 2px #0002; }
+.focus-text-swatch { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border: 1px solid var(--hairline); border-radius: 5px; font: 700 13px Georgia, serif; background: var(--canvas); }
+.focus-color-menu[open] > .popover-content { top: 34px; right: 0; width: 236px; padding: 12px; max-height: min(400px, calc(100vh - 72px)); }
+.focus-color-heading { margin: 0 0 8px; font-size: 12px; font-weight: 600; }
+.focus-color-presets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.focus-color-presets .focus-color-preset { position: relative; display: flex; align-items: center; justify-content: center; height: 30px; padding: 3px; border: 1px solid transparent; border-radius: var(--radius-sm); }
+.focus-color-preset[aria-pressed="true"] { border-color: var(--focus); background: var(--pressed); }
+.focus-color-check { position: absolute; color: var(--text); }
+.focus-custom-color { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 0; font-size: 11px; }
+.focus-custom-color input[type="color"] { width: 30px; height: 26px; flex: 0 0 auto; padding: 1px; border: 1px solid var(--border); border-radius: 5px; background: var(--canvas); cursor: pointer; }
+.focus-hex-label { display: block; margin-bottom: 4px; font-size: 11px; }
+.focus-hex-input { width: 100%; height: 28px; padding: 4px 7px; border: 1px solid var(--border); border-radius: 5px; color: var(--text); background: var(--canvas); font: 12px "SF Mono", Menlo, Consolas, monospace; }
+.focus-hex-input:focus { outline: none; border-color: var(--focus); box-shadow: 0 0 0 2px var(--ring); }
+.focus-hex-input[aria-invalid="true"] { border-color: var(--script); }
+.focus-color-feedback { margin: 4px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; white-space: normal; }
+.focus-color-feedback.is-invalid { color: var(--script); }

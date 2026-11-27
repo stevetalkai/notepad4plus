@@ -1,0 +1,25 @@
+.app-shell[data-focus-mode]:not([data-focus-mode="normal"]) > .workspace-sidebar,
+.app-shell[data-focus-mode]:not([data-focus-mode="normal"]) > .main-area > .toolbar,
+.app-shell[data-focus-mode]:not([data-focus-mode="normal"]) > .main-area > .tab-bar,
+.app-shell[data-focus-mode]:not([data-focus-mode="normal"]) > .main-area > .status-bar { display: none; }
+.app-shell[data-focus-mode="minimal"] .document-content,
+.app-shell[data-focus-mode="minimal"] .document-content .editor-host,
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor,
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor .margin,
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor-background { background-color: var(--minimal-editor-background) !important; }
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor .view-line span { color: var(--minimal-editor-text) !important; }
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor .cursor { background-color: var(--minimal-editor-text) !important; }
+/* An opaque dark-theme current line would hide the minimal ink on paper. */
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor .current-line,
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor .current-line-margin {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  border-color: color-mix(in srgb, var(--minimal-editor-text) 12%, transparent) !important;
+}
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor .line-numbers { color: var(--minimal-editor-text) !important; opacity: .55; }
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor .active-line-number { opacity: .85; }
+/* The main app preserves these decorations when its text becomes monochrome.
+   Their actual features are migrated separately; normal rendering stays intact. */
+.app-shell[data-focus-mode="minimal"] .document-content .view-line span.fullwidth-punctuation-highlight { color: #d97706 !important; }
+.app-shell[data-focus-mode="minimal"] .document-content .view-line span.notepad-eol-marker { color: rgba(71, 85, 105, .9) !important; }
+.app-shell[data-focus-mode="minimal"] .document-content .monaco-editor.vs-dark .notepad-eol-marker { color: #F8FAFC !important; }

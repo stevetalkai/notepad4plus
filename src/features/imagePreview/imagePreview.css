@@ -1,0 +1,21 @@
+/* Fixed main app.css #md-preview.preview-image-mode: centered image on a checkerboard. */
+.image-preview-row { display: flex; flex: 1 1 0%; position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.image-preview-editor-group { display: flex; position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.image-preview-editor-group[hidden] { display: none; }
+.image-preview-pane { display: flex; align-items: center; justify-content: center; position: relative; min-width: 0; min-height: 0;
+  overflow: hidden; padding: 24px; border-left: 1px solid var(--border);
+  background: linear-gradient(45deg, #00000009 25%, transparent 25%), linear-gradient(-45deg, #00000009 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #00000009 75%), linear-gradient(-45deg, transparent 75%, #00000009 75%), var(--canvas);
+  background-size: 20px 20px, 20px 20px, 20px 20px, 20px 20px, auto; background-position: 0 0, 0 10px, 10px -10px, -10px 0, 0 0; }
+.image-preview-pane img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px;
+  background: color-mix(in srgb, var(--canvas) 92%, transparent); box-shadow: 0 18px 50px #00000029; }
+.image-preview-empty { color: var(--muted); font-size: 13px; }
+.image-preview-resize-handle { position: relative; z-index: 5; flex: 0 0 12px; touch-action: none; cursor: col-resize;
+  background: linear-gradient(90deg, transparent, var(--border), transparent); }
+.image-preview-resize-handle::after { content: ''; position: absolute; top: 50%; left: 50%; width: 3px; height: 44px;
+  border-radius: 99px; background: var(--muted); opacity: .46; transform: translate(-50%, -50%); }
+.image-preview-resize-handle:hover::after, .is-image-resizing .image-preview-resize-handle::after { background: var(--focus); opacity: .8; }
+.is-image-resizing, .is-image-resizing * { cursor: col-resize !important; user-select: none !important; }
+.image-preview-close { position: absolute; z-index: 6; top: 10px; right: 10px; display: inline-flex; align-items: center; justify-content: center;
+  width: 26px; height: 26px; padding: 0; border: 1px solid var(--border); border-radius: 999px; background: var(--toolbar); color: var(--muted); }
+.image-preview-close:hover:not(:disabled) { background: var(--hover); color: var(--text); }

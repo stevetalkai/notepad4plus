@@ -1,0 +1,61 @@
+.script-report-results { flex-shrink: 0; min-height: 0; color: var(--text); background: var(--sidebar); }
+.script-report-resize { display: flex; justify-content: center; align-items: center; height: 18px; cursor: ns-resize;
+  border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); touch-action: none; }
+.script-report-resize > span { width: 38px; height: 4px; background: var(--muted); opacity: .45; border-radius: 99px; transition: width var(--dur-fast) ease, opacity var(--dur-fast) ease, background-color var(--dur-fast) ease; }
+.script-report-resize:hover > span, .script-report-resize.is-dragging > span { width: 52px; background: var(--script); opacity: 1; }
+.script-report-panel { display: flex; flex-direction: column; min-height: 0; }
+.script-report-heading { display: flex; align-items: center; gap: 10px; flex-shrink: 0; min-height: 36px;
+  padding: 5px 24px; border-bottom: 1px solid var(--hairline); background: var(--toolbar); }
+.script-report-heading h2 { margin: 0; font-size: 12px; font-weight: 600; flex-shrink: 0; }
+.script-report-heading-summary { min-width: 0; max-width: 30%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font-size: 12px; }
+.script-report-count { color: var(--script); font-size: 12px; white-space: nowrap; }
+.script-report-heading-spacer { flex: 1; }
+.script-report-view { display: flex; width: 120px; flex-shrink: 0; padding: 2px; background: var(--hover); border: 1px solid var(--hairline); border-radius: 7px; }
+.script-report-view button { flex: 1; min-width: 0; border: 0; background: transparent; font-size: 10.5px; padding: 3px 5px; border-radius: 5px; }
+.script-report-view button[aria-pressed="true"] { background: var(--canvas); color: var(--text); box-shadow: 0 1px 3px #0002; font-weight: 600; }
+.script-report-copy { border: 0; padding: 4px 10px; color: var(--script); font-size: 10.5px; font-weight: 600;
+  background: color-mix(in srgb, var(--script) 12%, transparent); border-radius: 99px; white-space: nowrap; }
+.script-report-copy:disabled { opacity: .4; }
+.script-report-select-all, .script-report-close { background: transparent; border: 0; padding: 3px 5px; border-radius: 5px; color: var(--muted); font-size: 10px; white-space: nowrap; }
+.script-report-close { width: 22px; height: 22px; flex-shrink: 0; }
+.script-report-stale, .script-report-error { flex-shrink: 0; margin: 0; padding: 5px 24px; font-size: 11px; overflow-wrap: anywhere; }
+.script-report-stale { color: var(--script); }
+.script-report-error { color: #d34d51; }
+.script-report-empty { flex: 1; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 6px;
+  padding: 16px; color: var(--muted); }
+.script-report-empty strong { font-size: 13px; font-weight: 500; }
+.script-report-empty span { font-size: 11px; }
+.script-report-list { flex: 1; min-height: 0; overflow: auto; padding: 12px 24px; display: flex; flex-direction: column; gap: 8px; }
+.script-report-summary, .script-report-diagnostic, .script-report-log-card, .script-report-clipboard-card {
+  flex-shrink: 0; background: var(--canvas); border: 1px solid var(--hairline); border-radius: var(--radius-md); padding: 10px 14px; }
+.script-report-summary h3, .script-report-log-card h3, .script-report-clipboard-card h3 { margin: 0; font-size: 12px; font-weight: 600; }
+.script-report-summary p { margin: 5px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
+.script-report-diagnostic { display: flex; align-items: flex-start; justify-content: flex-start; gap: 12px; padding-top: 8px; padding-bottom: 8px;
+  content-visibility: auto; contain-intrinsic-size: auto 72px; }
+.script-diagnostic-line { flex: 0 0 62px; color: var(--muted); font: 11px "SF Mono", Menlo, Consolas, monospace; padding-top: 2px; }
+.script-diagnostic-content { min-width: 0; flex: 1; }
+.script-diagnostic-message { display: flex; align-items: flex-start; gap: 8px; }
+.script-diagnostic-message strong { font-size: 12px; font-weight: 600; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
+.script-diagnostic-severity { flex-shrink: 0; border-radius: 20px; font-size: 10px; font-weight: 500; padding: 2px 6px;
+  color: var(--focus); background: color-mix(in srgb, var(--focus) 16%, transparent); }
+.script-diagnostic-severity.is-warning { color: var(--script); background: color-mix(in srgb, var(--script) 16%, transparent); }
+.script-diagnostic-severity.is-error { color: #d34d51; background: color-mix(in srgb, #d34d51 16%, transparent); }
+.script-diagnostic-excerpt { margin: 5px 0 0; color: var(--muted); font: 11px/1.5 "SF Mono", Menlo, Consolas, monospace;
+  white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
+.script-diagnostic-tools { display: flex; gap: 10px; align-items: center; margin-top: 5px; font-size: 10px; color: var(--muted); }
+.script-diagnostic-tools button, .script-report-log-card header button, .script-report-clipboard-card header button {
+  border: 0; background: transparent; color: var(--script); padding: 2px 4px; font-size: 10px; }
+.script-diagnostic-tools button:disabled { color: var(--muted); opacity: .5; }
+.script-report-log-card header, .script-report-clipboard-card header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.script-report-log-card h3 { display: flex; align-items: center; gap: 5px; font-size: 11px; }
+.script-report-logs p, .script-report-clipboard-card > p { margin: 0; color: var(--muted); font: 11px/1.5 "SF Mono", Menlo, Consolas, monospace;
+  white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
+.script-report-logs .is-error { color: #d34d51; }
+.script-report-logs .is-warning { color: var(--script); }
+.script-report-text { flex: 1; min-height: 0; width: 100%; resize: none; margin: 0; border: 0; padding: 8px 12px;
+  outline: 0; color: var(--text); background: var(--sidebar); font: 11px/1.6 "SF Mono", Menlo, Consolas, monospace; }
+@media (max-width: 900px) {
+  .script-report-heading { flex-wrap: wrap; padding-inline: 12px; gap: 6px; }
+  .script-report-heading-summary { display: none; }
+  .script-report-list { padding-inline: 12px; }
+}

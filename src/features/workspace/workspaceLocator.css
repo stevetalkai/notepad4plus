@@ -1,0 +1,28 @@
+.workspace-locator-dialog { width: 580px; max-width: calc(100vw - 32px); padding: 0; overflow: hidden; border-radius: var(--radius-xl); }
+.workspace-locator-heading { display: flex; align-items: center; gap: 12px; padding: 16px 16px 12px; border-top: 3px solid var(--focus); cursor: grab; }
+.workspace-locator-heading > svg { color: var(--focus); flex: 0 0 auto; }
+.workspace-locator-heading > div { flex: 1; min-width: 0; }
+.workspace-locator-heading h2 { font-size: 13.5px; margin: 0 0 3px; }
+.workspace-locator-heading p { color: var(--muted); font-size: 11px; margin: 0; }
+.workspace-locator-heading button, .workspace-locator-search button { background: transparent; border: 0; padding: 4px; border-radius: var(--radius-sm); display: flex; color: var(--muted); }
+.workspace-locator-count { background: var(--focus); color: white; font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; border-radius: 99px; padding: 3px 9px; white-space: nowrap; }
+.workspace-locator-search { margin: 0 16px 12px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--canvas); display: flex; align-items: center; padding: 6px 10px; gap: 8px; }
+.workspace-locator-search:focus-within { border-color: var(--focus); box-shadow: 0 0 0 2px var(--ring); }
+.workspace-locator-search > svg { color: var(--muted); flex: 0 0 auto; }
+.workspace-locator-search input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--text); outline: none; padding: 3px 0; font-size: 13px; }
+.workspace-locator-results { overflow: auto; border-block: 1px solid var(--hairline); }
+.workspace-locator-content { position: relative; }
+.workspace-locator-content > button { position: absolute; height: 44px; width: calc(100% - 16px); left: 8px; display: flex; align-items: center; justify-content: flex-start; gap: 10px; text-align: left; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--text); padding: 5px 10px; }
+.workspace-locator-content > button[aria-selected="true"] { background: var(--pressed); }
+.workspace-locator-content > button > svg { color: var(--focus); flex: 0 0 auto; }
+.workspace-locator-content > button > span { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.workspace-locator-content strong { font-size: 12px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace-locator-content small { font-size: 10px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace-locator-notice, .workspace-locator-progress { padding: 8px 16px; font-size: 11px; color: var(--muted); }
+.workspace-locator-notice[role="alert"] { color: #b97815; }
+.workspace-locator-notice button { margin-left: 8px; }
+.workspace-locator-empty { text-align: center; color: var(--muted); padding: 36px 20px; font-size: 12px; }
+.workspace-locator-more { display: block; margin: 8px auto; }
+.workspace-locator-footer { display: flex; align-items: center; gap: 16px; background: var(--toolbar); border-top: 1px solid var(--hairline); padding: 9px 16px; color: var(--muted); font-size: 10px; }
+.workspace-locator-footer span { display: inline-flex; align-items: center; gap: 4px; }
+.workspace-locator-footer span:last-child[role="status"] { margin-left: auto; }

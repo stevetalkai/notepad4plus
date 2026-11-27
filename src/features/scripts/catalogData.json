@@ -1,0 +1,412 @@
+{
+  "sourceCommit": "de52d6964f6fe4254d6d852ae4e07829a6ee6ac0",
+  "defaultScriptId": "user.custom.current-file",
+  "categories": [
+    {
+      "id": "general",
+      "titleKey": "app.script_category_general"
+    },
+    {
+      "id": "extract",
+      "titleKey": "app.script_category_extract"
+    },
+    {
+      "id": "encodeDecode",
+      "titleKey": "app.script_category_encode_decode"
+    },
+    {
+      "id": "namingStyle",
+      "titleKey": "app.script_category_naming_style"
+    },
+    {
+      "id": "cjkTypography",
+      "titleKey": "app.script_category_cjk_typography"
+    },
+    {
+      "id": "lineOps",
+      "titleKey": "app.script_category_line_ops"
+    },
+    {
+      "id": "markdown",
+      "titleKey": "app.script_category_markdown"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "user.custom.current-file",
+      "nameKey": "app.script_draft",
+      "summaryKey": "app.script_draft_summary",
+      "category": "general",
+      "source": "function run(ctx) {\n  return {\n    mode: \"transform\",\n    transform: { text: ctx.text.replace(new RegExp(\"foo\", \"g\"), \"bar\") }\n  };\n}",
+      "editable": true
+    },
+    {
+      "id": "builtin.trim-trailing-whitespace",
+      "nameKey": "app.trim_trailing_whitespace",
+      "summaryKey": "app.remove_trailing_spaces_and_tabs_from_each_line",
+      "category": "general",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/[ \\t]+$/gm, \"\");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.normalize-eol",
+      "nameKey": "app.normalize_line_endings",
+      "summaryKey": "app.normalize_all_line_endings_to_current_file_eol",
+      "category": "general",
+      "source": "function run(ctx) {\n  const normalized = ctx.text.replace(/\\r\\n|\\r|\\n/g, ctx.eol || \"\\n\");\n  return {\n    mode: \"transform\",\n    transform: { text: normalized }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.remove-empty-lines",
+      "nameKey": "app.remove_empty_lines",
+      "summaryKey": "app.remove_all_blank_lines",
+      "category": "general",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const nextText = lines.filter((line) => line.trim().length > 0).join(eol);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.split-items-into-lines",
+      "nameKey": "app.split_items_one_per_line_first",
+      "summaryKey": "app.split_common_delimiter_separated_items_into_lines",
+      "category": "general",
+      "source": "function shouldSplitItem(char, prev, next) {\n  if (/[;；|｜\\t]/.test(char)) {\n    return true;\n  }\n  if (/[，,、]/.test(char)) {\n    return !(/\\d/.test(prev) && /\\d/.test(next));\n  }\n  return false;\n}\n\nfunction decodeSeparator(value) {\n  return String(value)\n    .replace(/\\\\t/g, \"\\t\")\n    .replace(/\\\\n/g, \"\\n\")\n    .replace(/\\\\r/g, \"\\r\");\n}\n\nfunction configuredSeparator(ctx) {\n  const raw = ctx.params && ctx.params.separator;\n  if (raw === undefined || raw === null || String(raw).length === 0) {\n    return null;\n  }\n  return decodeSeparator(raw);\n}\n\nfunction splitLine(line) {\n  const chars = Array.from(line);\n  const result = chars.reduce(\n    (acc, char, index) => {\n      const prev = chars[index - 1] || \"\";\n      const next = chars[index + 1] || \"\";\n      if (shouldSplitItem(char, prev, next)) {\n        return {\n          current: \"\",\n          items: acc.items.concat(acc.current)\n        };\n      }\n      return {\n        current: acc.current + char,\n        items: acc.items\n      };\n    },\n    { current: \"\", items: [] }\n  );\n  return result.items.concat(result.current);\n}\n\nfunction run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const separator = configuredSeparator(ctx);\n  const normalized = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\");\n  const nextText = normalized\n    .split(\"\\n\")\n    .reduce((acc, line) => acc.concat(separator ? line.split(separator) : splitLine(line)), [])\n    .map((item) => item.trim())\n    .join(eol);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.collapse-blank-lines",
+      "nameKey": "app.collapse_blank_lines",
+      "summaryKey": "app.collapse_consecutive_blank_lines_to_one",
+      "category": "general",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const normalized = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\");\n  const collapsed = normalized.replace(/\\n[ \\t]*\\n+/g, \"\\n\\n\");\n  const nextText = collapsed.replace(/\\n/g, eol);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.remove-utf8-bom",
+      "nameKey": "app.remove_utf8_bom",
+      "summaryKey": "app.remove_utf8_bom_at_file_start",
+      "category": "general",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/^\\uFEFF/, \"\");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.xiaohongshu-copy-cleanup",
+      "nameKey": "app.xiaohongshu_copy_cleanup",
+      "summaryKey": "app.clean_ai_terminal_noise_for_xiaohongshu_paste",
+      "category": "general",
+      "source": "function countMatches(text, pattern) {\n  const matches = text.match(pattern);\n  return matches ? matches.length : 0;\n}\n\nfunction stripPromptPrefix(line) {\n  return line\n    .replace(/^[ \\t]*(?:[$%]|❯)[ \\t]+/, \"\")\n    .replace(/^[ \\t]*➜[ \\t]+[^ \\t]+[ \\t]+/, \"\")\n    .replace(/^[ \\t]*(?:[^ \\t]+@[^ \\t]+[ \\t]+)?[^ \\t]+[ \\t]+[$%][ \\t]+/, \"\");\n}\n\nfunction isNoiseLine(line) {\n  const value = line.trim();\n  if (value.length === 0) {\n    return false;\n  }\n  return /^`{3,}[A-Za-z0-9_+-]*$/.test(value)\n    || /^(?:当然可以|当然，|以下是|下面是|这里是|好的，?我|你可以这样写|已为你整理|优化后的版本|Here is|Sure[,，]?)/i.test(value)\n    || /^(?:rtk[ \\t]+)?(?:git|npm|pnpm|yarn|swift|xcodebuild|pytest|python3?|node|npx|cargo|ruby|bundle|pod|brew)[ \\t]+[^\\n]*$/.test(value)\n    || /^On branch [^\\n]+$/.test(value)\n    || /^Your branch [^\\n]+$/.test(value)\n    || /^Changes (?:not staged|to be committed|to be committed|staged)[^\\n]*$/.test(value)\n    || /^Untracked files:$/.test(value)\n    || /^nothing to commit[^\\n]*$/.test(value)\n    || /^no changes added[^\\n]*$/.test(value)\n    || /^\\(use \"git [^\\n]+$/.test(value)\n    || /^(?:modified|deleted|new file|renamed):[ \\t]+[^\\n]+$/.test(value);\n}\n\nfunction run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const ansiPattern = /\\u001B(?:[@-Z\\\\-_]|\\[[0-?]*[ -/]*[@-~]|\\][^\\u0007]*(?:\\u0007|\\u001B\\\\))/g;\n  const hiddenPattern = /[\\u0000-\\u0008\\u000B\\u000C\\u000E-\\u001F\\u007F-\\u009F\\u200B-\\u200F\\u202A-\\u202E\\u2060-\\u206F\\uFEFF]/g;\n  const lineSeparatorPattern = /[\\u2028\\u2029]/g;\n\n  const ansiCount = countMatches(ctx.text, ansiPattern);\n  const withoutAnsi = ctx.text.replace(ansiPattern, \"\");\n  const hiddenCount = countMatches(withoutAnsi, hiddenPattern);\n  const normalized = withoutAnsi\n    .replace(/\\r\\n|\\r/g, \"\\n\")\n    .replace(lineSeparatorPattern, \"\\n\")\n    .replace(hiddenPattern, \"\");\n  const cleanedLines = normalized\n    .split(\"\\n\")\n    .map(stripPromptPrefix)\n    .map((line) => line.trim());\n  const keptLines = cleanedLines.filter((line) => !isNoiseLine(line));\n  const removedLines = cleanedLines.length - keptLines.length;\n  const nextText = keptLines\n    .join(\"\\n\")\n    .replace(/\\n[ \\t]*\\n(?:[ \\t]*\\n)+/g, \"\\n\\n\")\n    .trim()\n    .replace(/\\n/g, eol);\n\n  return {\n    mode: \"hybrid\",\n    transform: { text: nextText },\n    summary: {\n      title: \"小红书文案清洗完成\",\n      detail: \"移除不可见字符 \" + hiddenCount + \" 个，终端控制序列 \" + ansiCount + \" 段，噪音行 \" + removedLines + \" 行。\"\n    }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.ensure-final-newline",
+      "nameKey": "app.ensure_final_newline",
+      "summaryKey": "app.ensure_file_ends_with_single_newline",
+      "category": "general",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const normalized = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\");\n  const nextText = normalized.replace(/\\n*$/, \"\\n\").replace(/\\n/g, eol);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.tabs-to-2-spaces",
+      "nameKey": "app.tabs_to_2_spaces",
+      "summaryKey": "app.convert_tabs_to_2_spaces",
+      "category": "general",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/\\t/g, \"  \");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.tabs-to-4-spaces",
+      "nameKey": "app.tabs_to_4_spaces",
+      "summaryKey": "app.convert_tabs_to_4_spaces",
+      "category": "general",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/\\t/g, \"    \");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.leading-4-spaces-to-tabs",
+      "nameKey": "app.leading_4_spaces_to_tabs",
+      "summaryKey": "app.convert_leading_4_spaces_into_tabs",
+      "category": "general",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/^(?: {4})+/gm, (chunk) => \"\\t\".repeat(chunk.length / 4));\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.deduplicate-lines-keep-order",
+      "nameKey": "app.deduplicate_lines_keep_order",
+      "summaryKey": "app.remove_duplicate_lines_keep_first_occurrence",
+      "category": "general",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const uniqueLines = lines.reduce(\n    (acc, line) => {\n      if (acc.seen.has(line)) {\n        return acc;\n      }\n      acc.seen.add(line);\n      acc.rows.push(line);\n      return acc;\n    },\n    { seen: new Set(), rows: [] }\n  ).rows;\n\n  return {\n    mode: \"transform\",\n    transform: { text: uniqueLines.join(eol) }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.sort-lines-asc",
+      "nameKey": "app.sort_lines_ascending",
+      "summaryKey": "app.sort_lines_a_to_z_case_insensitive",
+      "category": "general",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const sorted = lines\n    .slice()\n    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: \"base\" }));\n  return {\n    mode: \"transform\",\n    transform: { text: sorted.join(eol) }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.sort-lines-desc",
+      "nameKey": "app.sort_lines_descending",
+      "summaryKey": "app.sort_lines_z_to_a_case_insensitive",
+      "category": "general",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const sorted = lines\n    .slice()\n    .sort((a, b) => b.localeCompare(a, undefined, { numeric: true, sensitivity: \"base\" }));\n  return {\n    mode: \"transform\",\n    transform: { text: sorted.join(eol) }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.json-format-pretty",
+      "nameKey": "app.json_format_pretty",
+      "summaryKey": "app.format_json_with_2_space_indentation",
+      "category": "general",
+      "source": "function run(ctx) {\n  try {\n    const eol = ctx.eol || \"\\n\";\n    const parsed = JSON.parse(ctx.text);\n    const pretty = JSON.stringify(parsed, null, 2).replace(/\\n/g, eol);\n    return {\n      mode: \"transform\",\n      transform: { text: pretty }\n    };\n  } catch (error) {\n    const message = (error && error.message) ? String(error.message) : String(error);\n    return {\n      mode: \"analyze\",\n      diagnostics: [\n        {\n          line: 1,\n          startColumn: 1,\n          endColumn: 2,\n          severity: \"error\",\n          message: message\n        }\n      ]\n    };\n  }\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.json-minify",
+      "nameKey": "app.json_minify",
+      "summaryKey": "app.minify_json_into_single_line",
+      "category": "general",
+      "source": "function run(ctx) {\n  try {\n    const parsed = JSON.parse(ctx.text);\n    return {\n      mode: \"transform\",\n      transform: { text: JSON.stringify(parsed) }\n    };\n  } catch (error) {\n    const message = (error && error.message) ? String(error.message) : String(error);\n    return {\n      mode: \"analyze\",\n      diagnostics: [\n        {\n          line: 1,\n          startColumn: 1,\n          endColumn: 2,\n          severity: \"error\",\n          message: message\n        }\n      ]\n    };\n  }\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.to-uppercase",
+      "nameKey": "app.to_uppercase",
+      "summaryKey": "app.convert_text_to_uppercase",
+      "category": "general",
+      "source": "function run(ctx) {\n  return {\n    mode: \"transform\",\n    transform: { text: ctx.text.toUpperCase() }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.to-lowercase",
+      "nameKey": "app.to_lowercase",
+      "summaryKey": "app.convert_text_to_lowercase",
+      "category": "general",
+      "source": "function run(ctx) {\n  return {\n    mode: \"transform\",\n    transform: { text: ctx.text.toLowerCase() }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.url-encode",
+      "nameKey": "app.url_encode",
+      "summaryKey": "app.encode_text_with_encodeuricomponent",
+      "category": "general",
+      "source": "function run(ctx) {\n  return {\n    mode: \"transform\",\n    transform: { text: encodeURIComponent(ctx.text) }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.url-decode",
+      "nameKey": "app.url_decode",
+      "summaryKey": "app.decode_text_with_decodeuricomponent",
+      "category": "general",
+      "source": "function run(ctx) {\n  try {\n    return {\n      mode: \"transform\",\n      transform: { text: decodeURIComponent(ctx.text) }\n    };\n  } catch (error) {\n    const message = (error && error.message) ? String(error.message) : String(error);\n    return {\n      mode: \"analyze\",\n      diagnostics: [\n        {\n          line: 1,\n          startColumn: 1,\n          endColumn: 2,\n          severity: \"error\",\n          message: message\n        }\n      ]\n    };\n  }\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.extract-urls",
+      "nameKey": "app.extract_urls",
+      "summaryKey": "app.extract_all_urls_one_per_line",
+      "category": "extract",
+      "source": "function run(ctx) {\n  const re = /https?:\\/\\/[^\\s\"'<>\\])}]+/g;\n  const matches = ctx.text.match(re) || [];\n  return {\n    mode: \"transform\",\n    transform: { text: matches.join(ctx.eol || \"\\n\") }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.extract-emails",
+      "nameKey": "app.extract_emails",
+      "summaryKey": "app.extract_all_email_addresses_one_per_line",
+      "category": "extract",
+      "source": "function run(ctx) {\n  const re = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}/g;\n  const matches = ctx.text.match(re) || [];\n  return {\n    mode: \"transform\",\n    transform: { text: matches.join(ctx.eol || \"\\n\") }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.extract-numbers",
+      "nameKey": "app.extract_numbers",
+      "summaryKey": "app.extract_all_numbers_one_per_line",
+      "category": "extract",
+      "source": "function run(ctx) {\n  const re = /-?\\d+(?:\\.\\d+)?/g;\n  const matches = ctx.text.match(re) || [];\n  return {\n    mode: \"transform\",\n    transform: { text: matches.join(ctx.eol || \"\\n\") }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.extract-ips",
+      "nameKey": "app.extract_ips",
+      "summaryKey": "app.extract_all_ipv4_addresses_one_per_line",
+      "category": "extract",
+      "source": "function run(ctx) {\n  const re = /\\b(?:25[0-5]|2[0-4]\\d|1?\\d{1,2})(?:\\.(?:25[0-5]|2[0-4]\\d|1?\\d{1,2})){3}\\b/g;\n  const matches = ctx.text.match(re) || [];\n  return {\n    mode: \"transform\",\n    transform: { text: matches.join(ctx.eol || \"\\n\") }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.extract-chinese",
+      "nameKey": "app.extract_chinese",
+      "summaryKey": "app.extract_all_chinese_characters_one_per_line",
+      "category": "extract",
+      "source": "function run(ctx) {\n  const re = /[\\u4e00-\\u9fff]+/g;\n  const matches = ctx.text.match(re) || [];\n  return {\n    mode: \"transform\",\n    transform: { text: matches.join(ctx.eol || \"\\n\") }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.extract-dates",
+      "nameKey": "app.extract_dates",
+      "summaryKey": "app.extract_all_dates_one_per_line",
+      "category": "extract",
+      "source": "function run(ctx) {\n  const re = /\\d{4}[-/.]\\d{1,2}[-/.]\\d{1,2}|\\d{1,2}[-/.]\\d{1,2}[-/.]\\d{2,4}/g;\n  const matches = ctx.text.match(re) || [];\n  return {\n    mode: \"transform\",\n    transform: { text: matches.join(ctx.eol || \"\\n\") }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.base64-encode",
+      "nameKey": "app.base64_encode",
+      "summaryKey": "app.encode_text_to_base64",
+      "category": "encodeDecode",
+      "source": "function run(ctx) {\n  try {\n    const encoded = btoa(unescape(encodeURIComponent(ctx.text)));\n    return {\n      mode: \"transform\",\n      transform: { text: encoded }\n    };\n  } catch (error) {\n    const message = (error && error.message) ? String(error.message) : String(error);\n    return {\n      mode: \"analyze\",\n      diagnostics: [{ line: 1, startColumn: 1, endColumn: 2, severity: \"error\", message: message }]\n    };\n  }\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.base64-decode",
+      "nameKey": "app.base64_decode",
+      "summaryKey": "app.decode_base64_to_text",
+      "category": "encodeDecode",
+      "source": "function run(ctx) {\n  try {\n    const decoded = decodeURIComponent(escape(atob(ctx.text.trim())));\n    return {\n      mode: \"transform\",\n      transform: { text: decoded }\n    };\n  } catch (error) {\n    const message = (error && error.message) ? String(error.message) : String(error);\n    return {\n      mode: \"analyze\",\n      diagnostics: [{ line: 1, startColumn: 1, endColumn: 2, severity: \"error\", message: message }]\n    };\n  }\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.html-encode",
+      "nameKey": "app.html_entity_encode",
+      "summaryKey": "app.encode_html_special_characters",
+      "category": "encodeDecode",
+      "source": "function run(ctx) {\n  const map = { \"&\": \"&amp;\", \"<\": \"&lt;\", \">\": \"&gt;\", '\"': \"&quot;\", \"'\": \"&#39;\" };\n  const nextText = ctx.text.replace(/[&<>\"']/g, (ch) => map[ch]);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.html-decode",
+      "nameKey": "app.html_entity_decode",
+      "summaryKey": "app.decode_html_entities_to_characters",
+      "category": "encodeDecode",
+      "source": "function run(ctx) {\n  const nextText = ctx.text\n    .replace(/&amp;/g, \"&\")\n    .replace(/&lt;/g, \"<\")\n    .replace(/&gt;/g, \">\")\n    .replace(/&quot;/g, '\"')\n    .replace(/&#39;/g, \"'\")\n    .replace(/&apos;/g, \"'\")\n    .replace(/&nbsp;/g, \" \")\n    .replace(/&#(\\d+);/g, (_, code) => String.fromCharCode(parseInt(code, 10)))\n    .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => String.fromCharCode(parseInt(hex, 16)));\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.unicode-escape",
+      "nameKey": "app.unicode_escape_encode",
+      "summaryKey": "app.encode_text_to_unicode_escape_sequences",
+      "category": "encodeDecode",
+      "source": "function run(ctx) {\n  const nextText = Array.from(ctx.text)\n    .map((ch) => {\n      const code = ch.codePointAt(0);\n      return code > 127 ? \"\\\\u\" + code.toString(16).padStart(4, \"0\") : ch;\n    })\n    .join(\"\");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.unicode-unescape",
+      "nameKey": "app.unicode_escape_decode",
+      "summaryKey": "app.decode_unicode_escape_sequences_to_text",
+      "category": "encodeDecode",
+      "source": "function run(ctx) {\n  try {\n    const nextText = ctx.text.replace(/\\\\u([0-9a-fA-F]{4,6})/g, (_, hex) =>\n      String.fromCodePoint(parseInt(hex, 16))\n    );\n    return {\n      mode: \"transform\",\n      transform: { text: nextText }\n    };\n  } catch (error) {\n    const message = (error && error.message) ? String(error.message) : String(error);\n    return {\n      mode: \"analyze\",\n      diagnostics: [{ line: 1, startColumn: 1, endColumn: 2, severity: \"error\", message: message }]\n    };\n  }\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.snake-to-camel",
+      "nameKey": "app.snake_to_camel",
+      "summaryKey": "app.convert_snake_case_to_camelcase",
+      "category": "namingStyle",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/_([a-zA-Z])/g, (_, ch) => ch.toUpperCase());\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.camel-to-snake",
+      "nameKey": "app.camel_to_snake",
+      "summaryKey": "app.convert_camelcase_to_snake_case",
+      "category": "namingStyle",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/([a-z0-9])([A-Z])/g, \"$1_$2\").toLowerCase();\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.kebab-to-camel",
+      "nameKey": "app.kebab_to_camel",
+      "summaryKey": "app.convert_kebab_case_to_camelcase",
+      "category": "namingStyle",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/-([a-zA-Z])/g, (_, ch) => ch.toUpperCase());\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.camel-to-kebab",
+      "nameKey": "app.camel_to_kebab",
+      "summaryKey": "app.convert_camelcase_to_kebab_case",
+      "category": "namingStyle",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/([a-z0-9])([A-Z])/g, \"$1-$2\").toLowerCase();\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.fullwidth-to-halfwidth",
+      "nameKey": "app.fullwidth_to_halfwidth",
+      "summaryKey": "app.convert_fullwidth_chars_to_halfwidth",
+      "category": "cjkTypography",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/[\\uFF01-\\uFF5E]/g, (ch) =>\n    String.fromCharCode(ch.charCodeAt(0) - 0xFEE0)\n  ).replace(/\\u3000/g, \" \");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.halfwidth-to-fullwidth",
+      "nameKey": "app.halfwidth_to_fullwidth",
+      "summaryKey": "app.convert_halfwidth_chars_to_fullwidth",
+      "category": "cjkTypography",
+      "source": "function run(ctx) {\n  const nextText = ctx.text.replace(/[!-~]/g, (ch) =>\n    String.fromCharCode(ch.charCodeAt(0) + 0xFEE0)\n  ).replace(/ /g, \"\\u3000\");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.normalize-cjk-punctuation",
+      "nameKey": "app.normalize_cjk_punctuation",
+      "summaryKey": "app.normalize_mixed_punctuation_to_cjk_style",
+      "category": "cjkTypography",
+      "source": "function run(ctx) {\n  const map = {\n    \",\": \"\\uFF0C\", \":\": \"\\uFF1A\", \";\": \"\\uFF1B\",\n    \"!\": \"\\uFF01\", \"?\": \"\\uFF1F\",\n    \"(\": \"\\uFF08\", \")\": \"\\uFF09\"\n  };\n  const re = /[,:;!?()]/g;\n  const nextText = ctx.text.replace(re, (ch) => {\n    const before = ctx.text[ctx.text.indexOf(ch) - 1] || \"\";\n    if(/[\\u4e00-\\u9fff\\u3000-\\u303f]/.test(before)) return map[ch] || ch;\n    return ch;\n  });\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.smart-quotes-to-straight",
+      "nameKey": "app.smart_quotes_to_straight",
+      "summaryKey": "app.convert_curly_quotes_to_straight_quotes",
+      "category": "cjkTypography",
+      "source": "function run(ctx) {\n  const nextText = ctx.text\n    .replace(/[\\u201C\\u201D]/g, '\"')\n    .replace(/[\\u2018\\u2019]/g, \"'\")\n    .replace(/\\u2013/g, \"-\")\n    .replace(/\\u2014/g, \"--\")\n    .replace(/\\u2026/g, \"...\");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.reverse-lines",
+      "nameKey": "app.reverse_lines",
+      "summaryKey": "app.reverse_the_order_of_lines",
+      "category": "lineOps",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const nextText = lines.reverse().join(eol);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.number-lines",
+      "nameKey": "app.number_lines",
+      "summaryKey": "app.add_line_numbers_to_each_line",
+      "category": "lineOps",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const width = String(lines.length).length;\n  const nextText = lines\n    .map((line, i) => String(i + 1).padStart(width, \" \") + \". \" + line)\n    .join(eol);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.prefix-lines",
+      "nameKey": "app.prefix_lines",
+      "summaryKey": "app.add_quote_prefix_to_each_line",
+      "category": "lineOps",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const nextText = lines.map((line) => \"> \" + line).join(eol);\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.shuffle-lines",
+      "nameKey": "app.shuffle_lines",
+      "summaryKey": "app.randomly_shuffle_all_lines",
+      "category": "lineOps",
+      "source": "function run(ctx) {\n  const eol = ctx.eol || \"\\n\";\n  const lines = ctx.text.replace(/\\r\\n|\\r/g, \"\\n\").split(\"\\n\");\n  const shuffled = lines.reduce(\n    (acc, _, idx) => {\n      const j = Math.floor(Math.random() * (idx + 1));\n      const arr = acc.arr.slice();\n      arr[idx] = arr[j];\n      arr[j] = lines[idx];\n      return { arr };\n    },\n    { arr: lines.slice() }\n  ).arr;\n  return {\n    mode: \"transform\",\n    transform: { text: shuffled.join(eol) }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.wrap-code-fence",
+      "nameKey": "app.wrap_code_fence",
+      "summaryKey": "app.wrap_text_in_markdown_code_fence",
+      "category": "markdown",
+      "source": "function run(ctx) {\n  const lang = ctx.language || \"\";\n  const nextText = \"```\" + lang + \"\\n\" + ctx.text + \"\\n```\";\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    },
+    {
+      "id": "builtin.strip-markdown",
+      "nameKey": "app.strip_markdown",
+      "summaryKey": "app.remove_markdown_formatting_keep_plain_text",
+      "category": "markdown",
+      "source": "function run(ctx) {\n  let nextText = ctx.text;\n  nextText = nextText.replace(/^#{1,6}\\s+/gm, \"\");\n  nextText = nextText.replace(/\\*\\*(.+?)\\*\\*/g, \"$1\");\n  nextText = nextText.replace(/\\*(.+?)\\*/g, \"$1\");\n  nextText = nextText.replace(/__(.+?)__/g, \"$1\");\n  nextText = nextText.replace(/_(.+?)_/g, \"$1\");\n  nextText = nextText.replace(/~~(.+?)~~/g, \"$1\");\n  nextText = nextText.replace(/`{3}[\\s\\S]*?`{3}/g, (m) => m.replace(/`{3}\\w*\\n?/, \"\").replace(/\\n?`{3}$/, \"\"));\n  nextText = nextText.replace(/`(.+?)`/g, \"$1\");\n  nextText = nextText.replace(/\\[([^\\]]+)\\]\\([^)]+\\)/g, \"$1\");\n  nextText = nextText.replace(/^\\s*[-*+]\\s+/gm, \"\");\n  nextText = nextText.replace(/^\\s*\\d+\\.\\s+/gm, \"\");\n  nextText = nextText.replace(/^\\s*>\\s?/gm, \"\");\n  nextText = nextText.replace(/^---+$/gm, \"\");\n  return {\n    mode: \"transform\",\n    transform: { text: nextText }\n  };\n}",
+      "editable": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+.quick-open-dialog { width: 550px; min-width: 0; max-width: calc(100vw - 32px); padding: 0; overflow: hidden; }
+.quick-open-heading { display: flex; align-items: center; gap: 10px; padding: 13px 16px 11px; cursor: grab; }
+.quick-open-symbol { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex: 0 0 auto; border-radius: var(--radius-md); color: var(--accent-ink); background: color-mix(in srgb, var(--file) 15%, transparent); }
+.quick-open-heading > div { flex: 1; min-width: 0; }
+.quick-open-heading h2 { margin: 0; font-size: 13.5px; font-weight: 600; }
+.quick-open-heading p { margin: 2px 0 0; font-size: 11px; color: var(--muted); }
+.quick-open-heading button, .quick-open-search button { background: transparent; border: 0; color: var(--muted); padding: 4px; border-radius: var(--radius-sm); }
+.quick-open-search { display: flex; align-items: center; gap: 8px; margin: 0 16px 10px; padding: 8px 11px; border: 1px solid var(--hairline); border-radius: var(--radius-md); background: var(--canvas); color: var(--muted); }
+.quick-open-search input { flex: 1; min-width: 0; border: 0; background: transparent; outline: none; padding: 0; color: var(--text); font-size: 13px; }
+.quick-open-search:focus-within { border-color: var(--focus); box-shadow: 0 0 0 2px var(--ring); }
+.quick-open-results { overflow: auto; max-height: min(320px, 46vh); padding: 4px 8px; border-block: 1px solid var(--hairline); }
+.quick-open-results h3 { margin: 0; padding: 8px 10px 4px; font-size: 10px; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.quick-open-row { display: flex; justify-content: flex-start; gap: 10px; width: 100%; padding: 7px 10px; text-align: left; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--text); }
+.quick-open-row > svg { color: var(--muted); flex: 0 0 16px; }
+.quick-open-row[aria-selected="true"] { color: var(--focus); background: color-mix(in srgb, var(--focus) 12%, transparent); }
+.quick-open-row[aria-selected="true"] > svg { color: var(--focus); }
+.quick-open-row:active { background: color-mix(in srgb, var(--focus) 16%, transparent); }
+.quick-open-name { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 2px; }
+.quick-open-name strong { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.quick-open-parent { display: block; width: 100%; font: 11px "SF Mono", Menlo, Consolas, monospace; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.quick-open-open-badge { flex: 0 0 auto; margin-left: auto; padding: 2px 7px; border-radius: 99px; font-size: 10px; color: var(--muted); background: color-mix(in srgb, var(--muted) 10%, transparent); }
+.quick-open-empty { padding: 30px 14px; border-block: 1px solid var(--hairline); text-align: center; color: var(--muted); font-size: 13px; }
+.quick-open-warning { padding: 7px 16px; color: #b97815; font-size: 11px; }
+.quick-open-footer { display: flex; justify-content: space-between; gap: 12px; padding: 8px 16px; background: var(--toolbar); font-size: 10.5px; color: var(--muted); }

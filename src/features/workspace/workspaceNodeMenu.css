@@ -1,0 +1,10 @@
+.workspace-node-menu { position: fixed; z-index: 20; min-width: 196px; max-width: calc(100vw - 16px); padding: 5px; background: var(--dialog); color: var(--text); border: 1px solid var(--hairline); border-radius: 10px; box-shadow: var(--popover-shadow); animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.workspace-node-menu button { display: flex; align-items: center; justify-content: flex-start; gap: 8px; width: 100%; padding: 6px 10px; border: 0; border-radius: var(--radius-sm); background: transparent; font-size: 12px; text-align: left; }
+.workspace-node-menu button > svg { flex-shrink: 0; color: var(--muted); }
+.workspace-node-menu button:not(.workspace-trash-action):not(:disabled):hover > svg,
+.workspace-node-menu button:not(.workspace-trash-action):not(:disabled):focus-visible > svg { color: var(--focus); }
+.workspace-node-menu button > span { overflow-wrap: anywhere; min-width: 0; }
+.workspace-node-menu button:focus-visible { outline: 1px solid var(--focus); outline-offset: -1px; background: var(--hover); }
+.workspace-node-menu [role="separator"] { height: 1px; margin: 4px 6px; background: var(--hairline); }
+.workspace-node-menu .workspace-trash-action, .workspace-node-menu .workspace-trash-action > svg { color: #bd3833; }
+:root[data-theme="dark"] .workspace-node-menu .workspace-trash-action, :root[data-theme="dark"] .workspace-node-menu .workspace-trash-action > svg { color: #ff8178; }

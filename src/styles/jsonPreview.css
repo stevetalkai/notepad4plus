@@ -1,0 +1,29 @@
+.json-preview-row { display: flex; flex: 1; position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.json-preview-editor-group { display: flex; min-width: 0; min-height: 0; overflow: hidden; }
+.json-preview-pane { display: flex; position: relative; min-width: 0; min-height: 0; overflow: hidden; background: var(--canvas); }
+.json-preview-pane > .json-explorer { flex: 1; min-width: 0; }
+.json-preview-close { position: absolute; z-index: 8; top: 8px; right: 8px; width: 24px; height: 24px;
+  border: 1px solid var(--hairline); background: var(--control-surface); color: var(--muted); border-radius: var(--radius-sm); }
+.json-preview-close:hover:not(:disabled) { color: var(--text); }
+.json-preview-pane .json-explorer-toolbar { padding-right: 38px; }
+.json-preview-resize-handle { position: relative; z-index: 5; flex: 0 0 10px; cursor: col-resize; touch-action: none;
+  background: linear-gradient(90deg, transparent, var(--hairline), transparent); }
+.json-preview-resize-handle::after { content: ''; position: absolute; top: 50%; left: 50%; width: 3px; height: 44px;
+  border-radius: 999px; background: var(--muted); opacity: .46; transform: translate(-50%, -50%); }
+.json-preview-resize-handle:hover::after, .json-preview-resize-handle:focus-visible::after,
+.is-preview-resizing .json-preview-resize-handle::after { background: var(--focus); opacity: .8; }
+.is-preview-resizing, .is-preview-resizing * { cursor: col-resize !important; user-select: none; }
+.json-tools-toolbar { position: absolute; top: 10px; right: 22px; z-index: 7; font-size: 12px; }
+.json-tools-toggle { height: 27px; padding: 0 9px; gap: 5px; border: 1px solid var(--hairline); border-radius: 7px;
+  background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--muted); font-weight: 550; }
+.json-tools-toggle:hover:not(:disabled) { color: var(--text); border-color: color-mix(in srgb, var(--focus) 36%, var(--border)); }
+.json-tools-panel { width: 344px; max-width: calc(100vw - 32px); padding: 13px; margin-top: 6px; border: 1px solid var(--hairline);
+  border-radius: 10px; background: var(--dialog); box-shadow: var(--popover-shadow); color: var(--text);
+  animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.json-tools-panel header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.json-tools-panel header > button { border: 0; padding: 4px; border-radius: var(--radius-sm); background: transparent; color: var(--muted); }
+.json-tools-format-row { display: flex; align-items: center; gap: 12px; }
+.json-tools-format-row > div { flex: 1; min-width: 0; }
+.json-tools-format-row p { margin: 5px 0 0; color: var(--muted); line-height: 1.6; }
+.json-tools-format-row > button, .json-tools-structure { padding: 5px 11px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--control-surface); box-shadow: var(--control-shadow); font-weight: 500; }
+.json-tools-structure { margin-top: 14px; gap: 5px; }

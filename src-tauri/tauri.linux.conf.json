@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "notePad++++",
+  "mainBinaryName": "notepadpppp",
+  "identifier": "com.yyl.notePadPlusPlusPlus",
+  "app": {
+    "windows": [{
+      "label": "main",
+      "title": "notePad++++",
+      "width": 1280,
+      "height": 800,
+      "minWidth": 900,
+      "minHeight": 600,
+      "visible": false
+    }]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "appimage"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.png"],
+    "publisher": "yyl",
+    "copyright": "© yyl",
+    "category": "DeveloperTool",
+    "shortDescription": "Lightweight text and code editor",
+    "longDescription": "notePad++++ is a lightweight text and code editor with local scripts, Markdown, JSON, YAML, XML and HTML tools."
+  }
+}

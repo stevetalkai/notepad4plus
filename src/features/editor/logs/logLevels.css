@@ -1,0 +1,39 @@
+.monaco-editor .view-line span.log-level-keyword {
+  font-weight: 600;
+}
+
+.monaco-editor .view-line span.log-level-keyword-error { color: #c62828 !important; }
+.monaco-editor .view-line span.log-level-keyword-warn { color: #b45309 !important; }
+.monaco-editor .view-line span.log-level-keyword-info { color: #0369a1 !important; }
+.monaco-editor .view-line span.log-level-keyword-debug { color: #6b7280 !important; }
+
+.monaco-editor .log-level-line-error {
+  background-color: rgba(220, 38, 38, 0.07);
+  box-shadow: inset 3px 0 0 rgba(220, 38, 38, 0.55);
+}
+
+.monaco-editor .log-level-line-warn {
+  background-color: rgba(217, 119, 6, 0.07);
+  box-shadow: inset 3px 0 0 rgba(217, 119, 6, 0.55);
+}
+
+.monaco-editor.vs-dark .view-line span.log-level-keyword-error,
+.monaco-editor.hc-black .view-line span.log-level-keyword-error { color: #ff7b72 !important; }
+.monaco-editor.vs-dark .view-line span.log-level-keyword-warn,
+.monaco-editor.hc-black .view-line span.log-level-keyword-warn { color: #e3b341 !important; }
+.monaco-editor.vs-dark .view-line span.log-level-keyword-info,
+.monaco-editor.hc-black .view-line span.log-level-keyword-info { color: #58a6ff !important; }
+.monaco-editor.vs-dark .view-line span.log-level-keyword-debug,
+.monaco-editor.hc-black .view-line span.log-level-keyword-debug { color: #8b949e !important; }
+
+.monaco-editor.vs-dark .log-level-line-error,
+.monaco-editor.hc-black .log-level-line-error {
+  background-color: rgba(248, 81, 73, 0.12);
+  box-shadow: inset 3px 0 0 rgba(248, 81, 73, 0.6);
+}
+
+.monaco-editor.vs-dark .log-level-line-warn,
+.monaco-editor.hc-black .log-level-line-warn {
+  background-color: rgba(227, 179, 65, 0.10);
+  box-shadow: inset 3px 0 0 rgba(227, 179, 65, 0.6);
+}

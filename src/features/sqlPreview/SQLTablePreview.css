@@ -1,0 +1,431 @@
+/* 编辑器正文里的表名锚点 */
+.monaco-editor .sql-table-preview-anchor {
+  padding: 0 1px;
+  border-bottom: 1px dashed rgba(59, 130, 246, 0.55);
+  color: var(--vscode-textLink-foreground, #2563eb) !important;
+  font-weight: 600;
+  cursor: help;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: border-bottom-color 120ms ease;
+}
+
+.monaco-editor .sql-table-preview-anchor:hover {
+  border-bottom-color: rgba(59, 130, 246, 0.95);
+}
+
+.monaco-editor.vs-dark .sql-table-preview-anchor {
+  border-bottom-color: rgba(125, 176, 255, 0.5);
+  color: #7db0ff !important;
+}
+
+.monaco-editor.vs-dark .sql-table-preview-anchor:hover {
+  border-bottom-color: rgba(125, 176, 255, 0.9);
+}
+
+/* ── 浮层容器 ─────────────────────────────────────── */
+.sql-table-preview-widget {
+  /* 中性色板 */
+  --sqlp-surface: #ffffff;
+  --sqlp-surface-sunken: #f7f8fa;
+  --sqlp-border: rgba(15, 23, 42, 0.10);
+  --sqlp-border-strong: rgba(15, 23, 42, 0.16);
+  --sqlp-text: #1a2230;
+  --sqlp-text-soft: #5b6675;
+  --sqlp-text-muted: #8792a3;
+
+  /* 主题色，由 .kind-* 覆盖 */
+  --sqlp-accent: #2f6fed;
+  --sqlp-accent-soft: rgba(47, 111, 237, 0.10);
+  --sqlp-accent-line: rgba(47, 111, 237, 0.22);
+
+  /* 排版：界面文字用系统字体，只有数据用等宽 */
+  --sqlp-font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --sqlp-font-mono: var(--monaco-monospace-font, "SFMono-Regular", "SF Mono",
+    Consolas, "Liberation Mono", monospace);
+
+  display: none;
+  width: min(580px, calc(100vw - 48px));
+  max-height: min(460px, calc(100vh - 80px));
+  overflow: auto;
+  color: var(--sqlp-text);
+  background: var(--sqlp-surface);
+  border: 1px solid var(--sqlp-border);
+  border-radius: 12px;
+  box-shadow:
+    0 0 0 0.5px rgba(15, 23, 42, 0.04),
+    0 2px 6px rgba(15, 23, 42, 0.06),
+    0 18px 44px rgba(15, 23, 42, 0.16);
+  font-family: var(--sqlp-font-ui);
+  font-size: 12px;
+  line-height: 1.5;
+  user-select: text;
+  z-index: 40;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sql-table-preview-widget.kind-insert {
+  --sqlp-accent: #1a8c46;
+  --sqlp-accent-soft: rgba(26, 140, 70, 0.11);
+  --sqlp-accent-line: rgba(26, 140, 70, 0.24);
+}
+
+.sql-table-preview-widget.kind-update {
+  --sqlp-accent: #b06f0d;
+  --sqlp-accent-soft: rgba(191, 122, 14, 0.12);
+  --sqlp-accent-line: rgba(191, 122, 14, 0.26);
+}
+
+.sql-table-preview-widget.kind-delete {
+  --sqlp-accent: #cc3b34;
+  --sqlp-accent-soft: rgba(204, 59, 52, 0.10);
+  --sqlp-accent-line: rgba(204, 59, 52, 0.24);
+}
+
+.monaco-editor.vs-dark .sql-table-preview-widget {
+  --sqlp-surface: #232830;
+  --sqlp-surface-sunken: #1d222a;
+  --sqlp-border: rgba(255, 255, 255, 0.11);
+  --sqlp-border-strong: rgba(255, 255, 255, 0.17);
+  --sqlp-text: #e8ecf2;
+  --sqlp-text-soft: #a8b3c2;
+  --sqlp-text-muted: #7d8798;
+  --sqlp-accent: #6ea8ff;
+  --sqlp-accent-soft: rgba(110, 168, 255, 0.14);
+  --sqlp-accent-line: rgba(110, 168, 255, 0.28);
+  box-shadow:
+    0 0 0 0.5px rgba(0, 0, 0, 0.5),
+    0 2px 8px rgba(0, 0, 0, 0.34),
+    0 20px 48px rgba(0, 0, 0, 0.48);
+}
+
+.monaco-editor.vs-dark .sql-table-preview-widget.kind-insert {
+  --sqlp-accent: #4ac57e;
+  --sqlp-accent-soft: rgba(74, 197, 126, 0.15);
+  --sqlp-accent-line: rgba(74, 197, 126, 0.3);
+}
+
+.monaco-editor.vs-dark .sql-table-preview-widget.kind-update {
+  --sqlp-accent: #e8b341;
+  --sqlp-accent-soft: rgba(232, 179, 65, 0.15);
+  --sqlp-accent-line: rgba(232, 179, 65, 0.3);
+}
+
+.monaco-editor.vs-dark .sql-table-preview-widget.kind-delete {
+  --sqlp-accent: #ff8078;
+  --sqlp-accent-soft: rgba(255, 128, 120, 0.14);
+  --sqlp-accent-line: rgba(255, 128, 120, 0.3);
+}
+
+.sql-table-preview-widget.is-visible {
+  display: block;
+  animation: sql-table-preview-enter 150ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes sql-table-preview-enter {
+  from { opacity: 0; transform: translateY(-6px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ── 头部 ─────────────────────────────────────────── */
+.sql-table-preview-header {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 14px;
+  border-bottom: 1px solid var(--sqlp-border);
+}
+
+.sql-table-preview-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  color: var(--sqlp-accent);
+  background: var(--sqlp-accent-soft);
+  box-shadow: inset 0 0 0 1px var(--sqlp-accent-line);
+}
+
+.sql-table-preview-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.sql-table-preview-titles {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sql-table-preview-titles strong {
+  overflow: hidden;
+  color: var(--sqlp-text);
+  font-family: var(--sqlp-font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sql-table-preview-titles span {
+  color: var(--sqlp-text-soft);
+  font-size: 11px;
+}
+
+.sql-table-preview-kind {
+  padding: 3px 8px;
+  border-radius: 6px;
+  color: var(--sqlp-accent);
+  background: var(--sqlp-accent-soft);
+  box-shadow: inset 0 0 0 1px var(--sqlp-accent-line);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* ── 表格 ─────────────────────────────────────────── */
+.sql-table-preview-body {
+  padding: 12px 14px 14px;
+}
+
+.sql-table-preview-widget table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: separate;
+  table-layout: fixed;
+  border: 1px solid var(--sqlp-border);
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.sql-table-preview-widget th,
+.sql-table-preview-widget td {
+  overflow: hidden;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--sqlp-border);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sql-table-preview-widget tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.sql-table-preview-widget th {
+  color: var(--sqlp-text-muted);
+  background: var(--sqlp-surface-sunken);
+  font-family: var(--sqlp-font-ui);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* 数据表的表头是真实列名，必须原样显示、按标识符排版 */
+.sql-table-preview-data th {
+  font-family: var(--sqlp-font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0;
+}
+
+.sql-table-preview-widget td {
+  font-family: var(--sqlp-font-mono);
+  font-size: 11.5px;
+}
+
+.sql-table-preview-schema th:first-child { width: 36%; }
+.sql-table-preview-schema th:nth-child(2) { width: 28%; }
+
+.sql-table-preview-field {
+  color: var(--sqlp-text);
+  font-weight: 600;
+}
+
+.sql-table-preview-type {
+  color: var(--sqlp-text-soft);
+}
+
+.sql-table-preview-key {
+  margin-right: 5px;
+  color: #c99a1e;
+  font-size: 9px;
+  vertical-align: 1px;
+}
+
+.monaco-editor.vs-dark .sql-table-preview-key { color: #e8b341; }
+
+.sql-table-preview-constraints {
+  white-space: nowrap;
+}
+
+.sql-table-preview-constraints span {
+  display: inline-block;
+  margin: 0 4px 0 0;
+  padding: 1px 6px;
+  border-radius: 5px;
+  color: var(--sqlp-text-soft);
+  background: rgba(120, 130, 145, 0.12);
+  font-family: var(--sqlp-font-ui);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* ── 数据变更行 ───────────────────────────────────── */
+.sql-table-preview-inserted-row td {
+  background: var(--sqlp-accent-soft);
+}
+
+.sql-table-preview-inserted-row td:first-child,
+.sql-table-preview-deleted-row td:first-child {
+  box-shadow: inset 2px 0 var(--sqlp-accent);
+}
+
+.sql-table-preview-change-marker {
+  display: inline-block;
+  margin-right: 7px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  color: var(--sqlp-accent);
+  background: var(--sqlp-accent-soft);
+  box-shadow: inset 0 0 0 1px var(--sqlp-accent-line);
+  font-family: var(--sqlp-font-ui);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  vertical-align: 1px;
+}
+
+.sql-table-preview-updated-row td.is-updated {
+  color: var(--sqlp-accent);
+  background: var(--sqlp-accent-soft);
+  font-weight: 600;
+}
+
+.sql-table-preview-value-arrow {
+  margin-right: 5px;
+  color: var(--sqlp-text-muted);
+  font-weight: 400;
+}
+
+.sql-table-preview-updated-row td.is-unchanged {
+  color: var(--sqlp-text-muted);
+}
+
+.sql-table-preview-deleted-row td {
+  color: var(--sqlp-text-muted);
+  background: var(--sqlp-accent-soft);
+  text-decoration: line-through;
+  text-decoration-color: var(--sqlp-accent-line);
+}
+
+.sql-table-preview-deleted-row .sql-table-preview-change-marker {
+  text-decoration: none;
+}
+
+/* ── 条件条 ───────────────────────────────────────── */
+.sql-table-preview-condition {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 11px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: var(--sqlp-surface-sunken);
+  box-shadow: inset 0 0 0 1px var(--sqlp-border);
+}
+
+.sql-table-preview-condition strong {
+  flex: none;
+  color: var(--sqlp-text-muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.sql-table-preview-condition code {
+  overflow-wrap: anywhere;
+  color: var(--sqlp-text);
+  font-family: var(--sqlp-font-mono);
+  font-size: 11.5px;
+  white-space: normal;
+}
+
+.sql-table-preview-condition.is-dangerous {
+  background: var(--sqlp-accent-soft);
+  box-shadow: inset 0 0 0 1px var(--sqlp-accent-line);
+}
+
+.sql-table-preview-condition.is-dangerous strong {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  color: var(--sqlp-surface);
+  background: var(--sqlp-accent);
+  font-size: 10px;
+  align-self: center;
+}
+
+.sql-table-preview-condition.is-dangerous code {
+  color: var(--sqlp-accent);
+  font-family: var(--sqlp-font-ui);
+  font-weight: 500;
+}
+
+/* ── 辅助文字 ─────────────────────────────────────── */
+.sql-table-preview-message {
+  margin: 0;
+  padding: 14px 12px;
+  border-radius: 9px;
+  color: var(--sqlp-text-muted);
+  background: var(--sqlp-surface-sunken);
+  box-shadow: inset 0 0 0 1px var(--sqlp-border);
+  text-align: center;
+}
+
+.sql-table-preview-more {
+  padding-top: 9px;
+  color: var(--sqlp-text-muted);
+  font-size: 10.5px;
+  text-align: center;
+}
+
+.sql-table-preview-widget footer {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border-top: 1px solid var(--sqlp-border);
+  background: var(--sqlp-surface-sunken);
+  color: var(--sqlp-text-muted);
+  font-size: 10px;
+}
+
+.sql-table-preview-widget footer span {
+  flex: none;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #1a8c46;
+  box-shadow: 0 0 0 2.5px rgba(26, 140, 70, 0.18);
+}
+
+.monaco-editor.vs-dark .sql-table-preview-widget footer span {
+  background: #4ac57e;
+  box-shadow: 0 0 0 2.5px rgba(74, 197, 126, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sql-table-preview-widget.is-visible { animation: none; }
+}

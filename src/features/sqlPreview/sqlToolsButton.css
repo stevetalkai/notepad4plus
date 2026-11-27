@@ -1,0 +1,24 @@
+/* Fixed main SQLAssistantToolbarButton: 34px blue gradient circle, 12px inset. */
+.sql-tools { position: absolute; top: 12px; right: 24px; z-index: 9; }
+.sql-tools-button { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border-radius: 50%;
+  color: #fff; border: 1px solid #61a6fa9e; background: linear-gradient(180deg, #3575f6, #1f40b0);
+  box-shadow: 0 6px 14px #2563eb4d, inset 0 1px 0 #ffffff40; transition: background .12s ease, box-shadow .12s ease; }
+.sql-tools-button:hover:not(:disabled) { background: linear-gradient(180deg, #4b8dff, #2663eb); box-shadow: 0 8px 18px #2563eb60; }
+.sql-tools-button:disabled { opacity: .42; }
+.sql-tools-menu { position: absolute; top: 40px; right: 0; min-width: 206px; padding: 5px; border: 1px solid var(--hairline);
+  border-radius: 10px; background: var(--dialog); color: var(--text); box-shadow: var(--popover-shadow); font-size: 12.5px;
+  animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.sql-tools-menu hr { margin: 4px 6px; border: 0; border-top: 1px solid var(--hairline); }
+.sql-tools-switch { display: flex; align-items: center; gap: 8px; padding: 7px 10px; border-radius: var(--radius-sm); cursor: pointer; white-space: nowrap; }
+.sql-tools-switch:hover { background: var(--hover); }
+.sql-tools-switch > span:first-of-type { flex: 1; }
+.sql-tools-switch input { position: absolute; opacity: 0; pointer-events: none; }
+.sql-tools-toggle { position: relative; width: 28px; height: 16px; border-radius: 8px; background: color-mix(in srgb, var(--muted) 45%, transparent); transition: background .15s; }
+.sql-tools-toggle::after { content: ''; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px #0003; transition: transform .15s; }
+.sql-tools-switch input:checked + .sql-tools-toggle { background: var(--focus); }
+.sql-tools-switch input:checked + .sql-tools-toggle::after { transform: translateX(12px); }
+.sql-tools-switch input:focus-visible + .sql-tools-toggle { outline: 2px solid var(--focus); outline-offset: 2px; }
+.sql-tools-item { display: flex; align-items: center; gap: 8px; width: 100%; padding: 7px 10px; border: 0; border-radius: var(--radius-sm);
+  background: transparent; color: var(--text); font-size: 12.5px; text-align: left; white-space: nowrap; }
+.sql-tools-item:hover { background: var(--hover); }
+.sql-tools-item svg { color: #6366f1; }

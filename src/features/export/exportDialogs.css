@@ -1,0 +1,14 @@
+.export-watermark-dialog { width: 460px; }
+.export-watermark-dialog .dialog-heading h2 svg { color: var(--focus); }
+.export-watermark-dialog .export-watermark-message { margin: 14px 0 12px; }
+.export-watermark-sample {
+  height: 68px; border: 1px solid var(--hairline); border-radius: 10px; overflow: hidden; position: relative;
+  background: repeating-linear-gradient(0deg, transparent 0 13px, color-mix(in srgb, var(--border) 55%, transparent) 13px 14px), var(--canvas);
+  box-shadow: inset 0 1px 3px #0000000a;
+}
+.export-watermark-sample span {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 15px; letter-spacing: 0.02em; color: var(--muted); opacity: 0.55; transform: rotate(-8deg);
+}
+.export-watermark-remember { display: flex; align-items: center; gap: 8px; margin-top: 14px; color: var(--muted); font-size: 12px; }
+.export-watermark-remember input { margin: 0; accent-color: var(--focus); }

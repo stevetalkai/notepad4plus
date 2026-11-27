@@ -1,0 +1,38 @@
+.json-explorer-search.is-address { cursor: text; }
+.json-explorer-search input { flex: 1 1 auto; min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: inherit; font: inherit; }
+.json-explorer-search:focus-within { border-color: var(--focus); box-shadow: 0 0 0 2px var(--ring); }
+.json-explorer-search-scope { height: 30px; min-width: 0; max-width: 100px; padding: 0 8px; border: 1px solid var(--json-border); border-radius: var(--radius-md); background: var(--canvas); color: var(--text); font: inherit; }
+.json-explorer-search-results { position: absolute; z-index: 8; top: 51px; right: 10px; left: 10px; max-height: min(320px, 52vh); overflow: auto; border: 1px solid var(--hairline); border-radius: 10px; background: var(--canvas); box-shadow: var(--popover-shadow); animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.json-explorer-search-summary { position: sticky; z-index: 1; top: 0; padding: 7px 10px; border-bottom: 1px solid var(--json-border); background: var(--sidebar); color: var(--json-muted); font-size: 11px; }
+.json-explorer-search-result { display: flex; width: 100%; min-width: 0; flex-direction: column; align-items: stretch; gap: 3px; padding: 8px 10px; border: 0; border-bottom: 1px solid var(--json-border); border-radius: 0; background: transparent; color: inherit; text-align: left; }
+.json-explorer-search-result > span, .json-explorer-search-result > small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.json-explorer-search-result > span { font: 11px ui-monospace, monospace; }
+.json-explorer-search-result > small { color: var(--json-muted); }
+.json-explorer-search .json-explorer-breadcrumbs { flex: 1 1 auto; padding: 3px 1px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+.json-explorer-search .json-explorer-breadcrumbs::-webkit-scrollbar { display: none; }
+.json-explorer-breadcrumbs > span { display: inline-flex; align-items: center; }
+.json-explorer-breadcrumb-separator { margin: 0 2px; color: var(--json-muted); }
+.json-explorer-breadcrumbs button.is-view-root { color: var(--text); font-weight: 650; }
+.json-explorer-related { display: grid; gap: 7px; padding: 0 10px 10px; border-top: 0; font-size: 11px; }
+.json-explorer-related-heading, .json-explorer-related-types, .json-explorer-related-samples { display: flex; min-width: 0; align-items: center; gap: 7px; flex-wrap: wrap; }
+.json-explorer-related-heading strong { display: inline-flex; align-items: center; gap: 4px; }
+.json-explorer-related-heading code { color: var(--json-muted); font: 11px ui-monospace, monospace; overflow-wrap: anywhere; }
+
+.json-explorer-related-summary, .json-explorer-related-sample-count { color: var(--json-muted); }
+.json-explorer-related-sample-count { font-variant-numeric: tabular-nums; }
+.json-explorer-related-samples button { display: inline-flex; max-width: 180px; align-items: center; justify-content: flex-start; gap: 5px; overflow: hidden; padding: 3px 7px; border: 1px solid var(--json-border); border-radius: 6px; background: var(--canvas); color: var(--text); font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.json-explorer-related-samples .json-explorer-related-copy { border-color: var(--script); font-weight: 650; }
+.json-explorer-type-badge.is-outline { gap: 5px; padding: 2px 6px; border: 1px solid currentColor; color: var(--json-type); }
+.json-explorer-type-count { font-variant-numeric: tabular-nums; font-weight: 650; }
+.json-explorer-type-dot { width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: var(--muted); }
+.json-explorer-type-dot.type-object { background: #2563eb; }
+.json-explorer-type-dot.type-array { background: #7c3aed; }
+.json-explorer-type-dot.type-string { background: #059669; }
+.json-explorer-type-dot.type-number { background: #d97706; }
+.json-explorer-type-dot.type-boolean { background: #db2777; }
+:root[data-theme='dark'] .json-explorer-type-badge.is-outline.type-object { --json-type: #93c5fd; }
+:root[data-theme='dark'] .json-explorer-type-badge.is-outline.type-array { --json-type: #c4b5fd; }
+:root[data-theme='dark'] .json-explorer-type-badge.is-outline.type-string { --json-type: #6ee7b7; }
+:root[data-theme='dark'] .json-explorer-type-badge.is-outline.type-number { --json-type: #fcd34d; }
+:root[data-theme='dark'] .json-explorer-type-badge.is-outline.type-boolean { --json-type: #f9a8d4; }
+:root[data-theme='dark'] .json-explorer-type-badge.is-outline.type-null { --json-type: #cbd5e1; }

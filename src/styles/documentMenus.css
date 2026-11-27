@@ -1,0 +1,45 @@
+.app-popover { position: relative; flex-shrink: 0; }
+.app-popover > summary { display: flex; align-items: center; cursor: pointer; list-style: none; border-radius: 5px; }
+.app-popover > summary::-webkit-details-marker { display: none; }
+.app-popover > summary:hover { background: var(--hover); }
+.app-popover > summary[aria-disabled="true"] { opacity: .5; cursor: default; }
+.popover-content { display: none; }
+.app-popover[open] > .popover-content { display: block; position: absolute; z-index: 15; background: var(--dialog); border: 1px solid var(--hairline); border-radius: 10px; padding: 6px; box-shadow: var(--popover-shadow); min-width: 164px; max-height: min(720px, 80vh); overflow-y: auto; animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.popover-content button, .tab-context-menu button { display: flex; justify-content: flex-start; width: 100%; padding: 6px 10px; border: 0; border-radius: var(--radius-sm); background: transparent; text-align: left; font-size: 12px; }
+.popover-content button svg, .tab-context-menu button svg { color: var(--muted); }
+.popover-content button:not(:disabled):hover svg, .popover-content button:not(:disabled):focus-visible svg,
+.tab-context-menu button:not(:disabled):hover svg, .tab-context-menu button:not(:disabled):focus-visible svg { color: var(--focus); }
+.popover-content button:disabled, .tab-context-menu button:disabled { opacity: .4; }
+.popover-content button[aria-checked="true"] { color: var(--file); font-weight: 600; background: color-mix(in srgb, var(--file) 9%, transparent); }
+.popover-content button[aria-checked="true"] svg { color: var(--file); }
+.menu-section { margin: 4px 10px; padding-top: 4px; font-size: 11px; font-weight: 600; color: var(--muted); }
+.menu-hint { font-size: 11px; color: var(--muted); margin: 6px 10px; white-space: normal; line-height: 1.6; }
+.status-bar > .app-popover > summary { padding: 3px 5px; }
+.status-bar .popover-content { bottom: 26px; right: -12px; color: var(--text); }
+.status-bar .encoding-menu .popover-content { width: 230px; }
+.status-bar .language-menu .popover-content { width: 230px; }
+.status-bar .status-toggle { border: 0; padding: 3px 5px; border-radius: 5px; background: none; color: var(--muted); font-size: 11px; }
+.status-bar .status-toggle[aria-pressed="true"] { color: var(--focus); background: var(--pressed); font-weight: 550; }
+.status-bar .status-toggle:disabled { opacity: .5; }
+.recent-menu > summary { height: 25px; padding: 0 4px; color: var(--muted); }
+.recent-menu .popover-content { top: 30px; left: -70px; width: 330px; }
+.compare-menu .popover-content { top: 30px; right: 0; width: 250px; }
+.recent-files button { display: flex; width: 100%; justify-content: flex-start; border: 0; border-radius: var(--radius-sm); background: transparent; padding: 6px 8px; text-align: left; gap: 9px; }
+.recent-file-caption { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.recent-file-caption > * { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.recent-files small { color: var(--muted); font-size: 10px; }
+.recent-files .clear-recent { border-top: 1px solid var(--hairline); margin-top: 4px; border-radius: 0; padding-top: 9px; }
+.tab-pin { color: var(--muted); flex-shrink: 0; }
+.tab-close:disabled { opacity: .35; }
+.tab-split { height: 18px; width: 18px; padding: 0; border: 0; border-radius: 5px; background: transparent; color: var(--muted); visibility: hidden; }
+.tab-split:not(:disabled):hover { color: var(--focus); background: color-mix(in srgb, var(--focus) 12%, transparent); }
+.document-tab:hover .tab-split, .document-tab:focus-within .tab-split { visibility: visible; }
+.document-tab.is-dragging { opacity: .55; }
+.document-tab { touch-action: none; user-select: none; }
+.tab-context-menu { position: fixed; z-index: 20; min-width: 188px; padding: 5px; background: var(--dialog); border: 1px solid var(--hairline); border-radius: 10px; box-shadow: var(--popover-shadow); animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.tab-context-menu button:first-child, .tab-context-menu button:last-child { border-bottom: 1px solid var(--hairline); border-radius: 0; padding-bottom: 8px; margin-bottom: 4px; }
+.tab-context-menu button:last-child { border-bottom: 0; border-top: 1px solid var(--hairline); padding: 8px 10px 6px; margin: 4px 0 0; }
+.close-batch-list { max-height: 250px; overflow-y: auto; padding-left: 18px; line-height: 1.8; color: var(--muted); }
+.dialog-recent .recent-files { margin-top: 16px; min-width: 360px; max-height: 430px; overflow-y: auto; }
+.recovery-warning { color: var(--text); border-left: 3px solid var(--script); padding-left: 10px; }
+.app-dialog .quit-recovery-warning { color: var(--text); border-left: 3px solid var(--script); padding-left: 10px; }

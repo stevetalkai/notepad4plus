@@ -1,0 +1,8 @@
+.markdown-preview-context-menu {
+  position: fixed; z-index: 9999; min-width: 196px; padding: 5px; overflow: auto;
+  background: var(--dialog); color: var(--text); border: 1px solid var(--hairline); border-radius: 10px;
+  box-shadow: var(--popover-shadow); font-size: 12.5px; animation: ui-fade-in var(--dur-fast) var(--ease-out);
+}
+.markdown-preview-context-menu button { display: flex; justify-content: flex-start; width: 100%; padding: 6px 10px; border: 0; border-radius: var(--radius-sm); background: transparent; font-size: 12.5px; white-space: nowrap; }
+.markdown-preview-context-menu button:hover:not(:disabled) { background: var(--hover); }
+.markdown-preview-context-menu button:disabled { opacity: .45; }

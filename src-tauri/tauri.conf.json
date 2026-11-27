@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "notePad++++ Dev",
+  "version": "0.1.0",
+  "identifier": "com.notepadplusplus.rebuild.dev",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build:desktop",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{
+      "label": "main",
+      "title": "notePad++++ · 开发版",
+      "width": 1280,
+      "height": 800,
+      "minWidth": 900,
+      "minHeight": 600,
+      "visible": false
+    }],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https: http: markdown-image: document-image: http://document-image.localhost; font-src 'self' data:; frame-src 'self' html-preview: http://html-preview.localhost; worker-src 'self' blob:; connect-src ipc: http://ipc.localhost",
+      "capabilities": ["main", "script"]
+    }
+  },
+  "bundle": {
+    "active": false,
+    "resources": { "bundle/third-party-licenses/": "third-party-licenses/" },
+    "icon": ["icons/icon.icns", "icons/icon.png"],
+    "targets": ["nsis", "appimage", "deb"],
+    "fileAssociations": [{
+      "ext": ["nppscript"],
+      "name": "notePad++++ Script",
+      "description": "notePad++++ script package",
+      "role": "Editor",
+      "mimeType": "application/vnd.notepadpppp.script+json"
+    }],
+    "windows": {
+      "nsis": { "installerHooks": "bundle/windows/hooks.nsh" }
+    },
+    "linux": {
+      "deb": {
+        "desktopTemplate": "bundle/linux/main.desktop",
+        "files": { "/usr/share/mime/packages/notepadplus-script.xml": "bundle/linux/notepad-script.xml" },
+        "postInstallScript": "bundle/linux/postinst",
+        "postRemoveScript": "bundle/linux/postrm"
+      },
+      "appimage": {
+        "files": { "/usr/share/mime/packages/notepadplus-script.xml": "bundle/linux/notepad-script.xml" }
+      }
+    }
+  }
+}

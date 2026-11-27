@@ -1,0 +1,66 @@
+notePad+++ — Swift derived-code attribution
+
+This file is a project-maintained attribution and modification notice. It is
+not an upstream Swift NOTICE file.
+
+Derived JavaScript implementation:
+  src/features/textDiff/linearSpaceMyers.js
+Feature wrapper and regression tests:
+  src/features/textDiff/lineDiff.js
+  src/features/textDiff/lineDiff.test.js
+
+Upstream copyright:
+  Copyright (c) 2015 - 2019 Apple Inc. and the Swift project authors.
+Upstream license:
+  Apache License v2.0 with Runtime Library Exception.
+  The complete, unmodified upstream LICENSE.txt is distributed beside this
+  notice as Swift-LICENSE.txt.
+Upstream authors:
+  https://swift.org/CONTRIBUTORS.txt
+
+Exact upstream source:
+  Repository: https://github.com/swiftlang/swift
+  Path: stdlib/public/core/Diffing.swift
+  Commit: 453277eb74bf700b9558dabd8261a264ee7e4f2e
+  Source's last-change committer date: 2026-04-17T05:37:54Z
+  https://github.com/swiftlang/swift/blob/453277eb74bf700b9558dabd8261a264ee7e4f2e/stdlib/public/core/Diffing.swift
+  https://raw.githubusercontent.com/swiftlang/swift/453277eb74bf700b9558dabd8261a264ee7e4f2e/stdlib/public/core/Diffing.swift
+  Bytes: 21674
+  SHA-256: 8fe70104b328255c6ef31417ac05fd4417216a08b20160c2f13c5289cc1b03d5
+
+Provenance verification:
+  GitHub's commits API was queried for the most recent commit affecting
+  stdlib/public/core/Diffing.swift:
+  https://api.github.com/repos/swiftlang/swift/commits?path=stdlib%2Fpublic%2Fcore%2FDiffing.swift&per_page=1
+  The source downloaded at the commit above is byte-for-byte identical to the
+  previously downloaded local audit artifact:
+  TauriApp/test-artifacts/r07-diff-swift-stdlib-source.swift
+  Both copies have the source SHA-256 shown above.
+
+Exact upstream license:
+  https://raw.githubusercontent.com/swiftlang/swift/453277eb74bf700b9558dabd8261a264ee7e4f2e/LICENSE.txt
+  Bytes: 11751
+  SHA-256: 770af8291f708538d8ff885a0bbc4e045cd700531741c4f99528d435c14d7f55
+  GitHub's contents API at that same commit lists no NOTICE-named file at the
+  repository root or in the source's ancestor directories stdlib, stdlib/public,
+  and stdlib/public/core. This project notice therefore documents attribution;
+  it does not claim to reproduce an upstream NOTICE.
+
+Modification notice:
+  Swift's DoubleKVector, EditGraphRect, LinearMyers and _linearSpaceMyers were
+  translated to JavaScript for the notePad+++ Tauri implementation. Swift
+  buffer access is represented by a single Float64Array holding the two search
+  vectors, and an explicit iterative stack represents the divided edit graph.
+  The traversal order, middle-snake search and equal-cost branch choices are
+  retained. Results contain removal and insertion offsets rather than Swift
+  CollectionDifference values; no per-depth trace or approximate fallback is
+  used.
+
+  The feature wrapper compares NFC-normalized line keys to preserve Swift
+  String canonical equivalence while retaining unnormalized input line text
+  for display. It separately computes complete line statistics, context folds,
+  visible-row truncation and display row identifiers using the application's
+  original TextDiffEngine behavior. Regression tests include offset examples
+  obtained from Swift, reconstruction/shortest-edit checks, and bounded-heap
+  execution. These JavaScript adaptations and tests are changes made by this
+  project and are not represented as upstream Swift code.

@@ -1,0 +1,42 @@
+{
+  "locale": "pt-BR",
+  "monacoVersion": "0.54.0",
+  "modules": 172,
+  "positions": 2033,
+  "uniqueModuleKeys": 1986,
+  "baselinePositions": 2031,
+  "additionPositions": 2,
+  "missingPositions": 0,
+  "numericParameterErrors": 0,
+  "keysSha256": "62c60e49fd1c000402eba046296308a31095d175ccd95deca4a854f39f7ac0ff",
+  "englishMessagesSha256": "34ad485d1f31320f19f0f341d55d7ee293f42bd2089c49578ce6983c31bd8052",
+  "translatedContentSha256": "6a16b2f12fd97f2ba67c3e7b68d8e9c544967fdbf4f5da9de622fe6c7e81ea99",
+  "resourceSha256": "9072a3a1fdf8c3e0e95b814b65e40da9baf825350865f709d571ea21996ccdcf",
+  "resourceBytes": 125124,
+  "sources": [
+    {
+      "id": "baseline",
+      "commit": "bcbd7ad81b5d125fd8c429629763255ad4653c50",
+      "url": "https://raw.githubusercontent.com/microsoft/vscode-loc/bcbd7ad81b5d125fd8c429629763255ad4653c50/i18n/vscode-language-pack-pt-BR/translations/main.i18n.json",
+      "sha256": "b8ee53ad9e8a955e1906468542ec5d2e0de31d0d34db64c08e3b6147e1dee112"
+    },
+    {
+      "id": "two_verified_additions",
+      "commit": "0f157dee0cdcbf58cdf51a221ee94751c7f35e75",
+      "url": "https://raw.githubusercontent.com/microsoft/vscode-loc/0f157dee0cdcbf58cdf51a221ee94751c7f35e75/i18n/vscode-language-pack-pt-BR/translations/main.i18n.json",
+      "sha256": "a43cf042bebd267fe7c9dce3723b13682e1fb745ef1b5632cfadeda57df83869"
+    }
+  ],
+  "additions": {
+    "module": "vs/editor/common/config/editorOptions",
+    "englishMessages": {
+      "inlineSuggest.suppressInSnippetMode": "Controls whether inline suggestions are suppressed when in snippet mode.",
+      "inlineSuggest.emptyResponseInformation": "Controls whether to send request information from the inline suggestion provider."
+    }
+  },
+  "license": {
+    "name": "MIT",
+    "url": "https://raw.githubusercontent.com/microsoft/vscode-loc/0f157dee0cdcbf58cdf51a221ee94751c7f35e75/LICENSE.md",
+    "notice": "LICENSE.vscode-loc.txt"
+  }
+}

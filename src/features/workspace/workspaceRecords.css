@@ -1,0 +1,15 @@
+.workspace-records-menu > summary { width: 22px; height: 22px; justify-content: center; color: var(--muted); border-radius: 5px; }
+.workspace-records-menu .popover-content { top: 27px; left: 0; width: 320px; max-width: calc(100vw - 220px); }
+.workspace-record-list { min-width: 0; }
+.workspace-record-list button { display: flex; align-items: center; gap: 9px; width: 100%; border: 0; border-radius: var(--radius-sm); background: none; text-align: left; padding: 7px 10px; }
+.workspace-record-list button > svg { flex-shrink: 0; color: var(--file); opacity: .82; }
+.workspace-record-list button:hover > svg { opacity: 1; color: var(--focus); }
+.workspace-record-list button > span { min-width: 0; flex: 1; }
+.workspace-record-list strong, .workspace-record-list small { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace-record-list strong { font-size: 12px; font-weight: 500; }
+.workspace-record-list small { margin-top: 3px; font-size: 10px; color: var(--muted); }
+.workspace-record-list .workspace-clear-recents { margin-top: 5px; padding-top: 10px; border-top: 1px solid var(--hairline); border-radius: 0; font-size: 12px; }
+.workspace-records-dialog { width: 430px; max-width: calc(100vw - 40px); }
+.workspace-records-dialog .workspace-record-list { margin-top: 10px; max-height: min(520px, 65vh); overflow: auto; }
+.workspace-favorite-button[aria-pressed="true"] > svg { color: var(--icon-amber); }
+.workspace-records-notice { font-size: 11px; padding: 7px 12px; border-bottom: 1px solid var(--hairline); color: var(--muted); background: color-mix(in srgb, var(--muted) 5%, transparent); }

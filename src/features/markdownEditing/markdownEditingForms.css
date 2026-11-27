@@ -1,0 +1,34 @@
+.app-dialog.markdown-editing-dialog {
+  width: 430px; min-width: 0; max-width: calc(100vw - 48px); max-height: calc(100vh - 48px); margin: auto; padding: 18px 20px;
+  background: var(--dialog); color: var(--text); border: 1px solid var(--hairline); border-radius: var(--radius-xl); box-shadow: var(--panel-shadow); font: inherit; overflow: auto;
+}
+.markdown-editing-dialog::backdrop { background: var(--dialog-backdrop); backdrop-filter: blur(4px); }
+.markdown-editing-dialog form { margin: 0; }
+.markdown-editing-dialog h2 { margin: 0 0 14px; font-size: 14.5px; font-weight: 600; }
+.markdown-editing-field { display: grid; gap: 6px; margin-bottom: 12px; font-size: 12px; }
+.markdown-editing-field input { width: 100%; height: 32px; padding: 6px 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--canvas); color: var(--text); font-size: 13px; }
+.markdown-editing-field input:focus { outline: none; border-color: var(--focus); box-shadow: 0 0 0 2px var(--ring); }
+.markdown-editing-form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px; }
+.markdown-editing-form-actions button { min-width: 72px; height: 30px; padding: 0 13px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--text); font-size: 12.5px; font-weight: 500; }
+.markdown-editing-form-actions button:hover { background: var(--hover); }
+.markdown-editing-form-actions button[type="submit"] { border-color: transparent; background: var(--action-fill); color: white; box-shadow: 0 1px 3px color-mix(in srgb, var(--action-fill) 32%, transparent), inset 0 1px 0 #ffffff28; }
+.markdown-editing-form-actions button:disabled { opacity: .45; }
+.markdown-editing-form-error { margin: 0 0 12px; color: var(--danger, #b54444); font-size: 12px; }
+.app-dialog.markdown-table-dialog { width: min(720px, 92vw); max-height: 80vh; }
+.markdown-table-dialog form { display: flex; flex-direction: column; min-height: 0; }
+.markdown-table-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.markdown-table-grid-scroll { overflow: auto; min-height: 120px; max-height: min(48vh, 420px); margin: 2px 0 12px; border: 1px solid var(--border); border-radius: 6px; }
+.markdown-table-grid { border-collapse: collapse; table-layout: fixed; }
+.markdown-table-grid th, .markdown-table-grid td { padding: 0; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.markdown-table-grid input { display: block; box-sizing: border-box; width: 160px; min-width: 160px; height: 34px; padding: 6px 8px; border: 0; border-radius: 0; background: var(--canvas); color: var(--text); font-size: 13px; font-weight: 400; }
+.markdown-table-grid thead input { font-weight: 600; }
+.markdown-table-alignments th { background: var(--toolbar); }
+.markdown-table-alignment-control { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; width: 160px; padding: 4px; }
+.markdown-table-alignment-control button { height: 24px; padding: 0; border: 1px solid transparent; border-radius: 4px; background: transparent; }
+.markdown-table-alignment-control button.is-active { color: var(--focus); border-color: color-mix(in srgb, var(--focus) 35%, transparent); background: color-mix(in srgb, var(--focus) 10%, transparent); }
+.markdown-table-alignment-icon { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; width: 18px; }
+.markdown-table-alignment-icon.is-center { align-items: center; }
+.markdown-table-alignment-icon.is-right { align-items: flex-end; }
+.markdown-table-alignment-icon span { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 1px; }
+.markdown-table-alignment-icon span:nth-child(2) { width: 12px; }
+.markdown-table-alignment-icon span:nth-child(3) { width: 15px; }

@@ -1,0 +1,4497 @@
+{
+  "app.split_open": {
+    "source": "app.open_in_secondary_editor",
+    "params": []
+  },
+  "app.split_swap": {
+    "source": "app.swap_split_editors",
+    "params": []
+  },
+  "app.compare_with_saved": {
+    "source": "app.compare_unsaved_changes",
+    "params": []
+  },
+  "app.compare_with_clipboard": {
+    "source": "app.compare_with_clipboard",
+    "params": []
+  },
+  "app.clipboard_content": {
+    "source": "app.clipboard_content",
+    "params": []
+  },
+  "app.compare_side_by_side": {
+    "source": "app.side_by_side",
+    "params": []
+  },
+  "app.compare_inline": {
+    "source": "app.inline",
+    "params": []
+  },
+  "app.open_file": {
+    "source": "app.open_file",
+    "params": []
+  },
+  "app.save": {
+    "source": "app.save",
+    "params": []
+  },
+  "app.save_as": {
+    "source": "app.save_as",
+    "params": []
+  },
+  "app.new_tab": {
+    "source": "app.new_tab",
+    "params": []
+  },
+  "app.close_tab": {
+    "source": "app.close_tab",
+    "params": []
+  },
+  "app.search": {
+    "source": "app.search",
+    "params": []
+  },
+  "app.bookmarks": {
+    "source": "app.bookmarks",
+    "params": []
+  },
+  "app.symbols": {
+    "source": "app.symbol_list",
+    "params": []
+  },
+  "app.minimap": {
+    "source": "app.minimap",
+    "params": []
+  },
+  "app.column_selection": {
+    "source": "app.column",
+    "params": []
+  },
+  "app.snippets": {
+    "source": "app.snippets",
+    "params": []
+  },
+  "app.preview": {
+    "source": "app.preview",
+    "params": []
+  },
+  "app.file_history": {
+    "source": "app.file_history",
+    "params": []
+  },
+  "app.ai": {
+    "source": "app.ai",
+    "params": []
+  },
+  "app.command_palette": {
+    "source": "app.command_palette",
+    "params": []
+  },
+  "app.settings": {
+    "source": "app.settings",
+    "params": []
+  },
+  "app.about": {
+    "source": "app.about_short",
+    "params": []
+  },
+  "app.open_folder": {
+    "source": "app.open_folder",
+    "params": []
+  },
+  "app.shortcut_open": {
+    "source": "app.open_file",
+    "params": []
+  },
+  "app.shortcut_new": {
+    "source": "app.new_tab",
+    "params": []
+  },
+  "app.shortcut_save": {
+    "source": "app.save",
+    "params": []
+  },
+  "app.character_count": {
+    "source": "app.placeholder_chars",
+    "params": [
+      "count"
+    ]
+  },
+  "app.cancel": {
+    "source": "app.cancel",
+    "params": []
+  },
+  "app.ok": {
+    "source": "app.ok",
+    "params": []
+  },
+  "app.large_file_mode_notice_title": {
+    "source": "app.large_file_mode_notice_title",
+    "params": [
+      "name"
+    ]
+  },
+  "app.large_file_mode_notice_dont_show_again": {
+    "source": "app.large_file_mode_notice_dont_show_again",
+    "params": []
+  },
+  "app.large_file_mode_notice_close_accessibility": {
+    "source": "app.large_file_mode_notice_close_accessibility",
+    "params": []
+  },
+  "app.close_prompt": {
+    "source": "app.unsaved_changes_title",
+    "params": [
+      "name"
+    ]
+  },
+  "app.discard": {
+    "source": "app.discard",
+    "params": []
+  },
+  "app.error_title": {
+    "source": "app.error",
+    "params": []
+  },
+  "app.find": {
+    "source": "app.find",
+    "params": []
+  },
+  "app.replace": {
+    "source": "app.replace",
+    "params": []
+  },
+  "app.undo": {
+    "source": "app.undo",
+    "params": []
+  },
+  "app.redo": {
+    "source": "app.redo",
+    "params": []
+  },
+  "app.cut": {
+    "source": "app.cut",
+    "params": []
+  },
+  "app.copy": {
+    "source": "app.copy",
+    "params": []
+  },
+  "app.paste": {
+    "source": "app.paste",
+    "params": []
+  },
+  "app.encoding_menu": {
+    "source": "app.file_label_encoding",
+    "params": []
+  },
+  "app.redecode_encoding": {
+    "source": "app.encoding_menu_redecode_as",
+    "params": []
+  },
+  "app.save_encoding": {
+    "source": "app.encoding_menu_save_as",
+    "params": []
+  },
+  "app.recent_files": {
+    "source": "app.open_recent",
+    "params": []
+  },
+  "app.no_recent_files": {
+    "source": "app.no_recent_files",
+    "params": []
+  },
+  "app.clear_recent_files": {
+    "source": "app.clear_recent_files",
+    "params": []
+  },
+  "app.reopen_closed": {
+    "source": "app.reopen_last_closed_tab",
+    "params": []
+  },
+  "app.toggle_pin": {
+    "source": "app.quickaction.pin_unpin_tab",
+    "params": []
+  },
+  "app.pin_tab": {
+    "source": "app.pin_tab",
+    "params": []
+  },
+  "app.unpin_tab": {
+    "source": "app.unpin_tab",
+    "params": []
+  },
+  "app.close_other_tabs": {
+    "source": "app.close_other_tabs",
+    "params": []
+  },
+  "app.close_right_tabs": {
+    "source": "app.close_tabs_to_the_right",
+    "params": []
+  },
+  "app.close_all_tabs": {
+    "source": "app.close_all_tabs",
+    "params": []
+  },
+  "app.save_all": {
+    "source": "app.save_all",
+    "params": []
+  },
+  "app.history_preview": {
+    "source": "app.file_history_preview",
+    "params": []
+  },
+  "app.delete_snapshot": {
+    "source": "app.delete_snapshot",
+    "params": []
+  },
+  "app.duplicate_line": {
+    "source": "app.duplicate_line",
+    "params": []
+  },
+  "app.delete_current_line": {
+    "source": "app.delete_current_line",
+    "params": []
+  },
+  "app.move_line_up": {
+    "source": "app.move_line_up",
+    "params": []
+  },
+  "app.move_line_down": {
+    "source": "app.move_line_down",
+    "params": []
+  },
+  "app.join_lines": {
+    "source": "app.join_lines",
+    "params": []
+  },
+  "app.toggle_line_comment": {
+    "source": "app.toggle_line_comment",
+    "params": []
+  },
+  "app.spaces_to_tabs": {
+    "source": "app.spaces_to_tabs",
+    "params": []
+  },
+  "app.tabs_to_spaces": {
+    "source": "app.tabs_to_spaces",
+    "params": []
+  },
+  "app.format": {
+    "source": "app.format_document",
+    "params": []
+  },
+  "app.fold_all": {
+    "source": "app.fold_all",
+    "params": []
+  },
+  "app.unfold_all": {
+    "source": "app.unfold_all",
+    "params": []
+  },
+  "app.goto_line": {
+    "source": "app.goto_line",
+    "params": []
+  },
+  "app.goto_symbol": {
+    "source": "app.quickaction.go_to_symbol",
+    "params": []
+  },
+  "app.select_all": {
+    "source": "app.select_all",
+    "params": []
+  },
+  "app.language_automatic": {
+    "source": "app.language_auto",
+    "params": [],
+    "overrides": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "sv"
+    ]
+  },
+  "app.word_wrap": {
+    "source": "app.word_wrap",
+    "params": []
+  },
+  "app.settings_appearance": {
+    "source": "settings.tab.appearance",
+    "params": []
+  },
+  "app.settings_editor": {
+    "source": "settings.tab.editor",
+    "params": []
+  },
+  "app.font_size": {
+    "source": "settings.editor.font_size",
+    "params": []
+  },
+  "app.font_size_value": {
+    "source": "settings.editor.font_size_value",
+    "params": [
+      "size"
+    ]
+  },
+  "app.reset_font_size": {
+    "source": "app.reset_font_size",
+    "params": []
+  },
+  "app.tab_width": {
+    "source": "settings.editor.tab_width",
+    "params": []
+  },
+  "app.editor_display": {
+    "source": "settings.editor.section_display",
+    "params": []
+  },
+  "app.line_numbers": {
+    "source": "settings.editor.show_line_numbers",
+    "params": []
+  },
+  "app.sticky_scroll": {
+    "source": "settings.editor.sticky_scroll",
+    "params": []
+  },
+  "app.bracket_pair_colorization": {
+    "source": "settings.editor.bracket_colorization",
+    "params": []
+  },
+  "app.auto_closing_brackets": {
+    "source": "settings.editor.auto_close_brackets",
+    "params": []
+  },
+  "app.indent_guides": {
+    "source": "settings.editor.indent_guides",
+    "params": []
+  },
+  "app.cursor_blinking": {
+    "source": "settings.editor.cursor_blinking",
+    "params": []
+  },
+  "app.cursor_blink": {
+    "source": "settings.editor.cursor_blink",
+    "params": []
+  },
+  "app.cursor_smooth": {
+    "source": "settings.editor.cursor_smooth",
+    "params": []
+  },
+  "app.cursor_solid": {
+    "source": "settings.editor.cursor_solid",
+    "params": []
+  },
+  "app.cursor_expand": {
+    "source": "settings.editor.cursor_expand",
+    "params": []
+  },
+  "app.whitespace": {
+    "source": "settings.editor.show_whitespace",
+    "params": []
+  },
+  "app.whitespace_none": {
+    "source": "settings.editor.whitespace_none",
+    "params": []
+  },
+  "app.whitespace_boundary": {
+    "source": "settings.editor.whitespace_boundary",
+    "params": []
+  },
+  "app.whitespace_all": {
+    "source": "settings.editor.whitespace_all",
+    "params": []
+  },
+  "app.editor_save": {
+    "source": "app.save",
+    "params": []
+  },
+  "app.auto_save": {
+    "source": "settings.editor.auto_save",
+    "params": []
+  },
+  "app.auto_save_off": {
+    "source": "settings.editor.auto_save_off",
+    "params": []
+  },
+  "app.show_rulers": {
+    "source": "settings.editor.column_rulers",
+    "params": []
+  },
+  "app.rulers_columns": {
+    "source": "settings.editor.column_rulers_hint",
+    "params": []
+  },
+  "app.scroll_beyond_last_line": {
+    "source": "settings.editor.scroll_past_last_line",
+    "params": []
+  },
+  "app.font_ligatures": {
+    "source": "settings.editor.font_ligatures",
+    "params": []
+  },
+  "app.document_stats": {
+    "source": "app.document_stats",
+    "params": []
+  },
+  "app.stat_characters": {
+    "source": "app.stat_characters",
+    "params": []
+  },
+  "app.stat_chars_no_spaces": {
+    "source": "app.stat_chars_no_spaces",
+    "params": []
+  },
+  "app.stat_words": {
+    "source": "app.stat_words",
+    "params": []
+  },
+  "app.stat_lines": {
+    "source": "app.stat_lines",
+    "params": []
+  },
+  "app.auto_save_one_minute": {
+    "source": "settings.editor.auto_save_1m",
+    "params": []
+  },
+  "app.auto_save_five_minutes": {
+    "source": "settings.editor.auto_save_5m",
+    "params": []
+  },
+  "app.highlight_fullwidth_punctuation": {
+    "source": "settings.editor.highlight_fullwidth_punctuation",
+    "params": []
+  },
+  "app.fullwidth_scope_code": {
+    "source": "settings.editor.fullwidth_scope_code",
+    "params": []
+  },
+  "app.fullwidth_scope_all": {
+    "source": "settings.editor.fullwidth_scope_all",
+    "params": []
+  },
+  "app.settings_snippets": {
+    "source": "settings.tab.snippets",
+    "params": []
+  },
+  "app.snippets_new_name": {
+    "source": "settings.snippets.new_name",
+    "params": []
+  },
+  "app.snippets_untitled": {
+    "source": "settings.snippets.untitled",
+    "params": []
+  },
+  "app.snippets_empty": {
+    "source": "settings.snippets.empty",
+    "params": []
+  },
+  "app.snippets_select_prompt": {
+    "source": "settings.snippets.select_prompt",
+    "params": []
+  },
+  "app.snippets_field_name": {
+    "source": "settings.snippets.field_name",
+    "params": []
+  },
+  "app.snippets_field_prefix": {
+    "source": "settings.snippets.field_prefix",
+    "params": []
+  },
+  "app.snippets_field_content": {
+    "source": "settings.snippets.field_content",
+    "params": []
+  },
+  "app.snippets_name_placeholder": {
+    "source": "settings.snippets.name_placeholder",
+    "params": []
+  },
+  "app.snippets_prefix_placeholder": {
+    "source": "settings.snippets.prefix_placeholder",
+    "params": []
+  },
+  "app.snippets_delete": {
+    "source": "settings.snippets.delete",
+    "params": []
+  },
+  "app.insert_snippet": {
+    "source": "app.insert_snippet",
+    "params": []
+  },
+  "app.manage_snippets": {
+    "source": "app.manage_snippets",
+    "params": []
+  },
+  "app.search_snippets": {
+    "source": "app.search_snippets",
+    "params": []
+  },
+  "app.no_snippets_title": {
+    "source": "app.no_snippets_title",
+    "params": []
+  },
+  "app.no_snippets_open_settings": {
+    "source": "app.no_snippets_open_settings",
+    "params": []
+  },
+  "app.no_results": {
+    "source": "app.no_results",
+    "params": []
+  },
+  "app.clear_search": {
+    "source": "app.clear_search",
+    "params": []
+  },
+  "app.file_information": {
+    "source": "app.file_information",
+    "params": []
+  },
+  "app.file_section_file": {
+    "source": "app.file_section_file",
+    "params": []
+  },
+  "app.file_section_content": {
+    "source": "app.file_section_content",
+    "params": []
+  },
+  "app.file_section_checksums": {
+    "source": "app.file_section_checksums",
+    "params": []
+  },
+  "app.file_hash_calculating": {
+    "source": "app.file_hash_calculating",
+    "params": []
+  },
+  "app.file_label_name": {
+    "source": "app.file_label_name",
+    "params": []
+  },
+  "app.file_label_path": {
+    "source": "app.file_label_path",
+    "params": []
+  },
+  "app.file_label_size": {
+    "source": "app.file_label_size",
+    "params": []
+  },
+  "app.file_label_encoding": {
+    "source": "app.file_label_encoding",
+    "params": []
+  },
+  "app.file_label_line_endings": {
+    "source": "app.file_label_line_endings",
+    "params": []
+  },
+  "app.file_label_language": {
+    "source": "app.file_label_language",
+    "params": []
+  },
+  "app.content_lines": {
+    "source": "app.content_lines",
+    "params": []
+  },
+  "app.content_words": {
+    "source": "app.content_words",
+    "params": []
+  },
+  "app.content_characters": {
+    "source": "app.content_characters",
+    "params": []
+  },
+  "app.content_characters_no_spaces": {
+    "source": "app.content_characters_no_spaces",
+    "params": []
+  },
+  "app.bookmarks_open_hint": {
+    "source": "app.double_click_to_jump",
+    "params": []
+  },
+  "app.bookmark_scope": {
+    "source": "app.bookmarks_scope",
+    "params": []
+  },
+  "app.bookmarks_scope_file": {
+    "source": "app.current_file",
+    "params": []
+  },
+  "app.bookmarks_scope_workspace": {
+    "source": "app.workspace",
+    "params": []
+  },
+  "app.toggle_bookmark": {
+    "source": "app.toggle_bookmark",
+    "params": []
+  },
+  "app.clear_bookmarks": {
+    "source": "app.clear",
+    "params": []
+  },
+  "app.bookmarks_empty": {
+    "source": "app.bookmarks_no_file",
+    "params": []
+  },
+  "app.add_bookmark": {
+    "source": "app.gutter_menu_add_bookmark",
+    "params": []
+  },
+  "app.remove_bookmark": {
+    "source": "app.gutter_menu_remove_bookmark",
+    "params": []
+  },
+  "app.remove_line_marker": {
+    "source": "app.gutter_menu_remove_marker",
+    "params": []
+  },
+  "app.line_markers": {
+    "source": "app.line_markers",
+    "params": []
+  },
+  "app.line_marker_green": {
+    "source": "settings.editor.line_marker_green",
+    "params": []
+  },
+  "app.line_marker_blue": {
+    "source": "settings.editor.line_marker_blue",
+    "params": []
+  },
+  "app.line_marker_yellow": {
+    "source": "settings.editor.line_marker_yellow",
+    "params": []
+  },
+  "app.line_marker_red": {
+    "source": "settings.editor.line_marker_red",
+    "params": []
+  },
+  "app.line_marker_purple": {
+    "source": "settings.editor.line_marker_purple",
+    "params": []
+  },
+  "app.line_marker_gray": {
+    "source": "settings.editor.line_marker_gray",
+    "params": []
+  },
+  "app.next_bookmark": {
+    "source": "app.next_bookmark",
+    "params": []
+  },
+  "app.previous_bookmark": {
+    "source": "app.previous_bookmark",
+    "params": []
+  },
+  "app.clear_all_bookmarks": {
+    "source": "app.clear_all_bookmarks",
+    "params": []
+  },
+  "app.show_bookmarks": {
+    "source": "app.show_bookmarks",
+    "params": []
+  },
+  "app.bookmarks_clear_confirm_file_title": {
+    "source": "app.bookmarks_clear_confirm_file_title",
+    "params": []
+  },
+  "app.bookmarks_clear_confirm_workspace_title": {
+    "source": "app.bookmarks_clear_confirm_workspace_title",
+    "params": []
+  },
+  "app.line_markers_all": {
+    "source": "app.line_markers_all",
+    "params": []
+  },
+  "app.line_markers_empty": {
+    "source": "app.line_markers_empty",
+    "params": []
+  },
+  "app.bookmarks_no_workspace": {
+    "source": "app.bookmarks_no_workspace",
+    "params": []
+  },
+  "app.bookmarks_clear_confirm_file_message": {
+    "source": "app.bookmarks_clear_confirm_file_message",
+    "params": [
+      "count"
+    ]
+  },
+  "app.bookmarks_clear_confirm_workspace_message": {
+    "source": "app.bookmarks_clear_confirm_workspace_message",
+    "params": [
+      "count"
+    ]
+  },
+  "app.palette_group_navigation": {
+    "source": "app.quickaction_group.navigation",
+    "params": []
+  },
+  "app.palette_group_file": {
+    "source": "app.quickaction_group.file",
+    "params": []
+  },
+  "app.palette_group_view": {
+    "source": "app.quickaction_group.view",
+    "params": []
+  },
+  "app.palette_group_bookmarks": {
+    "source": "app.quickaction_group.bookmarks",
+    "params": []
+  },
+  "app.palette_group_settings": {
+    "source": "app.quickaction_group.settings",
+    "params": []
+  },
+  "app.palette_placeholder": {
+    "source": "app.command_palette_placeholder",
+    "params": []
+  },
+  "app.palette_try_these": {
+    "source": "app.command_palette_try_these",
+    "params": []
+  },
+  "app.palette_hint_navigate": {
+    "source": "app.command_palette_hint_navigate",
+    "params": []
+  },
+  "app.palette_hint_run": {
+    "source": "app.command_palette_hint_run",
+    "params": []
+  },
+  "app.palette_hint_close": {
+    "source": "app.command_palette_hint_close",
+    "params": []
+  },
+  "app.palette_no_match": {
+    "source": "app.command_palette_no_match",
+    "params": [
+      "query"
+    ]
+  },
+  "app.palette_document_required": {
+    "source": "app.quickaction_unavailable_active_document",
+    "params": []
+  },
+  "app.palette_editor_required": {
+    "source": "app.quickaction_unavailable_editor",
+    "params": []
+  },
+  "app.palette_detail_new_tab": {
+    "source": "app.quickaction.new_tab_subtitle",
+    "params": []
+  },
+  "app.palette_detail_save_file": {
+    "source": "app.quickaction.save_file_subtitle",
+    "params": []
+  },
+  "app.palette_detail_close_current_tab": {
+    "source": "app.quickaction.close_current_tab_subtitle",
+    "params": []
+  },
+  "app.palette_detail_pin_unpin_tab": {
+    "source": "app.quickaction.pin_unpin_tab_subtitle",
+    "params": []
+  },
+  "app.palette_detail_compare_unsaved_changes": {
+    "source": "app.quickaction.compare_unsaved_changes_subtitle",
+    "params": []
+  },
+  "app.palette_detail_compare_with_clipboard": {
+    "source": "app.quickaction.compare_with_clipboard_subtitle",
+    "params": []
+  },
+  "app.palette_detail_zen_mode": {
+    "source": "app.quickaction.zen_mode_subtitle",
+    "params": []
+  },
+  "app.palette_detail_minimal_mode": {
+    "source": "app.quickaction.minimal_mode_subtitle",
+    "params": []
+  },
+  "app.palette_detail_toggle_bookmark": {
+    "source": "app.quickaction.toggle_bookmark_subtitle",
+    "params": []
+  },
+  "app.palette_detail_next_bookmark": {
+    "source": "app.quickaction.next_bookmark_subtitle",
+    "params": []
+  },
+  "app.palette_detail_previous_bookmark": {
+    "source": "app.quickaction.previous_bookmark_subtitle",
+    "params": []
+  },
+  "app.palette_detail_clear_all_bookmarks": {
+    "source": "app.quickaction.clear_all_bookmarks_subtitle",
+    "params": []
+  },
+  "app.palette_detail_go_to_line": {
+    "source": "app.quickaction.go_to_line_subtitle",
+    "params": []
+  },
+  "app.palette_detail_go_to_symbol": {
+    "source": "app.quickaction.go_to_symbol_subtitle",
+    "params": []
+  },
+  "app.open_workspace": {
+    "source": "app.open_workspace",
+    "params": []
+  },
+  "app.refresh_file_tree": {
+    "source": "app.refresh_file_tree",
+    "params": []
+  },
+  "app.close_workspace": {
+    "source": "app.close_workspace",
+    "params": []
+  },
+  "app.folder_tree_load_more": {
+    "source": "app.folder_tree_load_more",
+    "params": []
+  },
+  "app.folder_tree_retry": {
+    "source": "app.folder_tree_retry",
+    "params": []
+  },
+  "app.workspace_loading": {
+    "source": "settings.pro.loading",
+    "params": []
+  },
+  "app.workspace_unreadable": {
+    "source": "app.folder_search_unreadable",
+    "params": []
+  },
+  "app.palette_workspace_required": {
+    "source": "app.quickaction_unavailable_workspace",
+    "params": []
+  },
+  "app.error.workspaceUnavailable": {
+    "source": "app.quickaction_unavailable_workspace",
+    "params": []
+  },
+  "app.error.workspaceMissing": {
+    "source": "app.quickaction_unavailable_workspace",
+    "params": []
+  },
+  "app.error.workspaceLink": {
+    "source": "app.folder_search_symbolic_link",
+    "params": []
+  },
+  "app.workspace_recent_workspaces": {
+    "source": "app.workspace_recent_workspaces",
+    "params": []
+  },
+  "app.workspace_favorites": {
+    "source": "app.workspace_favorites",
+    "params": []
+  },
+  "app.workspace_favorites_and_recents": {
+    "source": "app.workspace_favorites_and_recents",
+    "params": []
+  },
+  "app.favorite_workspace": {
+    "source": "app.favorite_workspace",
+    "params": []
+  },
+  "app.unfavorite_workspace": {
+    "source": "app.unfavorite_workspace",
+    "params": []
+  },
+  "app.open_recent_workspace": {
+    "source": "app.open_recent_workspace",
+    "params": []
+  },
+  "app.no_recent_workspaces": {
+    "source": "app.no_recent_workspaces",
+    "params": []
+  },
+  "app.workspace_clear_recents": {
+    "source": "app.workspace_clear_recents",
+    "params": []
+  },
+  "app.clear_recent_workspaces": {
+    "source": "app.clear_recent_workspaces",
+    "params": []
+  },
+  "app.clear": {
+    "source": "app.clear",
+    "params": []
+  },
+  "app.clear_recent_workspaces_confirm_title": {
+    "source": "app.clear_recent_workspaces_confirm_title",
+    "params": []
+  },
+  "app.workspace_recents_cleared": {
+    "source": "app.workspace_recents_cleared",
+    "params": []
+  },
+  "app.workspace_recent_not_found": {
+    "source": "app.workspace_recent_not_found",
+    "params": []
+  },
+  "app.workspace_favorited_placeholder": {
+    "source": "app.workspace_favorited_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.workspace_unfavorited_placeholder": {
+    "source": "app.workspace_unfavorited_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.workspace_opened_placeholder": {
+    "source": "app.workspace_opened_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.clear_recent_workspaces_confirm_message": {
+    "source": "app.clear_recent_workspaces_confirm_message",
+    "params": [
+      "count"
+    ]
+  },
+  "app.error.workspaceRecordMissing": {
+    "source": "app.workspace_recent_not_found",
+    "params": []
+  },
+  "app.error.workspaceRecordUnavailable": {
+    "source": "app.workspace_recent_not_found",
+    "params": []
+  },
+  "app.bookmarks_cleared_current_file": {
+    "source": "app.bookmarks_cleared_current_file",
+    "params": []
+  },
+  "app.bookmarks_cleared_workspace": {
+    "source": "app.bookmarks_cleared_workspace",
+    "params": []
+  },
+  "app.bookmarks_hint": {
+    "source": "app.bookmarks_hint",
+    "params": []
+  },
+  "app.clear_bookmarks_scope_help": {
+    "source": "app.clear_bookmarks_scope_help",
+    "params": []
+  },
+  "app.line_markers_hint": {
+    "source": "app.line_markers_hint",
+    "params": []
+  },
+  "app.bookmark_file_missing": {
+    "source": "app.bookmark_file_missing",
+    "params": [
+      "name"
+    ]
+  },
+  "app.line_n": {
+    "source": "app.line_n",
+    "params": [
+      "line"
+    ]
+  },
+  "app.workspace_file_locator": {
+    "source": "app.workspace_file_locator",
+    "params": []
+  },
+  "app.workspace_file_locator_title": {
+    "source": "app.workspace_file_locator_title",
+    "params": []
+  },
+  "app.workspace_file_locator_subtitle": {
+    "source": "app.workspace_file_locator_subtitle",
+    "params": []
+  },
+  "app.workspace_file_locator_placeholder": {
+    "source": "app.workspace_file_locator_placeholder",
+    "params": []
+  },
+  "app.workspace_file_locator_empty": {
+    "source": "app.workspace_file_locator_empty",
+    "params": []
+  },
+  "app.workspace_file_locator_no_workspace": {
+    "source": "app.workspace_file_locator_no_workspace",
+    "params": []
+  },
+  "app.locate_in_workspace": {
+    "source": "app.locate_in_workspace",
+    "params": []
+  },
+  "app.current_tab_is_not_saved_yet_cannot_reveal_location": {
+    "source": "app.current_tab_is_not_saved_yet_cannot_reveal_location",
+    "params": []
+  },
+  "app.select": {
+    "source": "app.select",
+    "params": []
+  },
+  "app.open": {
+    "source": "app.open",
+    "params": []
+  },
+  "app.close": {
+    "source": "app.close",
+    "params": []
+  },
+  "app.no_workspace_open": {
+    "source": "app.no_workspace_open",
+    "params": []
+  },
+  "app.placeholder_count_files": {
+    "source": "app.placeholder_count_files",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_file_locator_subtitle_partial": {
+    "source": "app.workspace_file_locator_subtitle_partial",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_index_limit_toast": {
+    "source": "app.workspace_index_limit_toast",
+    "params": [
+      "count"
+    ]
+  },
+  "app.file_does_not_exist_placeholder": {
+    "source": "app.file_does_not_exist_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.workspace_file_not_found_in_tree_placeholder": {
+    "source": "app.workspace_file_not_found_in_tree_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.workspace_file_located_placeholder": {
+    "source": "app.workspace_file_located_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.quick_open": {
+    "source": "app.quick_open",
+    "params": []
+  },
+  "app.quick_open_title": {
+    "source": "app.quick_open_title",
+    "params": []
+  },
+  "app.quick_open_subtitle": {
+    "source": "app.quick_open_subtitle",
+    "params": []
+  },
+  "app.quick_open_placeholder": {
+    "source": "app.quick_open_placeholder",
+    "params": []
+  },
+  "app.quick_open_open_tabs": {
+    "source": "app.quick_open_open_tabs",
+    "params": []
+  },
+  "app.quick_open_recent_files": {
+    "source": "app.quick_open_recent_files",
+    "params": []
+  },
+  "app.quick_open_shortcuts_hint": {
+    "source": "app.quick_open_shortcuts_hint",
+    "params": []
+  },
+  "app.no_matching_files": {
+    "source": "app.no_matching_files",
+    "params": []
+  },
+  "app.nav_previous_file": {
+    "source": "app.nav_previous_file",
+    "params": []
+  },
+  "app.nav_next_file": {
+    "source": "app.nav_next_file",
+    "params": []
+  },
+  "app.placeholder_results": {
+    "source": "app.placeholder_results",
+    "params": [
+      "count"
+    ]
+  },
+  "app.quickaction.quick_open": {
+    "source": "app.quickaction.quick_open",
+    "params": []
+  },
+  "app.compare_mark_as_baseline": {
+    "source": "app.compare_mark_as_baseline",
+    "params": []
+  },
+  "app.compare_with_baseline_placeholder": {
+    "source": "app.compare_with_baseline_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.compare_baseline_marked_placeholder": {
+    "source": "app.compare_baseline_marked_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.compare_read_failed_placeholder": {
+    "source": "app.compare_read_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.new_file_in_workspace": {
+    "source": "filetree.new_file_in_workspace",
+    "params": []
+  },
+  "app.new_file_here": {
+    "source": "filetree.new_file_here",
+    "params": []
+  },
+  "app.duplicate_file": {
+    "source": "filetree.duplicate_file",
+    "params": []
+  },
+  "app.quickaction.new_file_in_workspace": {
+    "source": "app.quickaction.new_file_in_workspace",
+    "params": []
+  },
+  "app.quickaction.new_file_in_workspace_subtitle": {
+    "source": "app.quickaction.new_file_in_workspace_subtitle",
+    "params": []
+  },
+  "app.created_placeholder": {
+    "source": "app.created_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.could_not_create_file_placeholder": {
+    "source": "app.could_not_create_file_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.duplicated_to_placeholder": {
+    "source": "app.duplicated_to_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.duplicate_failed_placeholder": {
+    "source": "app.duplicate_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.rename": {
+    "source": "filetree.rename",
+    "params": []
+  },
+  "app.renamed_placeholder_to_placeholder": {
+    "source": "app.renamed_placeholder_to_placeholder",
+    "params": [
+      "old",
+      "new"
+    ]
+  },
+  "app.rename_failed_placeholder": {
+    "source": "app.rename_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.move_to_trash": {
+    "source": "filetree.move_to_trash",
+    "params": []
+  },
+  "app.save_or_close_before_moving_to_trash_placeholder": {
+    "source": "app.save_or_close_before_moving_to_trash_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.unpin_and_close_before_moving_to_trash_placeholder": {
+    "source": "app.unpin_and_close_before_moving_to_trash_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.close_related_tabs_before_moving_to_trash": {
+    "source": "app.close_related_tabs_before_moving_to_trash",
+    "params": []
+  },
+  "app.moved_to_trash_placeholder": {
+    "source": "app.moved_to_trash_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.delete_failed_placeholder": {
+    "source": "app.delete_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.open_in_editor": {
+    "source": "app.open_in_editor",
+    "params": []
+  },
+  "app.reveal_in_finder": {
+    "source": "app.reveal_in_finder",
+    "params": []
+  },
+  "app.copy_file_path": {
+    "source": "app.copy_file_path",
+    "params": []
+  },
+  "app.copy_file_name": {
+    "source": "app.copy_file_name",
+    "params": []
+  },
+  "app.collapse_all": {
+    "source": "app.collapse_all",
+    "params": []
+  },
+  "app.search_replace": {
+    "source": "app.search_replace",
+    "params": []
+  },
+  "app.find_2": {
+    "source": "app.find_2",
+    "params": []
+  },
+  "app.replace_with": {
+    "source": "app.replace_with",
+    "params": []
+  },
+  "app.enter_replacement_text": {
+    "source": "app.enter_replacement_text",
+    "params": []
+  },
+  "app.enter_regex": {
+    "source": "app.enter_regex",
+    "params": []
+  },
+  "app.enter_keyword": {
+    "source": "app.enter_keyword",
+    "params": []
+  },
+  "app.clear_history": {
+    "source": "app.clear_history",
+    "params": []
+  },
+  "app.find_next": {
+    "source": "app.find_next",
+    "params": []
+  },
+  "app.match_case": {
+    "source": "app.match_case",
+    "params": []
+  },
+  "app.advanced_regex": {
+    "source": "app.advanced_regex",
+    "params": []
+  },
+  "app.search_no_match_hint": {
+    "source": "app.search_no_match_hint",
+    "params": []
+  },
+  "app.search_match_mode": {
+    "source": "app.search_match_mode",
+    "params": []
+  },
+  "app.find_previous": {
+    "source": "app.find_previous",
+    "params": []
+  },
+  "app.replace_current": {
+    "source": "app.replace_current",
+    "params": []
+  },
+  "app.replace_all": {
+    "source": "app.replace_all",
+    "params": []
+  },
+  "app.find_in_current_file": {
+    "source": "app.find_in_current_file",
+    "params": []
+  },
+  "app.search_mode_contains": {
+    "source": "app.search_mode_contains",
+    "params": []
+  },
+  "app.search_mode_starts_with": {
+    "source": "app.search_mode_starts_with",
+    "params": []
+  },
+  "app.search_mode_ends_with": {
+    "source": "app.search_mode_ends_with",
+    "params": []
+  },
+  "app.search_mode_whole_word": {
+    "source": "app.search_mode_whole_word",
+    "params": []
+  },
+  "app.search_mode_line_starts_with": {
+    "source": "app.search_mode_line_starts_with",
+    "params": []
+  },
+  "app.search_mode_line_ends_with": {
+    "source": "app.search_mode_line_ends_with",
+    "params": []
+  },
+  "app.search_mode_whole_line": {
+    "source": "app.search_mode_whole_line",
+    "params": []
+  },
+  "app.search_mode_multi_keyword_line": {
+    "source": "app.search_mode_multi_keyword_line",
+    "params": []
+  },
+  "app.search_mode_multi_keyword_paragraph": {
+    "source": "app.search_mode_multi_keyword_paragraph",
+    "params": []
+  },
+  "app.search_mode_multi_keyword": {
+    "source": "app.search_mode_multi_keyword",
+    "params": []
+  },
+  "app.search_results_current_file": {
+    "source": "app.search_results_current_file",
+    "params": []
+  },
+  "app.result_view": {
+    "source": "app.result_view",
+    "params": []
+  },
+  "app.list": {
+    "source": "app.list",
+    "params": []
+  },
+  "app.text_2": {
+    "source": "app.text_2",
+    "params": []
+  },
+  "app.select_all_cmd_plus_a": {
+    "source": "app.select_all_cmd_plus_a",
+    "params": []
+  },
+  "app.copy_all": {
+    "source": "app.copy_all",
+    "params": []
+  },
+  "app.copy_all_search_results": {
+    "source": "app.copy_all_search_results",
+    "params": []
+  },
+  "app.extract_to_new_tab": {
+    "source": "app.extract_to_new_tab",
+    "params": []
+  },
+  "app.extract_matching_lines_to_new_tab": {
+    "source": "app.extract_matching_lines_to_new_tab",
+    "params": []
+  },
+  "app.close_search_results": {
+    "source": "app.close_search_results",
+    "params": []
+  },
+  "app.no_matches_in_current_file_2": {
+    "source": "app.no_matches_in_current_file_2",
+    "params": []
+  },
+  "app.update_the_keyword_then_click_find_in_current_file_to_search_again": {
+    "source": "app.update_the_keyword_then_click_find_in_current_file_to_search_again",
+    "params": []
+  },
+  "app.locate": {
+    "source": "app.locate",
+    "params": []
+  },
+  "app.copy_line": {
+    "source": "app.copy_line",
+    "params": []
+  },
+  "app.no_matches_in_current_file": {
+    "source": "app.no_matches_in_current_file",
+    "params": []
+  },
+  "app.please_enter_search_text": {
+    "source": "app.please_enter_search_text",
+    "params": []
+  },
+  "app.search_multi_keyword_replace_disabled": {
+    "source": "app.search_multi_keyword_replace_disabled",
+    "params": []
+  },
+  "app.search_results_extracted_title": {
+    "source": "app.search_results_extracted_title",
+    "params": []
+  },
+  "app.copied_to_clipboard": {
+    "source": "app.copied_to_clipboard",
+    "params": []
+  },
+  "app.unknown_search_error": {
+    "source": "app.unknown_search_error",
+    "params": []
+  },
+  "app.search_error_invalid_reveal_request": {
+    "source": "app.search_error_invalid_reveal_request",
+    "params": []
+  },
+  "app.search_recent_searches": {
+    "source": "search.recent_searches",
+    "params": []
+  },
+  "app.showing_first_placeholder_only": {
+    "source": "app.showing_first_placeholder_only",
+    "params": [
+      "count"
+    ]
+  },
+  "app.line_placeholder": {
+    "source": "app.line_placeholder",
+    "params": [
+      "line"
+    ]
+  },
+  "app.col_placeholder": {
+    "source": "app.col_placeholder",
+    "params": [
+      "start",
+      "end"
+    ]
+  },
+  "app.placeholder_results_showing_first_placeholder_only": {
+    "source": "app.placeholder_results_showing_first_placeholder_only",
+    "params": [
+      "count",
+      "shown"
+    ]
+  },
+  "app.line_placeholder_col_placeholder_2": {
+    "source": "app.line_placeholder_col_placeholder_2",
+    "params": [
+      "line",
+      "start",
+      "end",
+      "text"
+    ]
+  },
+  "app.replacement_complete_placeholder_replaced": {
+    "source": "app.replacement_complete_placeholder_replaced",
+    "params": [
+      "count"
+    ]
+  },
+  "app.search_result_placeholder": {
+    "source": "app.search_result_placeholder",
+    "params": [
+      "current",
+      "total"
+    ]
+  },
+  "app.placeholder_matches_in_current_file_showing_first_placeholder": {
+    "source": "app.placeholder_matches_in_current_file_showing_first_placeholder",
+    "params": [
+      "count",
+      "shown"
+    ]
+  },
+  "app.placeholder_matches_in_current_file": {
+    "source": "app.placeholder_matches_in_current_file",
+    "params": [
+      "count"
+    ]
+  },
+  "app.search_multi_keyword_too_few_placeholder": {
+    "source": "app.search_multi_keyword_too_few_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.search_multi_keyword_too_many_placeholder": {
+    "source": "app.search_multi_keyword_too_many_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.search_error_placeholder": {
+    "source": "app.search_error_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.batch_file_name_keywords_placeholder": {
+    "source": "app.batch_file_name_keywords_placeholder",
+    "params": []
+  },
+  "app.batch_glob_filter_placeholder": {
+    "source": "app.batch_glob_filter_placeholder",
+    "params": []
+  },
+  "app.batch_glob_invalid_pattern": {
+    "source": "app.batch_glob_invalid_pattern",
+    "params": []
+  },
+  "app.enter_keyword_or_regex": {
+    "source": "app.enter_keyword_or_regex",
+    "params": []
+  },
+  "app.folder_search_cancelled": {
+    "source": "app.folder_search_cancelled",
+    "params": []
+  },
+  "app.folder_search_continue": {
+    "source": "app.folder_search_continue",
+    "params": []
+  },
+  "app.folder_search_disk_scope": {
+    "source": "app.folder_search_disk_scope",
+    "params": []
+  },
+  "app.folder_search_entire_workspace": {
+    "source": "app.folder_search_entire_workspace",
+    "params": []
+  },
+  "app.folder_search_excluded_directories": {
+    "source": "app.folder_search_excluded_directories",
+    "params": []
+  },
+  "app.folder_search_excluded_hint": {
+    "source": "app.folder_search_excluded_hint",
+    "params": []
+  },
+  "app.folder_search_finished": {
+    "source": "app.folder_search_finished",
+    "params": []
+  },
+  "app.folder_search_finished_with_skips": {
+    "source": "app.folder_search_finished_with_skips",
+    "params": []
+  },
+  "app.folder_search_here": {
+    "source": "app.folder_search_here",
+    "params": []
+  },
+  "app.folder_search_include_hidden": {
+    "source": "app.folder_search_include_hidden",
+    "params": []
+  },
+  "app.folder_search_incomplete": {
+    "source": "app.folder_search_incomplete",
+    "params": []
+  },
+  "app.folder_search_scope": {
+    "source": "app.folder_search_scope",
+    "params": []
+  },
+  "app.folder_search_size_limit": {
+    "source": "app.folder_search_size_limit",
+    "params": []
+  },
+  "app.no_files_found": {
+    "source": "app.no_files_found",
+    "params": []
+  },
+  "app.workspace_search": {
+    "source": "app.workspace_search",
+    "params": []
+  },
+  "app.workspace_search_filters": {
+    "source": "app.workspace_search_filters",
+    "params": []
+  },
+  "app.workspace_search_invalid_regex": {
+    "source": "app.workspace_search_invalid_regex",
+    "params": []
+  },
+  "app.workspace_search_match_case_tooltip": {
+    "source": "app.workspace_search_match_case_tooltip",
+    "params": []
+  },
+  "app.workspace_search_multi_keyword_line_tooltip": {
+    "source": "app.workspace_search_multi_keyword_line_tooltip",
+    "params": []
+  },
+  "app.workspace_search_multi_keyword_paragraph_tooltip": {
+    "source": "app.workspace_search_multi_keyword_paragraph_tooltip",
+    "params": []
+  },
+  "app.workspace_search_no_matches": {
+    "source": "app.workspace_search_no_matches",
+    "params": []
+  },
+  "app.workspace_search_regex_tooltip": {
+    "source": "app.workspace_search_regex_tooltip",
+    "params": []
+  },
+  "app.workspace_search_truncated_empty_hint": {
+    "source": "app.workspace_search_truncated_empty_hint",
+    "params": []
+  },
+  "app.workspace_search_whole_word_tooltip": {
+    "source": "app.workspace_search_whole_word_tooltip",
+    "params": []
+  },
+  "app.workspace_searching": {
+    "source": "app.workspace_searching",
+    "params": []
+  },
+  "app.workspace_types_all": {
+    "source": "app.workspace_types_all",
+    "params": []
+  },
+  "app.workspace_types_no_matches": {
+    "source": "app.workspace_types_no_matches",
+    "params": []
+  },
+  "app.workspace_types_search_placeholder": {
+    "source": "app.workspace_types_search_placeholder",
+    "params": []
+  },
+  "app.workspace_types_title": {
+    "source": "app.workspace_types_title",
+    "params": []
+  },
+  "app.workspace_search_all_types": {
+    "source": "filetree.batch_all_types",
+    "params": []
+  },
+  "app.folder_search_progress": {
+    "source": "app.folder_search_progress",
+    "params": [
+      "scanned",
+      "files",
+      "skipped"
+    ]
+  },
+  "app.folder_search_file_too_large": {
+    "source": "app.folder_search_file_too_large",
+    "params": [
+      "size",
+      "limit"
+    ]
+  },
+  "app.folder_search_skipped_count": {
+    "source": "app.folder_search_skipped_count",
+    "params": [
+      "count"
+    ]
+  },
+  "app.folder_search_skipped_sample": {
+    "source": "app.folder_search_skipped_sample",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_search_matches_placeholder": {
+    "source": "app.workspace_search_matches_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_search_in_files_placeholder": {
+    "source": "app.workspace_search_in_files_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_types_more_count": {
+    "source": "app.workspace_types_more_count",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_types_selected_count": {
+    "source": "app.workspace_types_selected_count",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_regex_invalid_placeholder": {
+    "source": "app.workspace_regex_invalid_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.workspace_search_result_placeholder": {
+    "source": "app.workspace_search_result_placeholder",
+    "params": [
+      "matches",
+      "files",
+      "elapsed"
+    ],
+    "positional": true
+  },
+  "app.workspace_search_result_truncated_placeholder": {
+    "source": "app.workspace_search_result_truncated_placeholder",
+    "params": [
+      "matches",
+      "files",
+      "elapsed"
+    ],
+    "positional": true
+  },
+  "app.workspace_toggle_replace": {
+    "source": "workspace.toggle_replace",
+    "params": []
+  },
+  "app.workspace_replace_placeholder": {
+    "source": "workspace.replace_placeholder",
+    "params": []
+  },
+  "app.workspace_replace_preview_title": {
+    "source": "workspace.replace_preview_title",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_replace_preview_empty": {
+    "source": "workspace.replace_preview_empty",
+    "params": []
+  },
+  "app.workspace_replace_preview_match_count": {
+    "source": "workspace.replace_preview_match_count",
+    "params": [
+      "count"
+    ]
+  },
+  "app.workspace_replace_scanning": {
+    "source": "app.workspace_replace_scanning",
+    "params": []
+  },
+  "app.workspace_replace_no_matches": {
+    "source": "app.workspace_replace_no_matches",
+    "params": []
+  },
+  "app.workspace_replace_canceled": {
+    "source": "app.workspace_replace_canceled",
+    "params": []
+  },
+  "app.workspace_replace_dirty_tabs_placeholder": {
+    "source": "app.workspace_replace_dirty_tabs_placeholder",
+    "params": [
+      "names"
+    ]
+  },
+  "app.workspace_replace_preview_ready_placeholder": {
+    "source": "app.workspace_replace_preview_ready_placeholder",
+    "params": [
+      "matches",
+      "files"
+    ],
+    "positional": true
+  },
+  "app.workspace_replace_all": {
+    "source": "workspace.replace_all",
+    "params": []
+  },
+  "app.workspace_replace_preview_backup_hint": {
+    "source": "workspace.replace_preview_backup_hint",
+    "params": []
+  },
+  "app.workspace_replace_preview_confirm": {
+    "source": "workspace.replace_preview_confirm",
+    "params": []
+  },
+  "app.workspace_replace_replacing": {
+    "source": "app.workspace_replace_replacing",
+    "params": []
+  },
+  "app.batch_run_history": {
+    "source": "app.batch_run_history",
+    "params": []
+  },
+  "app.no_batch_runs_yet": {
+    "source": "app.no_batch_runs_yet",
+    "params": []
+  },
+  "app.batch_history_details": {
+    "source": "app.batch_history_details",
+    "params": []
+  },
+  "app.batch_history_modified_files": {
+    "source": "app.batch_history_modified_files",
+    "params": []
+  },
+  "app.batch_history_no_modified_files": {
+    "source": "app.batch_history_no_modified_files",
+    "params": []
+  },
+  "app.batch_history_restore_run": {
+    "source": "app.batch_history_restore_run",
+    "params": []
+  },
+  "app.batch_history_restored": {
+    "source": "app.batch_history_restored",
+    "params": []
+  },
+  "app.batch_history_available": {
+    "source": "app.batch_history_available",
+    "params": []
+  },
+  "app.batch_history_diff_button": {
+    "source": "app.batch_history_diff_button",
+    "params": []
+  },
+  "app.batch_history_compare_current": {
+    "source": "app.batch_history_compare_current",
+    "params": []
+  },
+  "app.batch_history_backup_version": {
+    "source": "app.batch_history_backup_version",
+    "params": []
+  },
+  "app.batch_backup_expired": {
+    "source": "app.batch_backup_expired",
+    "params": []
+  },
+  "app.batch_revert_missing_snapshot": {
+    "source": "app.batch_revert_missing_snapshot",
+    "params": []
+  },
+  "app.feature_batch_rollback": {
+    "source": "app.feature_batch_rollback",
+    "params": []
+  },
+  "app.current_file": {
+    "source": "app.current_file",
+    "params": []
+  },
+  "app.workspace_replace_completed_placeholder": {
+    "source": "app.workspace_replace_completed_placeholder",
+    "params": [
+      "matches",
+      "files"
+    ],
+    "positional": true
+  },
+  "app.workspace_replace_completed_with_errors_placeholder": {
+    "source": "app.workspace_replace_completed_with_errors_placeholder",
+    "params": [
+      "count"
+    ],
+    "positional": true
+  },
+  "app.workspace_replace_backup_failed_placeholder": {
+    "source": "app.workspace_replace_backup_failed_placeholder",
+    "params": [
+      "detail"
+    ],
+    "positional": true
+  },
+  "app.workspace_replace_history_name_placeholder": {
+    "source": "app.workspace_replace_history_name_placeholder",
+    "params": [
+      "query"
+    ],
+    "positional": true
+  },
+  "app.workspace_search_skipped_large_files_suffix": {
+    "source": "app.workspace_search_skipped_large_files_suffix",
+    "params": [
+      "count"
+    ],
+    "positional": true
+  },
+  "app.batch_backup_restorable_files_placeholder": {
+    "source": "app.batch_backup_restorable_files_placeholder",
+    "params": [
+      "count"
+    ],
+    "positional": true
+  },
+  "app.more_errors_count": {
+    "source": "app.more_errors_count",
+    "params": [
+      "count"
+    ],
+    "positional": true
+  },
+  "app.batch_revert_completed_placeholder": {
+    "source": "app.batch_revert_completed_placeholder",
+    "params": [
+      "count"
+    ],
+    "positional": true
+  },
+  "app.changed_lines_placeholder": {
+    "source": "app.changed_lines_placeholder",
+    "params": [
+      "count"
+    ],
+    "positional": true
+  },
+  "app.batch_revert_open_tab_has_unsaved_changes": {
+    "source": "app.batch_revert_open_tab_has_unsaved_changes",
+    "params": []
+  },
+  "app.batch_revert_file_changed_after_run": {
+    "source": "app.batch_revert_file_changed_after_run",
+    "params": []
+  },
+  "app.script_draft": {
+    "source": "app.script_draft",
+    "params": []
+  },
+  "app.script_draft_summary": {
+    "source": "app.script_draft_summary",
+    "params": []
+  },
+  "app.js_script": {
+    "source": "app.js_script",
+    "params": []
+  },
+  "app.run": {
+    "source": "app.run",
+    "params": []
+  },
+  "app.script": {
+    "source": "app.script",
+    "params": []
+  },
+  "app.script_running": {
+    "source": "app.script_running",
+    "params": []
+  },
+  "app.run_current_script_on_selected_text": {
+    "source": "app.run_current_script_on_selected_text",
+    "params": []
+  },
+  "app.close_script_window": {
+    "source": "app.close_script_window",
+    "params": []
+  },
+  "app.built_in_script_read_only_badge": {
+    "source": "app.built_in_script_read_only_badge",
+    "params": []
+  },
+  "app.script_ctx_reference": {
+    "source": "app.script_ctx_reference",
+    "params": []
+  },
+  "app.script_result_empty_hint": {
+    "source": "app.script_result_empty_hint",
+    "params": []
+  },
+  "app.close_script_results": {
+    "source": "app.close_script_results",
+    "params": []
+  },
+  "app.current_script_returned_no_output": {
+    "source": "app.current_script_returned_no_output",
+    "params": []
+  },
+  "app.return_summary_diagnostics_copytext_in_script_output": {
+    "source": "app.return_summary_diagnostics_copytext_in_script_output",
+    "params": []
+  },
+  "app.analyze": {
+    "source": "app.analyze",
+    "params": []
+  },
+  "app.transform": {
+    "source": "app.transform",
+    "params": []
+  },
+  "app.analyze_plus_transform": {
+    "source": "app.analyze_plus_transform",
+    "params": []
+  },
+  "app.info": {
+    "source": "app.info",
+    "params": []
+  },
+  "app.warning": {
+    "source": "app.warning",
+    "params": []
+  },
+  "app.error": {
+    "source": "app.error",
+    "params": []
+  },
+  "app.script_change_preview": {
+    "source": "app.script_change_preview",
+    "params": []
+  },
+  "app.added": {
+    "source": "app.added",
+    "params": []
+  },
+  "app.removed": {
+    "source": "app.removed",
+    "params": []
+  },
+  "app.unchanged": {
+    "source": "app.unchanged",
+    "params": []
+  },
+  "app.apply_to_document": {
+    "source": "app.apply_to_document",
+    "params": []
+  },
+  "app.changes_will_be_written_back_only_after_confirmation": {
+    "source": "app.changes_will_be_written_back_only_after_confirmation",
+    "params": []
+  },
+  "app.script_analysis_completed": {
+    "source": "app.script_analysis_completed",
+    "params": []
+  },
+  "app.script_transform_completed": {
+    "source": "app.script_transform_completed",
+    "params": []
+  },
+  "app.script_analyze_plus_transform_completed": {
+    "source": "app.script_analyze_plus_transform_completed",
+    "params": []
+  },
+  "app.no_diagnostics": {
+    "source": "app.no_diagnostics",
+    "params": []
+  },
+  "app.editable_script_only_current_file_text_is_allowed_network_file_process": {
+    "source": "app.editable_script_only_current_file_text_is_allowed_network_file_process",
+    "params": []
+  },
+  "app.format_document": {
+    "source": "app.format_document",
+    "params": []
+  },
+  "app.enable": {
+    "source": "app.enable",
+    "params": []
+  },
+  "app.script_demo": {
+    "source": "app.script_demo",
+    "params": []
+  },
+  "app.pin_to_main_toolbar": {
+    "source": "app.pin_to_main_toolbar",
+    "params": []
+  },
+  "app.script_shortcut": {
+    "source": "app.script_shortcut",
+    "params": []
+  },
+  "app.no_shortcut": {
+    "source": "app.no_shortcut",
+    "params": []
+  },
+  "app.save_as_my_script": {
+    "source": "app.save_as_my_script",
+    "params": []
+  },
+  "app.copy_as_my_script": {
+    "source": "app.copy_as_my_script",
+    "params": []
+  },
+  "app.share_script": {
+    "source": "app.share_script",
+    "params": []
+  },
+  "app.import_script": {
+    "source": "app.import_script",
+    "params": []
+  },
+  "app.export_file": {
+    "source": "app.export_file",
+    "params": []
+  },
+  "app.additional_text_2": {
+    "source": "app.additional_text_2",
+    "params": []
+  },
+  "app.script_completed": {
+    "source": "app.script_completed",
+    "params": []
+  },
+  "app.script_completed_no_text_changes_detected": {
+    "source": "app.script_completed_no_text_changes_detected",
+    "params": []
+  },
+  "app.script_requires_single_non_empty_selection": {
+    "source": "app.script_requires_single_non_empty_selection",
+    "params": []
+  },
+  "app.script_input_fields": {
+    "source": "script.input_fields",
+    "params": []
+  },
+  "app.script_return_shapes": {
+    "source": "script.return_shapes",
+    "params": []
+  },
+  "app.script_no_loops_warning": {
+    "source": "script.no_loops_warning",
+    "params": []
+  },
+  "app.run_script_placeholder": {
+    "source": "app.run_script_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.running_script_placeholder": {
+    "source": "app.running_script_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.script_results_placeholder": {
+    "source": "app.script_results_placeholder",
+    "params": [
+      "mode"
+    ]
+  },
+  "app.placeholder_diagnostics": {
+    "source": "app.placeholder_diagnostics",
+    "params": [
+      "count"
+    ]
+  },
+  "app.console_n": {
+    "source": "app.console_n",
+    "params": [
+      "count"
+    ]
+  },
+  "app.placeholder_diagnostics_found": {
+    "source": "app.placeholder_diagnostics_found",
+    "params": [
+      "name",
+      "count"
+    ]
+  },
+  "app.placeholder_no_text_changes": {
+    "source": "app.placeholder_no_text_changes",
+    "params": [
+      "name"
+    ]
+  },
+  "app.placeholder_review_changes_in_diff_preview": {
+    "source": "app.placeholder_review_changes_in_diff_preview",
+    "params": [
+      "name"
+    ]
+  },
+  "app.includes_placeholder_diagnostics": {
+    "source": "app.includes_placeholder_diagnostics",
+    "params": [
+      "count"
+    ]
+  },
+  "app.diagnostics_placeholder": {
+    "source": "app.diagnostics_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.line_placeholder_col_placeholder": {
+    "source": "app.line_placeholder_col_placeholder",
+    "params": [
+      "line",
+      "start",
+      "end"
+    ]
+  },
+  "app.script_completed_review_diff_before_apply_plus_placeholder": {
+    "source": "app.script_completed_review_diff_before_apply_plus_placeholder",
+    "params": [
+      "added",
+      "removed"
+    ]
+  },
+  "app.script_applied_successfully_placeholder": {
+    "source": "app.script_applied_successfully_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.script_hybrid_summary": {
+    "source": "app.placeholder_2",
+    "params": [
+      "name",
+      "detail"
+    ]
+  },
+  "app.error.scriptEmpty": {
+    "source": "app.script_content_is_empty",
+    "params": []
+  },
+  "app.error.scriptMissingRun": {
+    "source": "app.script_must_define_run_ctx",
+    "params": []
+  },
+  "app.error.scriptInvalidReturnValue": {
+    "source": "app.script_return_value_must_be_an_object_or_string",
+    "params": []
+  },
+  "app.error.scriptMissingTransformText": {
+    "source": "app.script_command_mode_transform_requires_transform_text",
+    "params": []
+  },
+  "app.error.scriptNoTextChange": {
+    "source": "app.script_completed_no_text_changes_detected",
+    "params": []
+  },
+  "app.error.scriptAnalysisCompleted": {
+    "source": "app.script_analysis_completed",
+    "params": []
+  },
+  "app.script_category_general": {
+    "source": "app.script_category_general",
+    "params": []
+  },
+  "app.script_category_extract": {
+    "source": "app.script_category_extract",
+    "params": []
+  },
+  "app.script_category_encode_decode": {
+    "source": "app.script_category_encode_decode",
+    "params": []
+  },
+  "app.script_category_naming_style": {
+    "source": "app.script_category_naming_style",
+    "params": []
+  },
+  "app.script_category_cjk_typography": {
+    "source": "app.script_category_cjk_typography",
+    "params": []
+  },
+  "app.script_category_line_ops": {
+    "source": "app.script_category_line_ops",
+    "params": []
+  },
+  "app.script_category_markdown": {
+    "source": "app.script_category_markdown",
+    "params": []
+  },
+  "app.trim_trailing_whitespace": {
+    "source": "app.trim_trailing_whitespace",
+    "params": []
+  },
+  "app.remove_trailing_spaces_and_tabs_from_each_line": {
+    "source": "app.remove_trailing_spaces_and_tabs_from_each_line",
+    "params": []
+  },
+  "app.normalize_line_endings": {
+    "source": "app.normalize_line_endings",
+    "params": []
+  },
+  "app.normalize_all_line_endings_to_current_file_eol": {
+    "source": "app.normalize_all_line_endings_to_current_file_eol",
+    "params": []
+  },
+  "app.remove_empty_lines": {
+    "source": "app.remove_empty_lines",
+    "params": []
+  },
+  "app.remove_all_blank_lines": {
+    "source": "app.remove_all_blank_lines",
+    "params": []
+  },
+  "app.split_items_one_per_line_first": {
+    "source": "app.split_items_one_per_line_first",
+    "params": []
+  },
+  "app.split_common_delimiter_separated_items_into_lines": {
+    "source": "app.split_common_delimiter_separated_items_into_lines",
+    "params": []
+  },
+  "app.collapse_blank_lines": {
+    "source": "app.collapse_blank_lines",
+    "params": []
+  },
+  "app.collapse_consecutive_blank_lines_to_one": {
+    "source": "app.collapse_consecutive_blank_lines_to_one",
+    "params": []
+  },
+  "app.remove_utf8_bom": {
+    "source": "app.remove_utf8_bom",
+    "params": []
+  },
+  "app.remove_utf8_bom_at_file_start": {
+    "source": "app.remove_utf8_bom_at_file_start",
+    "params": []
+  },
+  "app.xiaohongshu_copy_cleanup": {
+    "source": "app.xiaohongshu_copy_cleanup",
+    "params": []
+  },
+  "app.clean_ai_terminal_noise_for_xiaohongshu_paste": {
+    "source": "app.clean_ai_terminal_noise_for_xiaohongshu_paste",
+    "params": []
+  },
+  "app.ensure_final_newline": {
+    "source": "app.ensure_final_newline",
+    "params": []
+  },
+  "app.ensure_file_ends_with_single_newline": {
+    "source": "app.ensure_file_ends_with_single_newline",
+    "params": []
+  },
+  "app.tabs_to_2_spaces": {
+    "source": "app.tabs_to_2_spaces",
+    "params": []
+  },
+  "app.convert_tabs_to_2_spaces": {
+    "source": "app.convert_tabs_to_2_spaces",
+    "params": []
+  },
+  "app.tabs_to_4_spaces": {
+    "source": "app.tabs_to_4_spaces",
+    "params": []
+  },
+  "app.convert_tabs_to_4_spaces": {
+    "source": "app.convert_tabs_to_4_spaces",
+    "params": []
+  },
+  "app.leading_4_spaces_to_tabs": {
+    "source": "app.leading_4_spaces_to_tabs",
+    "params": []
+  },
+  "app.convert_leading_4_spaces_into_tabs": {
+    "source": "app.convert_leading_4_spaces_into_tabs",
+    "params": []
+  },
+  "app.deduplicate_lines_keep_order": {
+    "source": "app.deduplicate_lines_keep_order",
+    "params": []
+  },
+  "app.remove_duplicate_lines_keep_first_occurrence": {
+    "source": "app.remove_duplicate_lines_keep_first_occurrence",
+    "params": []
+  },
+  "app.sort_lines_ascending": {
+    "source": "app.sort_lines_ascending",
+    "params": []
+  },
+  "app.sort_lines_a_to_z_case_insensitive": {
+    "source": "app.sort_lines_a_to_z_case_insensitive",
+    "params": []
+  },
+  "app.sort_lines_descending": {
+    "source": "app.sort_lines_descending",
+    "params": []
+  },
+  "app.sort_lines_z_to_a_case_insensitive": {
+    "source": "app.sort_lines_z_to_a_case_insensitive",
+    "params": []
+  },
+  "app.json_format_pretty": {
+    "source": "app.json_format_pretty",
+    "params": []
+  },
+  "app.format_json_with_2_space_indentation": {
+    "source": "app.format_json_with_2_space_indentation",
+    "params": []
+  },
+  "app.json_minify": {
+    "source": "app.json_minify",
+    "params": []
+  },
+  "app.minify_json_into_single_line": {
+    "source": "app.minify_json_into_single_line",
+    "params": []
+  },
+  "app.to_uppercase": {
+    "source": "app.to_uppercase",
+    "params": []
+  },
+  "app.convert_text_to_uppercase": {
+    "source": "app.convert_text_to_uppercase",
+    "params": []
+  },
+  "app.to_lowercase": {
+    "source": "app.to_lowercase",
+    "params": []
+  },
+  "app.convert_text_to_lowercase": {
+    "source": "app.convert_text_to_lowercase",
+    "params": []
+  },
+  "app.url_encode": {
+    "source": "app.url_encode",
+    "params": []
+  },
+  "app.encode_text_with_encodeuricomponent": {
+    "source": "app.encode_text_with_encodeuricomponent",
+    "params": []
+  },
+  "app.url_decode": {
+    "source": "app.url_decode",
+    "params": []
+  },
+  "app.decode_text_with_decodeuricomponent": {
+    "source": "app.decode_text_with_decodeuricomponent",
+    "params": []
+  },
+  "app.extract_urls": {
+    "source": "app.extract_urls",
+    "params": []
+  },
+  "app.extract_all_urls_one_per_line": {
+    "source": "app.extract_all_urls_one_per_line",
+    "params": []
+  },
+  "app.extract_emails": {
+    "source": "app.extract_emails",
+    "params": []
+  },
+  "app.extract_all_email_addresses_one_per_line": {
+    "source": "app.extract_all_email_addresses_one_per_line",
+    "params": []
+  },
+  "app.extract_numbers": {
+    "source": "app.extract_numbers",
+    "params": []
+  },
+  "app.extract_all_numbers_one_per_line": {
+    "source": "app.extract_all_numbers_one_per_line",
+    "params": []
+  },
+  "app.extract_ips": {
+    "source": "app.extract_ips",
+    "params": []
+  },
+  "app.extract_all_ipv4_addresses_one_per_line": {
+    "source": "app.extract_all_ipv4_addresses_one_per_line",
+    "params": []
+  },
+  "app.extract_chinese": {
+    "source": "app.extract_chinese",
+    "params": []
+  },
+  "app.extract_all_chinese_characters_one_per_line": {
+    "source": "app.extract_all_chinese_characters_one_per_line",
+    "params": []
+  },
+  "app.extract_dates": {
+    "source": "app.extract_dates",
+    "params": []
+  },
+  "app.extract_all_dates_one_per_line": {
+    "source": "app.extract_all_dates_one_per_line",
+    "params": []
+  },
+  "app.base64_encode": {
+    "source": "app.base64_encode",
+    "params": []
+  },
+  "app.encode_text_to_base64": {
+    "source": "app.encode_text_to_base64",
+    "params": []
+  },
+  "app.base64_decode": {
+    "source": "app.base64_decode",
+    "params": []
+  },
+  "app.decode_base64_to_text": {
+    "source": "app.decode_base64_to_text",
+    "params": []
+  },
+  "app.html_entity_encode": {
+    "source": "app.html_entity_encode",
+    "params": []
+  },
+  "app.encode_html_special_characters": {
+    "source": "app.encode_html_special_characters",
+    "params": []
+  },
+  "app.html_entity_decode": {
+    "source": "app.html_entity_decode",
+    "params": []
+  },
+  "app.decode_html_entities_to_characters": {
+    "source": "app.decode_html_entities_to_characters",
+    "params": []
+  },
+  "app.unicode_escape_encode": {
+    "source": "app.unicode_escape_encode",
+    "params": []
+  },
+  "app.encode_text_to_unicode_escape_sequences": {
+    "source": "app.encode_text_to_unicode_escape_sequences",
+    "params": []
+  },
+  "app.unicode_escape_decode": {
+    "source": "app.unicode_escape_decode",
+    "params": []
+  },
+  "app.decode_unicode_escape_sequences_to_text": {
+    "source": "app.decode_unicode_escape_sequences_to_text",
+    "params": []
+  },
+  "app.snake_to_camel": {
+    "source": "app.snake_to_camel",
+    "params": []
+  },
+  "app.convert_snake_case_to_camelcase": {
+    "source": "app.convert_snake_case_to_camelcase",
+    "params": []
+  },
+  "app.camel_to_snake": {
+    "source": "app.camel_to_snake",
+    "params": []
+  },
+  "app.convert_camelcase_to_snake_case": {
+    "source": "app.convert_camelcase_to_snake_case",
+    "params": []
+  },
+  "app.kebab_to_camel": {
+    "source": "app.kebab_to_camel",
+    "params": []
+  },
+  "app.convert_kebab_case_to_camelcase": {
+    "source": "app.convert_kebab_case_to_camelcase",
+    "params": []
+  },
+  "app.camel_to_kebab": {
+    "source": "app.camel_to_kebab",
+    "params": []
+  },
+  "app.convert_camelcase_to_kebab_case": {
+    "source": "app.convert_camelcase_to_kebab_case",
+    "params": []
+  },
+  "app.fullwidth_to_halfwidth": {
+    "source": "app.fullwidth_to_halfwidth",
+    "params": []
+  },
+  "app.convert_fullwidth_chars_to_halfwidth": {
+    "source": "app.convert_fullwidth_chars_to_halfwidth",
+    "params": []
+  },
+  "app.halfwidth_to_fullwidth": {
+    "source": "app.halfwidth_to_fullwidth",
+    "params": []
+  },
+  "app.convert_halfwidth_chars_to_fullwidth": {
+    "source": "app.convert_halfwidth_chars_to_fullwidth",
+    "params": []
+  },
+  "app.normalize_cjk_punctuation": {
+    "source": "app.normalize_cjk_punctuation",
+    "params": []
+  },
+  "app.normalize_mixed_punctuation_to_cjk_style": {
+    "source": "app.normalize_mixed_punctuation_to_cjk_style",
+    "params": []
+  },
+  "app.smart_quotes_to_straight": {
+    "source": "app.smart_quotes_to_straight",
+    "params": []
+  },
+  "app.convert_curly_quotes_to_straight_quotes": {
+    "source": "app.convert_curly_quotes_to_straight_quotes",
+    "params": []
+  },
+  "app.reverse_lines": {
+    "source": "app.reverse_lines",
+    "params": []
+  },
+  "app.reverse_the_order_of_lines": {
+    "source": "app.reverse_the_order_of_lines",
+    "params": []
+  },
+  "app.number_lines": {
+    "source": "app.number_lines",
+    "params": []
+  },
+  "app.add_line_numbers_to_each_line": {
+    "source": "app.add_line_numbers_to_each_line",
+    "params": []
+  },
+  "app.prefix_lines": {
+    "source": "app.prefix_lines",
+    "params": []
+  },
+  "app.add_quote_prefix_to_each_line": {
+    "source": "app.add_quote_prefix_to_each_line",
+    "params": []
+  },
+  "app.shuffle_lines": {
+    "source": "app.shuffle_lines",
+    "params": []
+  },
+  "app.randomly_shuffle_all_lines": {
+    "source": "app.randomly_shuffle_all_lines",
+    "params": []
+  },
+  "app.wrap_code_fence": {
+    "source": "app.wrap_code_fence",
+    "params": []
+  },
+  "app.wrap_text_in_markdown_code_fence": {
+    "source": "app.wrap_text_in_markdown_code_fence",
+    "params": []
+  },
+  "app.strip_markdown": {
+    "source": "app.strip_markdown",
+    "params": []
+  },
+  "app.remove_markdown_formatting_keep_plain_text": {
+    "source": "app.remove_markdown_formatting_keep_plain_text",
+    "params": []
+  },
+  "app.built_in_script_read_only_can_be_enabled_disabled_and_executed_directly": {
+    "source": "app.built_in_script_read_only_can_be_enabled_disabled_and_executed_directly",
+    "params": []
+  },
+  "app.error.scriptSelectionRequired": {
+    "source": "app.script_requires_single_non_empty_selection",
+    "params": []
+  },
+  "app.saved_scripts_appear_in_my_scripts_group": {
+    "source": "app.saved_scripts_appear_in_my_scripts_group",
+    "params": []
+  },
+  "app.script_name": {
+    "source": "app.script_name",
+    "params": []
+  },
+  "app.example_clean_itunes_codes": {
+    "source": "app.example_clean_itunes_codes",
+    "params": []
+  },
+  "app.script_description_optional": {
+    "source": "app.script_description_optional",
+    "params": []
+  },
+  "app.example_keep_valid_16_char_codes_starting_with_x": {
+    "source": "app.example_keep_valid_16_char_codes_starting_with_x",
+    "params": []
+  },
+  "app.please_enter_a_script_name_first": {
+    "source": "app.please_enter_a_script_name_first",
+    "params": []
+  },
+  "app.save_failed_check_the_status_bar_message": {
+    "source": "app.save_failed_check_the_status_bar_message",
+    "params": []
+  },
+  "app.user_saved_script": {
+    "source": "app.user_saved_script",
+    "params": []
+  },
+  "app.my_script": {
+    "source": "app.my_script",
+    "params": []
+  },
+  "app.pinned_scripts": {
+    "source": "app.pinned_scripts",
+    "params": []
+  },
+  "app.placeholder_disabled": {
+    "source": "app.placeholder_disabled",
+    "params": [
+      "name"
+    ]
+  },
+  "app.placeholder_copy": {
+    "source": "app.placeholder_copy",
+    "params": [
+      "name"
+    ]
+  },
+  "app.user_saved_script_placeholder": {
+    "source": "app.user_saved_script_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.error.scriptLibraryNameRequired": {
+    "source": "app.please_enter_a_script_name_first",
+    "params": []
+  },
+  "app.script_category_my_scripts": {
+    "source": "app.script_category_my_scripts",
+    "params": []
+  },
+  "app.import_action": {
+    "source": "app.import_action",
+    "params": []
+  },
+  "app.share_package_import_title": {
+    "source": "app.share_package_import_title",
+    "params": []
+  },
+  "app.share_package_type_script": {
+    "source": "app.share_package_type_script",
+    "params": []
+  },
+  "app.share_package_invalid": {
+    "source": "app.share_package_invalid",
+    "params": []
+  },
+  "app.share_package_unsupported": {
+    "source": "app.share_package_unsupported",
+    "params": []
+  },
+  "app.share_package_file_label": {
+    "source": "app.share_package_file_label",
+    "params": [
+      "fileName"
+    ]
+  },
+  "app.share_package_name_label": {
+    "source": "app.share_package_name_label",
+    "params": [
+      "name"
+    ]
+  },
+  "app.share_package_summary_label": {
+    "source": "app.share_package_summary_label",
+    "params": [
+      "summary"
+    ]
+  },
+  "app.share_package_category_label": {
+    "source": "app.share_package_category_label",
+    "params": [
+      "category"
+    ]
+  },
+  "app.imported_script_placeholder": {
+    "source": "app.imported_script_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.exported_to_placeholder": {
+    "source": "app.exported_to_placeholder",
+    "params": [
+      "fileName"
+    ]
+  },
+  "app.error.scriptPackageInvalid": {
+    "source": "app.share_package_invalid",
+    "params": []
+  },
+  "app.error.scriptPackageUnsupported": {
+    "source": "app.share_package_unsupported",
+    "params": []
+  },
+  "app.confirm_run_script_placeholder": {
+    "source": "app.confirm_run_script_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.confirm_run_pinned_script_message_placeholder": {
+    "source": "app.confirm_run_pinned_script_message_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.pinned_script_with_shortcut": {
+    "source": "app.pinned_script_with_shortcut",
+    "params": [
+      "name",
+      "shortcut"
+    ]
+  },
+  "app.script_pinned_to_toolbar_hint": {
+    "source": "script.pinned_to_toolbar_hint",
+    "params": []
+  },
+  "app.open_script_window": {
+    "source": "app.open_script_window",
+    "params": []
+  },
+  "app.unpin_from_main_toolbar": {
+    "source": "app.unpin_from_main_toolbar",
+    "params": []
+  },
+  "app.pinned_scripts_pin_hint": {
+    "source": "app.pinned_scripts_pin_hint",
+    "params": []
+  },
+  "app.pinned_scripts_limit_reached_placeholder": {
+    "source": "app.pinned_scripts_limit_reached_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.collapsed_placeholder_unchanged_lines": {
+    "source": "app.collapsed_placeholder_unchanged_lines",
+    "params": [
+      "count"
+    ]
+  },
+  "app.omitted_placeholder_lines_in_diff_preview": {
+    "source": "app.omitted_placeholder_lines_in_diff_preview",
+    "params": [
+      "count"
+    ]
+  },
+  "app.script_demo_diff": {
+    "source": "app.script_demo_diff",
+    "params": []
+  },
+  "app.script_demo_report": {
+    "source": "app.script_demo_report",
+    "params": []
+  },
+  "app.script_demo_title": {
+    "source": "app.script_demo_title",
+    "params": []
+  },
+  "app.script_demo_run_again": {
+    "source": "app.script_demo_run_again",
+    "params": []
+  },
+  "app.script_demo_original_text": {
+    "source": "app.script_demo_original_text",
+    "params": []
+  },
+  "app.script_demo_loaded_sample": {
+    "source": "app.script_demo_loaded_sample",
+    "params": []
+  },
+  "app.script_demo_result_text": {
+    "source": "app.script_demo_result_text",
+    "params": []
+  },
+  "app.script_demo_running": {
+    "source": "app.script_demo_running",
+    "params": []
+  },
+  "app.script_demo_waiting": {
+    "source": "app.script_demo_waiting",
+    "params": []
+  },
+  "app.script_demo_not_run": {
+    "source": "app.script_demo_not_run",
+    "params": []
+  },
+  "app.script_demo_failed": {
+    "source": "app.script_demo_failed",
+    "params": []
+  },
+  "app.script_demo_completed": {
+    "source": "app.script_demo_completed",
+    "params": []
+  },
+  "app.script_demo_report_has_content": {
+    "source": "app.script_demo_report_has_content",
+    "params": []
+  },
+  "app.script_demo_no_diff": {
+    "source": "app.script_demo_no_diff",
+    "params": []
+  },
+  "app.script_demo_no_diff_detail": {
+    "source": "app.script_demo_no_diff_detail",
+    "params": []
+  },
+  "app.script_demo_no_report": {
+    "source": "app.script_demo_no_report",
+    "params": []
+  },
+  "app.script_demo_no_report_detail": {
+    "source": "app.script_demo_no_report_detail",
+    "params": []
+  },
+  "app.script_demo_safe_note": {
+    "source": "app.script_demo_safe_note",
+    "params": []
+  },
+  "app.script_demo_open_sample": {
+    "source": "app.script_demo_open_sample",
+    "params": []
+  },
+  "app.script_demo_completed_with_changes": {
+    "source": "app.script_demo_completed_with_changes",
+    "params": []
+  },
+  "app.script_demo_completed_no_changes": {
+    "source": "app.script_demo_completed_no_changes",
+    "params": []
+  },
+  "app.additional_text": {
+    "source": "app.additional_text",
+    "params": []
+  },
+  "app.opened_script_demo_placeholder": {
+    "source": "app.opened_script_demo_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.placeholder": {
+    "source": "app.placeholder",
+    "params": [
+      "label",
+      "count"
+    ]
+  },
+  "app.batch_status_modified": {
+    "source": "app.batch_status_modified",
+    "params": []
+  },
+  "app.batch_status_analyzed": {
+    "source": "app.batch_status_analyzed",
+    "params": []
+  },
+  "app.batch_status_errors": {
+    "source": "app.batch_status_errors",
+    "params": []
+  },
+  "app.batch_status_skipped": {
+    "source": "app.batch_status_skipped",
+    "params": []
+  },
+  "app.batch_files_placeholder": {
+    "source": "app.batch_files_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.batch_diagnostics_placeholder": {
+    "source": "app.batch_diagnostics_placeholder",
+    "params": [
+      "count"
+    ]
+  },
+  "app.batch_apply": {
+    "source": "batch.apply",
+    "params": []
+  },
+  "app.batch_execute_action": {
+    "source": "filetree.batch_preview_run_action",
+    "params": []
+  },
+  "app.dry_run_badge": {
+    "source": "app.dry_run_badge",
+    "params": []
+  },
+  "app.batch_status_reverted": {
+    "source": "app.batch_status_reverted",
+    "params": []
+  },
+  "app.hide_preview": {
+    "source": "app.hide_preview",
+    "params": []
+  },
+  "app.choose": {
+    "source": "app.choose",
+    "params": []
+  },
+  "app.xml_validation_title": {
+    "source": "app.xml_validation_title",
+    "params": []
+  },
+  "app.xml_validation_syntax": {
+    "source": "app.xml_validation_syntax",
+    "params": []
+  },
+  "app.xml_validation_declared_dtd": {
+    "source": "app.xml_validation_declared_dtd",
+    "params": []
+  },
+  "app.xml_validation_choose_rule": {
+    "source": "app.xml_validation_choose_rule",
+    "params": []
+  },
+  "app.xml_validation_directory_help": {
+    "source": "app.xml_validation_directory_help",
+    "params": []
+  },
+  "app.xml_validation_validate": {
+    "source": "app.xml_validation_validate",
+    "params": []
+  },
+  "app.xml_validation_checking": {
+    "source": "app.xml_validation_checking",
+    "params": []
+  },
+  "app.xml_validation_valid": {
+    "source": "app.xml_validation_valid",
+    "params": []
+  },
+  "app.xml_validation_invalid": {
+    "source": "app.xml_validation_invalid",
+    "params": []
+  },
+  "app.xml_validation_idle": {
+    "source": "app.xml_validation_idle",
+    "params": []
+  },
+  "app.xml_validation_close": {
+    "source": "app.xml_validation_close",
+    "params": []
+  },
+  "app.xml_validation_clear": {
+    "source": "app.xml_validation_clear",
+    "params": []
+  },
+  "app.xml_validation_help": {
+    "source": "app.xml_validation_help",
+    "params": []
+  },
+  "app.xml_validation_too_large": {
+    "source": "app.xml_validation_too_large",
+    "params": []
+  },
+  "app.xml_validation_unavailable": {
+    "source": "app.xml_validation_unavailable",
+    "params": []
+  },
+  "app.xml_validation_locate": {
+    "source": "app.xml_validation_locate",
+    "params": []
+  },
+  "app.xml_validation_stale": {
+    "source": "app.xml_validation_stale",
+    "params": []
+  },
+  "app.xml_validation_rule_too_large": {
+    "source": "app.xml_validation_rule_too_large",
+    "params": []
+  },
+  "app.xml_validation_read_failed": {
+    "source": "app.xml_validation_read_failed",
+    "params": []
+  },
+  "app.xml_validation_timeout": {
+    "source": "app.xml_validation_timeout",
+    "params": []
+  },
+  "app.xml_validation_too_many_errors": {
+    "source": "app.xml_validation_too_many_errors",
+    "params": []
+  },
+  "app.xml_validation_cancelled": {
+    "source": "app.xml_validation_cancelled",
+    "params": []
+  },
+  "app.xml_validation_syntax_valid": {
+    "source": "app.xml_validation_syntax_valid",
+    "params": []
+  },
+  "app.xml_validation_resource_failed": {
+    "source": "app.xml_validation_resource_failed",
+    "params": []
+  },
+  "app.xml_validation_external_directory_required": {
+    "source": "app.xml_validation_external_directory_required",
+    "params": []
+  },
+  "app.xml_validation_resource_access_help": {
+    "source": "app.xml_validation_resource_access_help",
+    "params": []
+  },
+  "app.xml_validation_restore_failed": {
+    "source": "app.xml_validation_restore_failed",
+    "params": []
+  },
+  "app.markdown_sync_disabled_for_editing": {
+    "source": "app.markdown_sync.disabled_for_editing",
+    "params": []
+  },
+  "app.markdown_authorize_images": {
+    "source": "app.authorize",
+    "params": []
+  },
+  "app.request_read_permission": {
+    "source": "app.request_read_permission",
+    "params": []
+  },
+  "app.authorize": {
+    "source": "app.authorize",
+    "params": []
+  },
+  "app.markdown_preview_image_unreadable": {
+    "source": "app.markdown_preview_image_unreadable",
+    "params": [
+      "reference"
+    ]
+  },
+  "app.markdown_preview_copy_image": {
+    "source": "app.markdown_preview.copy_image",
+    "params": []
+  },
+  "app.markdown_preview_copy_image_failed": {
+    "source": "app.markdown_preview.copy_image_failed",
+    "params": []
+  },
+  "app.markdown_image_editor_title": {
+    "source": "app.markdown_image_editor_title",
+    "params": []
+  },
+  "app.markdown_image_original_size_placeholder": {
+    "source": "app.markdown_image_original_size_placeholder",
+    "params": [
+      "width",
+      "height"
+    ]
+  },
+  "app.markdown_image_rotate_left": {
+    "source": "app.markdown_image_rotate_left",
+    "params": []
+  },
+  "app.markdown_image_rotate_right": {
+    "source": "app.markdown_image_rotate_right",
+    "params": []
+  },
+  "app.markdown_image_clear_crop": {
+    "source": "app.markdown_image_clear_crop",
+    "params": []
+  },
+  "app.markdown_image_crop_size": {
+    "source": "app.markdown_image_crop_size",
+    "params": []
+  },
+  "app.markdown_image_saved_size": {
+    "source": "app.markdown_image_saved_size",
+    "params": []
+  },
+  "app.markdown_image_width": {
+    "source": "app.markdown_image_width",
+    "params": []
+  },
+  "app.markdown_image_height": {
+    "source": "app.markdown_image_height",
+    "params": []
+  },
+  "app.markdown_image_lock_aspect_ratio": {
+    "source": "app.markdown_image_lock_aspect_ratio",
+    "params": []
+  },
+  "app.markdown_image_save_edited": {
+    "source": "app.markdown_image_save_edited",
+    "params": []
+  },
+  "app.markdown_image_crop_hint": {
+    "source": "app.markdown_image_crop_hint",
+    "params": []
+  },
+  "app.no_file_path_document_not_saved": {
+    "source": "app.no_file_path_document_not_saved",
+    "params": []
+  },
+  "app.markdown_insert_image_panel_title": {
+    "source": "app.markdown_insert_image_panel_title",
+    "params": []
+  },
+  "app.operation_canceled": {
+    "source": "app.operation_canceled",
+    "params": []
+  },
+  "app.markdown_image_insert_unsupported_file": {
+    "source": "app.markdown_image_insert_unsupported_file",
+    "params": []
+  },
+  "app.markdown_image_gif_edit_unsupported": {
+    "source": "app.markdown_image_gif_edit_unsupported",
+    "params": []
+  },
+  "app.markdown_image_asset_insert_failed_placeholder": {
+    "source": "app.markdown_image_asset_insert_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.markdown_image_scaled_inserted_placeholder": {
+    "source": "app.markdown_image_scaled_inserted_placeholder",
+    "params": [
+      "width",
+      "height",
+      "directory"
+    ]
+  },
+  "app.markdown_image_assets_inserted_placeholder": {
+    "source": "app.markdown_image_assets_inserted_placeholder",
+    "params": [
+      "count",
+      "directory"
+    ]
+  },
+  "app.saved_placeholder": {
+    "source": "app.saved_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.markdown_image_hosting_link_invalid": {
+    "source": "app.markdown_image_hosting_link_invalid",
+    "params": []
+  },
+  "app.markdown_image_hosting_link_inserted": {
+    "source": "app.markdown_image_hosting_link_inserted",
+    "params": []
+  },
+  "app.markdown_image_hosting_insert_link": {
+    "source": "app.markdown_image_hosting_insert_link",
+    "params": []
+  },
+  "app.markdown_image_hosting_reference_not_found": {
+    "source": "app.markdown_image_hosting_reference_not_found",
+    "params": []
+  },
+  "app.markdown_image_hosting_local_source_not_found": {
+    "source": "app.markdown_image_hosting_local_source_not_found",
+    "params": []
+  },
+  "app.markdown_image_hosting_local_source_missing": {
+    "source": "app.markdown_image_hosting_local_source_missing",
+    "params": []
+  },
+  "app.markdown_image_hosting_local_source_restored": {
+    "source": "app.markdown_image_hosting_local_source_restored",
+    "params": []
+  },
+  "app.sql_preview_menu_title": {
+    "source": "app.sql_preview.menu_title",
+    "params": []
+  },
+  "app.sql_preview_table_preview": {
+    "source": "app.sql_preview.table_preview",
+    "params": []
+  },
+  "app.error.unsupportedOpenFileType": {
+    "source": "app.unsupported_open_file_type",
+    "params": [
+      "name"
+    ]
+  },
+  "app.print": {
+    "source": "app.print",
+    "params": []
+  },
+  "app.preparing_to_print_placeholder": {
+    "source": "app.preparing_to_print_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.preparing_to_export_placeholder": {
+    "source": "app.preparing_to_export_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.print_failed_placeholder": {
+    "source": "app.print_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.print_completed_placeholder": {
+    "source": "app.print_completed_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.no_active_tab_available_for_print": {
+    "source": "app.no_active_tab_available_for_print",
+    "params": []
+  },
+  "app.export_as_html": {
+    "source": "app.export_as_html",
+    "params": []
+  },
+  "app.export_as_pdf": {
+    "source": "app.export_as_pdf",
+    "params": []
+  },
+  "app.export_as_long_image": {
+    "source": "app.export_as_long_image",
+    "params": []
+  },
+  "app.export_format_html": {
+    "source": "app.export_format_html",
+    "params": []
+  },
+  "app.export_format_pdf": {
+    "source": "app.export_format_pdf",
+    "params": []
+  },
+  "app.export_format_long_image": {
+    "source": "app.export_format_long_image",
+    "params": []
+  },
+  "app.export_continue": {
+    "source": "app.export_continue",
+    "params": []
+  },
+  "app.export_unsupported_current_file_type": {
+    "source": "app.export_unsupported_current_file_type",
+    "params": []
+  },
+  "app.export_large_document_confirm_title": {
+    "source": "app.export_large_document_confirm_title",
+    "params": []
+  },
+  "app.markdown_long_image_empty": {
+    "source": "app.markdown_long_image_empty",
+    "params": []
+  },
+  "app.markdown_long_image_missing_output": {
+    "source": "app.markdown_long_image_missing_output",
+    "params": []
+  },
+  "app.markdown_long_image_large_confirm_title": {
+    "source": "app.markdown_long_image_large_confirm_title",
+    "params": []
+  },
+  "app.exported_to_location_placeholder": {
+    "source": "app.exported_to_location_placeholder",
+    "params": [
+      "name",
+      "directory"
+    ]
+  },
+  "app.export_failed_placeholder": {
+    "source": "app.export_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.export_watermark.notice_title": {
+    "source": "app.export_watermark.notice_title",
+    "params": []
+  },
+  "app.export_watermark.notice_message": {
+    "source": "app.export_watermark.notice_message",
+    "params": []
+  },
+  "app.export_watermark.continue": {
+    "source": "app.export_watermark.continue",
+    "params": []
+  },
+  "app.export_watermark.do_not_remind": {
+    "source": "app.export_watermark.do_not_remind",
+    "params": []
+  },
+  "app.export_watermark.text": {
+    "source": "app.export_watermark.text",
+    "params": []
+  },
+  "app.export_document_too_large_placeholder": {
+    "source": "app.export_document_too_large_placeholder",
+    "params": [
+      "format",
+      "count",
+      "limit"
+    ],
+    "positional": true
+  },
+  "app.export_large_document_confirm_message": {
+    "source": "app.export_large_document_confirm_message",
+    "params": [
+      "format",
+      "count",
+      "name"
+    ],
+    "positional": true
+  },
+  "app.markdown_long_image_too_tall_placeholder": {
+    "source": "app.markdown_long_image_too_tall_placeholder",
+    "params": [
+      "height",
+      "limit"
+    ],
+    "positional": true
+  },
+  "app.markdown_long_image_large_confirm_message": {
+    "source": "app.markdown_long_image_large_confirm_message",
+    "params": [
+      "height",
+      "limit"
+    ],
+    "positional": true
+  },
+  "app.ai.confirm_desc.explain_code": {
+    "source": "app.ai.confirm_desc.explain-code",
+    "params": []
+  },
+  "app.ai.confirm_desc.fix_grammar": {
+    "source": "app.ai.confirm_desc.fix-grammar",
+    "params": []
+  },
+  "app.ai.confirm_desc.improve_writing": {
+    "source": "app.ai.confirm_desc.improve-writing",
+    "params": []
+  },
+  "app.ai.confirm_desc.simplify": {
+    "source": "app.ai.confirm_desc.simplify",
+    "params": []
+  },
+  "app.ai.confirm_desc.summarize": {
+    "source": "app.ai.confirm_desc.summarize",
+    "params": []
+  },
+  "app.ai.explain_code": {
+    "source": "app.ai.explain-code",
+    "params": []
+  },
+  "app.ai.fix_grammar": {
+    "source": "app.ai.fix-grammar",
+    "params": []
+  },
+  "app.ai.improve_writing": {
+    "source": "app.ai.improve-writing",
+    "params": []
+  },
+  "app.ai.run": {
+    "source": "app.ai.run",
+    "params": []
+  },
+  "app.ai.simplify": {
+    "source": "app.ai.simplify",
+    "params": []
+  },
+  "app.ai.summarize": {
+    "source": "app.ai.summarize",
+    "params": []
+  },
+  "app.ai.translate": {
+    "source": "app.ai.translate",
+    "params": []
+  },
+  "app.ai_chat_timeout_error": {
+    "source": "app.ai_chat_timeout_error",
+    "params": [
+      "seconds"
+    ]
+  },
+  "app.ai_confirm_large_input_message": {
+    "source": "app.ai_confirm_large_input_message",
+    "params": [
+      "count",
+      "title"
+    ],
+    "positional": true
+  },
+  "app.ai_confirm_large_input_title": {
+    "source": "app.ai_confirm_large_input_title",
+    "params": []
+  },
+  "app.ai_confirm_run_title": {
+    "source": "app.ai_confirm_run_title",
+    "params": []
+  },
+  "app.ai_document_changed_review": {
+    "source": "app.ai_document_changed_review",
+    "params": []
+  },
+  "app.ai_document_empty": {
+    "source": "app.ai_document_empty",
+    "params": []
+  },
+  "app.ai_error": {
+    "source": "app.ai_error",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.ai_error_cancelled": {
+    "source": "app.ai_error_cancelled",
+    "params": []
+  },
+  "app.ai_error_current_model": {
+    "source": "app.ai_error_current_model",
+    "params": []
+  },
+  "app.ai_error_current_provider": {
+    "source": "app.ai_error_current_provider",
+    "params": []
+  },
+  "app.ai_error_decode": {
+    "source": "app.ai_error_decode",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.ai_error_empty_content": {
+    "source": "app.ai_error_empty_content",
+    "params": [
+      "provider",
+      "model"
+    ]
+  },
+  "app.ai_error_http": {
+    "source": "app.ai_error_http",
+    "params": [
+      "status",
+      "detail"
+    ]
+  },
+  "app.ai_error_invalid_api_key_provider": {
+    "source": "app.ai_error_invalid_api_key_provider",
+    "params": [
+      "provider"
+    ]
+  },
+  "app.ai_error_invalid_url": {
+    "source": "app.ai_error_invalid_url",
+    "params": []
+  },
+  "app.ai_error_missing_key": {
+    "source": "app.ai_error_missing_key",
+    "params": []
+  },
+  "app.ai_error_model_unavailable": {
+    "source": "app.ai_error_model_unavailable",
+    "params": [
+      "provider",
+      "model"
+    ]
+  },
+  "app.ai_error_network": {
+    "source": "app.ai_error_network",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.ai_error_provider_busy": {
+    "source": "app.ai_error_provider_busy",
+    "params": [
+      "provider",
+      "model"
+    ]
+  },
+  "app.ai_error_rate_limited": {
+    "source": "app.ai_error_rate_limited",
+    "params": [
+      "provider",
+      "model"
+    ]
+  },
+  "app.ai_error_service_unavailable": {
+    "source": "app.ai_error_service_unavailable",
+    "params": [
+      "provider"
+    ]
+  },
+  "app.ai_failed_to_prepare_result": {
+    "source": "app.ai_failed_to_prepare_result",
+    "params": []
+  },
+  "app.ai_no_active_document": {
+    "source": "app.ai_no_active_document",
+    "params": []
+  },
+  "app.ai_no_api_key": {
+    "source": "app.ai_no_api_key",
+    "params": []
+  },
+  "app.ai_operation_cancelled": {
+    "source": "app.ai_operation_cancelled",
+    "params": []
+  },
+  "app.ai_preview_ready": {
+    "source": "app.ai_preview_ready",
+    "params": []
+  },
+  "app.ai_result_discarded": {
+    "source": "app.ai_result_discarded",
+    "params": []
+  },
+  "app.ai_selection_changed": {
+    "source": "app.ai_selection_changed",
+    "params": []
+  },
+  "app.ai_settings": {
+    "source": "app.ai_settings",
+    "params": []
+  },
+  "app.ai_target_document_closed": {
+    "source": "app.ai_target_document_closed",
+    "params": []
+  },
+  "app.custom_language": {
+    "source": "app.custom_language",
+    "params": []
+  },
+  "app.no_api_key_set_go_to_ai_settings": {
+    "source": "app.no_api_key_set_go_to_ai_settings",
+    "params": []
+  },
+  "app.show_diff": {
+    "source": "app.show_diff",
+    "params": []
+  },
+  "app.target_language": {
+    "source": "app.target_language",
+    "params": []
+  },
+  "app.translate": {
+    "source": "app.translate",
+    "params": []
+  },
+  "app.translate_arrow_placeholder": {
+    "source": "app.translate_arrow_placeholder",
+    "params": [
+      "language"
+    ]
+  },
+  "app.translate_to": {
+    "source": "app.translate_to",
+    "params": []
+  },
+  "app.humanizer_category.ai_marker": {
+    "source": "app.humanizer_category.ai_marker",
+    "params": []
+  },
+  "app.humanizer_category.marketing": {
+    "source": "app.humanizer_category.marketing",
+    "params": []
+  },
+  "app.humanizer_category.structure": {
+    "source": "app.humanizer_category.structure",
+    "params": []
+  },
+  "app.humanizer_category.transition": {
+    "source": "app.humanizer_category.transition",
+    "params": []
+  },
+  "app.humanizer_category.vague": {
+    "source": "app.humanizer_category.vague",
+    "params": []
+  },
+  "app.humanizer_findings_count": {
+    "source": "app.humanizer_findings_count",
+    "params": [
+      "count"
+    ]
+  },
+  "app.humanizer_findings_title": {
+    "source": "app.humanizer_findings_title",
+    "params": []
+  },
+  "app.humanizer_generic_suggestion": {
+    "source": "app.humanizer_generic_suggestion",
+    "params": []
+  },
+  "app.humanizer_issue_marker_placeholder": {
+    "source": "app.humanizer_issue_marker_placeholder",
+    "params": [
+      "category",
+      "marker"
+    ]
+  },
+  "app.humanizer_jump_to_line": {
+    "source": "app.humanizer_jump_to_line",
+    "params": []
+  },
+  "app.humanizer_line_placeholder": {
+    "source": "app.humanizer_line_placeholder",
+    "params": [
+      "line"
+    ]
+  },
+  "app.markdown_humanize_requires_markdown": {
+    "source": "app.markdown_humanize_requires_markdown",
+    "params": []
+  },
+  "app.writing_assistant.audience.customer": {
+    "source": "app.writing_assistant.audience.customer",
+    "params": []
+  },
+  "app.writing_assistant.audience.general": {
+    "source": "app.writing_assistant.audience.general",
+    "params": []
+  },
+  "app.writing_assistant.audience.manager": {
+    "source": "app.writing_assistant.audience.manager",
+    "params": []
+  },
+  "app.writing_assistant.audience.teammate": {
+    "source": "app.writing_assistant.audience.teammate",
+    "params": []
+  },
+  "app.writing_assistant.code_file_warning": {
+    "source": "app.writing_assistant.code_file_warning",
+    "params": []
+  },
+  "app.writing_assistant.collapse_controls": {
+    "source": "app.writing_assistant.collapse_controls",
+    "params": []
+  },
+  "app.writing_assistant.draft_create_hint": {
+    "source": "app.writing_assistant.draft_create_hint",
+    "params": []
+  },
+  "app.writing_assistant.draft_placeholder": {
+    "source": "app.writing_assistant.draft_placeholder",
+    "params": []
+  },
+  "app.writing_assistant.empty_document_result": {
+    "source": "app.writing_assistant.empty_document_result",
+    "params": []
+  },
+  "app.writing_assistant.empty_document_title": {
+    "source": "app.writing_assistant.empty_document_title",
+    "params": []
+  },
+  "app.writing_assistant.empty_feature_clarity": {
+    "source": "app.writing_assistant.empty_feature_clarity",
+    "params": []
+  },
+  "app.writing_assistant.empty_feature_correctness": {
+    "source": "app.writing_assistant.empty_feature_correctness",
+    "params": []
+  },
+  "app.writing_assistant.empty_feature_feedback": {
+    "source": "app.writing_assistant.empty_feature_feedback",
+    "params": []
+  },
+  "app.writing_assistant.empty_feature_tone": {
+    "source": "app.writing_assistant.empty_feature_tone",
+    "params": []
+  },
+  "app.writing_assistant.expand_controls": {
+    "source": "app.writing_assistant.expand_controls",
+    "params": []
+  },
+  "app.writing_assistant.generate_emojis": {
+    "source": "app.writing_assistant.generate_emojis",
+    "params": []
+  },
+  "app.writing_assistant.generate_emojis_help": {
+    "source": "app.writing_assistant.generate_emojis_help",
+    "params": []
+  },
+  "app.writing_assistant.operation.brainstorm": {
+    "source": "app.writing_assistant.operation.brainstorm",
+    "params": []
+  },
+  "app.writing_assistant.operation.checkIssues": {
+    "source": "app.writing_assistant.operation.checkIssues",
+    "params": []
+  },
+  "app.writing_assistant.operation.clarity": {
+    "source": "app.writing_assistant.operation.clarity",
+    "params": []
+  },
+  "app.writing_assistant.operation.contextCheck": {
+    "source": "app.writing_assistant.operation.contextCheck",
+    "params": []
+  },
+  "app.writing_assistant.operation.correctness": {
+    "source": "app.writing_assistant.operation.correctness",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.brainstorm": {
+    "source": "app.writing_assistant.operation.desc.brainstorm",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.checkIssues": {
+    "source": "app.writing_assistant.operation.desc.checkIssues",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.clarity": {
+    "source": "app.writing_assistant.operation.desc.clarity",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.contextCheck": {
+    "source": "app.writing_assistant.operation.desc.contextCheck",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.correctness": {
+    "source": "app.writing_assistant.operation.desc.correctness",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.draftEmail": {
+    "source": "app.writing_assistant.operation.desc.draftEmail",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.draftExplanation": {
+    "source": "app.writing_assistant.operation.desc.draftExplanation",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.draftOutline": {
+    "source": "app.writing_assistant.operation.desc.draftOutline",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.feedback": {
+    "source": "app.writing_assistant.operation.desc.feedback",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.humanize": {
+    "source": "app.writing_assistant.operation.desc.humanize",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.humanizeCheck": {
+    "source": "app.writing_assistant.operation.desc.humanizeCheck",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.humanizeMarkdownFormat": {
+    "source": "app.writing_assistant.operation.desc.humanizeMarkdownFormat",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.humanizeXiaohongshuFormat": {
+    "source": "app.writing_assistant.operation.desc.humanizeXiaohongshuFormat",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.markdownFormat": {
+    "source": "app.writing_assistant.operation.desc.markdownFormat",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.rewriteConcise": {
+    "source": "app.writing_assistant.operation.desc.rewriteConcise",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.rewriteFormal": {
+    "source": "app.writing_assistant.operation.desc.rewriteFormal",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.rewriteNatural": {
+    "source": "app.writing_assistant.operation.desc.rewriteNatural",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.toneConfident": {
+    "source": "app.writing_assistant.operation.desc.toneConfident",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.toneDirect": {
+    "source": "app.writing_assistant.operation.desc.toneDirect",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.toneFriendly": {
+    "source": "app.writing_assistant.operation.desc.toneFriendly",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.tonePolite": {
+    "source": "app.writing_assistant.operation.desc.tonePolite",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.toneProfessional": {
+    "source": "app.writing_assistant.operation.desc.toneProfessional",
+    "params": []
+  },
+  "app.writing_assistant.operation.desc.xiaohongshuFormat": {
+    "source": "app.writing_assistant.operation.desc.xiaohongshuFormat",
+    "params": []
+  },
+  "app.writing_assistant.operation.draftEmail": {
+    "source": "app.writing_assistant.operation.draftEmail",
+    "params": []
+  },
+  "app.writing_assistant.operation.draftExplanation": {
+    "source": "app.writing_assistant.operation.draftExplanation",
+    "params": []
+  },
+  "app.writing_assistant.operation.draftOutline": {
+    "source": "app.writing_assistant.operation.draftOutline",
+    "params": []
+  },
+  "app.writing_assistant.operation.feedback": {
+    "source": "app.writing_assistant.operation.feedback",
+    "params": []
+  },
+  "app.writing_assistant.operation.humanize": {
+    "source": "app.writing_assistant.operation.humanize",
+    "params": []
+  },
+  "app.writing_assistant.operation.humanizeCheck": {
+    "source": "app.writing_assistant.operation.humanizeCheck",
+    "params": []
+  },
+  "app.writing_assistant.operation.humanizeMarkdownFormat": {
+    "source": "app.writing_assistant.operation.humanizeMarkdownFormat",
+    "params": []
+  },
+  "app.writing_assistant.operation.humanizeXiaohongshuFormat": {
+    "source": "app.writing_assistant.operation.humanizeXiaohongshuFormat",
+    "params": []
+  },
+  "app.writing_assistant.operation.markdownFormat": {
+    "source": "app.writing_assistant.operation.markdownFormat",
+    "params": []
+  },
+  "app.writing_assistant.operation.rewriteConcise": {
+    "source": "app.writing_assistant.operation.rewriteConcise",
+    "params": []
+  },
+  "app.writing_assistant.operation.rewriteFormal": {
+    "source": "app.writing_assistant.operation.rewriteFormal",
+    "params": []
+  },
+  "app.writing_assistant.operation.rewriteNatural": {
+    "source": "app.writing_assistant.operation.rewriteNatural",
+    "params": []
+  },
+  "app.writing_assistant.operation.toneConfident": {
+    "source": "app.writing_assistant.operation.toneConfident",
+    "params": []
+  },
+  "app.writing_assistant.operation.toneDirect": {
+    "source": "app.writing_assistant.operation.toneDirect",
+    "params": []
+  },
+  "app.writing_assistant.operation.toneFriendly": {
+    "source": "app.writing_assistant.operation.toneFriendly",
+    "params": []
+  },
+  "app.writing_assistant.operation.tonePolite": {
+    "source": "app.writing_assistant.operation.tonePolite",
+    "params": []
+  },
+  "app.writing_assistant.operation.toneProfessional": {
+    "source": "app.writing_assistant.operation.toneProfessional",
+    "params": []
+  },
+  "app.writing_assistant.operation.xiaohongshuFormat": {
+    "source": "app.writing_assistant.operation.xiaohongshuFormat",
+    "params": []
+  },
+  "app.writing_assistant.original": {
+    "source": "app.writing_assistant.original",
+    "params": []
+  },
+  "app.writing_assistant.profile.general": {
+    "source": "app.writing_assistant.profile.general",
+    "params": []
+  },
+  "app.writing_assistant.report_ready": {
+    "source": "app.writing_assistant.report_ready",
+    "params": []
+  },
+  "app.writing_assistant.result_hint": {
+    "source": "app.writing_assistant.result_hint",
+    "params": []
+  },
+  "app.writing_assistant.result_report": {
+    "source": "app.writing_assistant.result_report",
+    "params": []
+  },
+  "app.writing_assistant.run": {
+    "source": "app.writing_assistant.run",
+    "params": []
+  },
+  "app.writing_assistant.running": {
+    "source": "app.writing_assistant.running",
+    "params": []
+  },
+  "app.writing_assistant.scope_hint": {
+    "source": "app.writing_assistant.scope_hint",
+    "params": []
+  },
+  "app.writing_assistant.section.basics": {
+    "source": "app.writing_assistant.section.basics",
+    "params": []
+  },
+  "app.writing_assistant.section.draft": {
+    "source": "app.writing_assistant.section.draft",
+    "params": []
+  },
+  "app.writing_assistant.section.humanizer": {
+    "source": "app.writing_assistant.section.humanizer",
+    "params": []
+  },
+  "app.writing_assistant.section.layout": {
+    "source": "app.writing_assistant.section.layout",
+    "params": []
+  },
+  "app.writing_assistant.section.result": {
+    "source": "app.writing_assistant.section.result",
+    "params": []
+  },
+  "app.writing_assistant.section.review": {
+    "source": "app.writing_assistant.section.review",
+    "params": []
+  },
+  "app.writing_assistant.section.rewrite": {
+    "source": "app.writing_assistant.section.rewrite",
+    "params": []
+  },
+  "app.writing_assistant.section.tone": {
+    "source": "app.writing_assistant.section.tone",
+    "params": []
+  },
+  "app.writing_assistant.style.academic": {
+    "source": "app.writing_assistant.style.academic",
+    "params": []
+  },
+  "app.writing_assistant.style.general": {
+    "source": "app.writing_assistant.style.general",
+    "params": []
+  },
+  "app.writing_assistant.style.marketing": {
+    "source": "app.writing_assistant.style.marketing",
+    "params": []
+  },
+  "app.writing_assistant.style.technical": {
+    "source": "app.writing_assistant.style.technical",
+    "params": []
+  },
+  "app.writing_assistant.title": {
+    "source": "app.writing_assistant.title",
+    "params": []
+  },
+  "app.writing_diff.apply_changes": {
+    "source": "app.writing_diff.apply_changes",
+    "params": []
+  },
+  "app.writing_diff.no_changes": {
+    "source": "app.writing_diff.no_changes",
+    "params": []
+  },
+  "app.sql_preview.menu_title": {
+    "source": "app.sql_preview.menu_title",
+    "params": []
+  },
+  "app.sql_preview.table_preview": {
+    "source": "app.sql_preview.table_preview",
+    "params": []
+  },
+  "app.ai_dry_run_changed": {
+    "source": "app.ai_dry_run_changed",
+    "params": [
+      "added",
+      "removed"
+    ]
+  },
+  "app.ai_dry_run_no_change": {
+    "source": "app.ai_dry_run_no_change",
+    "params": []
+  },
+  "app.ai_dry_run_no_file": {
+    "source": "app.ai_dry_run_no_file",
+    "params": []
+  },
+  "app.ai_guide": {
+    "source": "app.ai_guide",
+    "params": []
+  },
+  "app.ai_prompt_copied_paste_it_into_ai_to_generate_js": {
+    "source": "app.ai_prompt_copied_paste_it_into_ai_to_generate_js",
+    "params": []
+  },
+  "app.ai_prompt_generated": {
+    "source": "app.ai_prompt_generated",
+    "params": []
+  },
+  "app.ai_prompt_guide": {
+    "source": "app.ai_prompt_guide",
+    "params": []
+  },
+  "app.ai_prompt_purpose": {
+    "source": "app.ai_prompt_purpose",
+    "params": []
+  },
+  "app.ai_prompt_purpose_create": {
+    "source": "app.ai_prompt_purpose_create",
+    "params": []
+  },
+  "app.ai_prompt_purpose_create_instruction": {
+    "source": "app.ai_prompt_purpose_create_instruction",
+    "params": []
+  },
+  "app.ai_prompt_purpose_modify": {
+    "source": "app.ai_prompt_purpose_modify",
+    "params": []
+  },
+  "app.ai_prompt_purpose_modify_instruction": {
+    "source": "app.ai_prompt_purpose_modify_instruction",
+    "params": []
+  },
+  "app.ai_prompt_purpose_review": {
+    "source": "app.ai_prompt_purpose_review",
+    "params": []
+  },
+  "app.ai_prompt_purpose_review_instruction": {
+    "source": "app.ai_prompt_purpose_review_instruction",
+    "params": []
+  },
+  "app.ai_prompt_template": {
+    "source": "app.ai_prompt_template",
+    "params": [
+      "goal"
+    ]
+  },
+  "app.ai_safety_footer": {
+    "source": "app.ai_safety_footer",
+    "params": []
+  },
+  "app.ai_safety_notice": {
+    "source": "app.ai_safety_notice",
+    "params": []
+  },
+  "app.ai_script_assistant_review_result": {
+    "source": "app.ai_script_assistant_review_result",
+    "params": []
+  },
+  "app.ai_script_generated": {
+    "source": "app.ai_script_generated",
+    "params": []
+  },
+  "app.ai_script_loaded": {
+    "source": "app.ai_script_loaded",
+    "params": []
+  },
+  "app.ai_script_review_ready": {
+    "source": "app.ai_script_review_ready",
+    "params": []
+  },
+  "app.copy_prompt": {
+    "source": "app.copy_prompt",
+    "params": []
+  },
+  "app.describe_your_script_goal_to_generate_a_prompt_you_can_copy_into_ai": {
+    "source": "app.describe_your_script_goal_to_generate_a_prompt_you_can_copy_into_ai",
+    "params": []
+  },
+  "app.example_languages_placeholder": {
+    "source": "app.example_languages_placeholder",
+    "params": []
+  },
+  "app.feature_ai_dry_run": {
+    "source": "app.feature_ai_dry_run",
+    "params": []
+  },
+  "app.generate_prompt": {
+    "source": "app.generate_prompt",
+    "params": []
+  },
+  "app.please_describe_your_script_goal_here": {
+    "source": "app.please_describe_your_script_goal_here",
+    "params": []
+  },
+  "app.prompt_content_copy_to_ai": {
+    "source": "app.prompt_content_copy_to_ai",
+    "params": []
+  },
+  "app.script_goal": {
+    "source": "app.script_goal",
+    "params": []
+  },
+  "app.script_goal_placeholder": {
+    "source": "app.script_goal_placeholder",
+    "params": []
+  },
+  "app.send_this_prompt_to_ai_then_copy_the_generated_script_back_into_the": {
+    "source": "app.send_this_prompt_to_ai_then_copy_the_generated_script_back_into_the",
+    "params": []
+  },
+  "app.settings.ai.api_key": {
+    "source": "settings.ai.api_key",
+    "params": []
+  },
+  "app.settings.ai.base_url": {
+    "source": "settings.ai.base_url",
+    "params": []
+  },
+  "app.settings.ai.base_url_hint": {
+    "source": "settings.ai.base_url_hint",
+    "params": []
+  },
+  "app.settings.ai.base_url_known_providers_help": {
+    "source": "settings.ai.base_url_known_providers_help",
+    "params": []
+  },
+  "app.settings.ai.base_url_reset": {
+    "source": "settings.ai.base_url_reset",
+    "params": []
+  },
+  "app.settings.ai.connecting": {
+    "source": "settings.ai.connecting",
+    "params": []
+  },
+  "app.settings.ai.connection_valid": {
+    "source": "settings.ai.connection_valid",
+    "params": []
+  },
+  "app.settings.ai.enter_api_key_first": {
+    "source": "settings.ai.enter_api_key_first",
+    "params": []
+  },
+  "app.settings.ai.free_api.base_url_label": {
+    "source": "settings.ai.free_api.base_url_label",
+    "params": []
+  },
+  "app.settings.ai.free_api.best_for_label": {
+    "source": "settings.ai.free_api.best_for_label",
+    "params": []
+  },
+  "app.settings.ai.free_api.copy": {
+    "source": "settings.ai.free_api.copy",
+    "params": []
+  },
+  "app.settings.ai.free_api.disclaimer": {
+    "source": "settings.ai.free_api.disclaimer",
+    "params": []
+  },
+  "app.settings.ai.free_api.done": {
+    "source": "settings.ai.free_api.done",
+    "params": []
+  },
+  "app.settings.ai.free_api.free_policy_label": {
+    "source": "settings.ai.free_api.free_policy_label",
+    "params": []
+  },
+  "app.settings.ai.free_api.model_label": {
+    "source": "settings.ai.free_api.model_label",
+    "params": []
+  },
+  "app.settings.ai.free_api.open_link": {
+    "source": "settings.ai.free_api.open_link",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.deepseek.badge": {
+    "source": "settings.ai.free_api.provider.deepseek.badge",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.deepseek.best_for": {
+    "source": "settings.ai.free_api.provider.deepseek.best_for",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.deepseek.free_policy": {
+    "source": "settings.ai.free_api.provider.deepseek.free_policy",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.deepseek.summary": {
+    "source": "settings.ai.free_api.provider.deepseek.summary",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openai.badge": {
+    "source": "settings.ai.free_api.provider.openai.badge",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openai.best_for": {
+    "source": "settings.ai.free_api.provider.openai.best_for",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openai.free_policy": {
+    "source": "settings.ai.free_api.provider.openai.free_policy",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openai.model_hint": {
+    "source": "settings.ai.free_api.provider.openai.model_hint",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openai.summary": {
+    "source": "settings.ai.free_api.provider.openai.summary",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openrouter.badge": {
+    "source": "settings.ai.free_api.provider.openrouter.badge",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openrouter.best_for": {
+    "source": "settings.ai.free_api.provider.openrouter.best_for",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openrouter.free_policy": {
+    "source": "settings.ai.free_api.provider.openrouter.free_policy",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openrouter.model_hint": {
+    "source": "settings.ai.free_api.provider.openrouter.model_hint",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.openrouter.summary": {
+    "source": "settings.ai.free_api.provider.openrouter.summary",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.zhipu.badge": {
+    "source": "settings.ai.free_api.provider.zhipu.badge",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.zhipu.best_for": {
+    "source": "settings.ai.free_api.provider.zhipu.best_for",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.zhipu.free_policy": {
+    "source": "settings.ai.free_api.provider.zhipu.free_policy",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.zhipu.model_hint": {
+    "source": "settings.ai.free_api.provider.zhipu.model_hint",
+    "params": []
+  },
+  "app.settings.ai.free_api.provider.zhipu.summary": {
+    "source": "settings.ai.free_api.provider.zhipu.summary",
+    "params": []
+  },
+  "app.settings.ai.free_api.section.recommended": {
+    "source": "settings.ai.free_api.section.recommended",
+    "params": []
+  },
+  "app.settings.ai.free_api.section.recommended_note": {
+    "source": "settings.ai.free_api.section.recommended_note",
+    "params": []
+  },
+  "app.settings.ai.free_api.title": {
+    "source": "settings.ai.free_api.title",
+    "params": []
+  },
+  "app.settings.ai.free_api.title_sub": {
+    "source": "settings.ai.free_api.title_sub",
+    "params": []
+  },
+  "app.settings.ai.free_api_button": {
+    "source": "settings.ai.free_api_button",
+    "params": []
+  },
+  "app.settings.ai.get_key_link": {
+    "source": "settings.ai.get_key_link",
+    "params": []
+  },
+  "app.settings.ai.hide_key": {
+    "source": "settings.ai.hide_key",
+    "params": []
+  },
+  "app.settings.ai.model": {
+    "source": "settings.ai.model",
+    "params": []
+  },
+  "app.settings.ai.model_hint": {
+    "source": "settings.ai.model_hint",
+    "params": []
+  },
+  "app.settings.ai.show_key": {
+    "source": "settings.ai.show_key",
+    "params": []
+  },
+  "app.settings.ai.subtitle": {
+    "source": "settings.ai.subtitle",
+    "params": []
+  },
+  "app.settings.ai.test_connection": {
+    "source": "settings.ai.test_connection",
+    "params": []
+  },
+  "app.settings.ai.title": {
+    "source": "settings.ai.title",
+    "params": []
+  },
+  "app.settings.tab.ai": {
+    "source": "settings.tab.ai",
+    "params": []
+  },
+  "app.quickaction.ai_operation": {
+    "source": "app.quickaction.ai_operation",
+    "params": [
+      "name"
+    ]
+  },
+  "app.quickaction.ai_operation_subtitle": {
+    "source": "app.quickaction.ai_operation_subtitle",
+    "params": []
+  },
+  "app.quickaction.ai_settings": {
+    "source": "app.quickaction.ai_settings",
+    "params": []
+  },
+  "app.quickaction.ai_settings_subtitle": {
+    "source": "app.quickaction.ai_settings_subtitle",
+    "params": []
+  },
+  "app.quickaction.writing_assistant_subtitle": {
+    "source": "app.quickaction.writing_assistant_subtitle",
+    "params": []
+  },
+  "app.quickaction_group.ai": {
+    "source": "app.quickaction_group.ai",
+    "params": []
+  },
+  "app.quickaction_unavailable": {
+    "source": "app.quickaction_unavailable",
+    "params": []
+  },
+  "app.apply": {
+    "source": "app.apply",
+    "params": []
+  },
+  "app.back": {
+    "source": "app.back",
+    "params": []
+  },
+  "app.error_with_message": {
+    "source": "app.error_with_message",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.generate": {
+    "source": "app.generate",
+    "params": []
+  },
+  "app.regenerate": {
+    "source": "app.regenerate",
+    "params": []
+  },
+  "app.ai_discard": {
+    "source": "app.discard",
+    "params": []
+  },
+  "app.import_failed_placeholder": {
+    "source": "app.import_failed_placeholder",
+    "params": [
+      "detail"
+    ]
+  },
+  "app.drag_includes_placeholder_directories_directory_import_is_not_supported": {
+    "source": "app.drag_includes_placeholder_directories_directory_import_is_not_supported",
+    "params": [
+      "count"
+    ]
+  },
+  "app.error.fileMissing": {
+    "source": "app.file_does_not_exist_placeholder",
+    "params": [
+      "name"
+    ]
+  },
+  "app.keyboard_shortcuts": {
+    "source": "app.keyboard_shortcuts",
+    "params": []
+  },
+  "app.search_shortcuts_placeholder": {
+    "source": "app.search_shortcuts_placeholder",
+    "params": []
+  },
+  "app.keyboard_shortcuts_summary": {
+    "source": "app.keyboard_shortcuts_summary",
+    "params": [
+      "count",
+      "categories"
+    ]
+  },
+  "app.quickaction.keyboard_shortcuts_subtitle": {
+    "source": "app.quickaction.keyboard_shortcuts_subtitle",
+    "params": []
+  },
+  "app.kb.category_general": {
+    "source": "app.kb.category_general",
+    "params": []
+  },
+  "app.kb.category_file": {
+    "source": "app.kb.category_file",
+    "params": []
+  },
+  "app.kb.category_edit": {
+    "source": "app.kb.category_edit",
+    "params": []
+  },
+  "app.kb.category_view": {
+    "source": "app.kb.category_view",
+    "params": []
+  },
+  "app.kb.category_bookmarks": {
+    "source": "app.kb.category_bookmarks",
+    "params": []
+  },
+  "app.kb.category_script": {
+    "source": "app.kb.category_script",
+    "params": []
+  }
+}

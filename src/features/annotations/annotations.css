@@ -1,0 +1,56 @@
+.annotation-panel.app-dialog { padding: 0; width: 430px; min-width: 0; max-width: calc(100vw - 24px); max-height: min(720px, calc(100vh - 24px)); border-radius: var(--radius-xl); display: flex; flex-direction: column; overflow: hidden; box-shadow: var(--panel-shadow); }
+.annotation-panel:not([open]) { display: none; }
+.annotation-panel::backdrop { background: var(--dialog-backdrop); backdrop-filter: blur(4px); }
+.annotation-panel-heading { display: flex; gap: 8px; align-items: center; flex-shrink: 0; padding: 10px 14px; border-bottom: 1px solid var(--hairline); background: var(--toolbar); user-select: none; touch-action: none; cursor: grab; }
+.annotation-panel[data-dialog-dragging] .annotation-panel-heading { cursor: grabbing; }
+.annotation-panel-heading h2 { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 13px; font-weight: 600; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; }
+.annotation-count { color: var(--muted); font-size: 11px; font-weight: 400; }
+.annotation-panel-heading button { width: 22px; height: 22px; flex-shrink: 0; padding: 2px; border: 0; border-radius: 5px; background: transparent; color: var(--muted); line-height: 0; cursor: pointer; }
+.annotation-open-hint { color: white; background: #3b82f6; border-radius: 99px; font-size: 10.5px; font-weight: 550; padding: 2px 7px; max-width: 44%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.annotation-panel-tools { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-bottom: 1px solid var(--hairline); font-size: 11px; }
+.annotation-panel-tools button { border: 1px solid var(--hairline); color: var(--text); background: var(--control-surface); box-shadow: var(--control-shadow); border-radius: var(--radius-sm); font: inherit; padding: 4px 8px; }
+.annotation-scope { display: flex; gap: 4px; }
+.annotation-scope button[aria-pressed="true"] { background: var(--pressed); border-color: color-mix(in srgb, var(--focus) 45%, transparent); color: var(--focus); font-weight: 600; }
+.annotation-panel-list { overflow-y: auto; overscroll-behavior: contain; padding: 6px 8px; min-height: 100px; outline: none; }
+.annotation-panel-list:focus-visible { box-shadow: inset 0 0 0 1px var(--focus); }
+.annotation-row { display: flex; align-items: center; gap: 8px; padding: 5px 6px; border-radius: var(--radius-sm); cursor: default; }
+.annotation-row:hover { background: var(--hover); }
+.annotation-row[aria-selected="true"] { background: var(--pressed); }
+.annotation-line { flex-shrink: 0; border-radius: 99px; padding: 2px 7px; font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; background: #f5a623e6; color: #fff; }
+.annotation-preview { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 11px; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.annotation-file { max-width: 100px; font-size: 10px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.annotation-empty { color: var(--muted); font-size: 12px; text-align: center; padding: 24px 8px; }
+.annotation-panel-notice, .annotation-panel-footer { flex-shrink: 0; padding: 8px 14px; color: var(--muted); font-size: 11px; }
+.annotation-panel-footer { border-top: 1px solid var(--hairline); background: var(--toolbar); }
+.annotation-panel-error { color: var(--text); background: var(--hover); }
+.annotation-bookmark { background: center / 13px 13px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' viewBox='0 0 13 13'%3E%3Cpath fill='%23f5a623' d='M3 1h7v11l-3.5-2L3 12z'/%3E%3C/svg%3E"); }
+.annotation-line-marker { display: flex !important; align-items: center; justify-content: center; }
+.annotation-line-marker::before, .annotation-marker-ball { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; background: radial-gradient(circle at 34% 28%, #fff 0 11%, #ffffff6b 22%, var(--marker-color) 46%, var(--marker-dark) 100%); }
+.annotation-marker-green { --marker-color: #22C55E; --marker-dark: #15803D; }
+.annotation-marker-blue { --marker-color: #3B82F6; --marker-dark: #1D4ED8; }
+.annotation-marker-yellow { --marker-color: #F59E0B; --marker-dark: #B45309; }
+.annotation-marker-red { --marker-color: #EF4444; --marker-dark: #B91C1C; }
+.annotation-marker-purple { --marker-color: #A855F7; --marker-dark: #7E22CE; }
+.annotation-marker-gray { --marker-color: #9CA3AF; --marker-dark: #4B5563; }
+.annotation-gutter-actions { min-width: 146px; padding: 4px; font-size: 12.5px; }
+.annotation-gutter-actions button { border: 0; width: 100%; border-radius: var(--radius-sm); background: transparent; color: var(--text); display: flex; gap: 8px; align-items: center; padding: 6px 10px; text-align: left; line-height: 16px; font: inherit; }
+.annotation-gutter-actions button:hover { background: var(--hover); }
+.annotation-gutter-actions button[aria-disabled="true"] { color: var(--muted); }
+.annotation-gutter-actions button > span:nth-child(2) { flex: 1; }
+.annotation-menu-separator { margin: 4px 6px; height: 1px; background: var(--hairline); }
+.annotation-menu-label { color: var(--muted); font-size: 11px; padding: 3px 10px; font-weight: 600; }
+.line-markers-panel.app-dialog { width: 450px; }
+.annotation-marker-filters { position: relative; display: block; flex-shrink: 0; }
+.annotation-filter-viewport { width: 100%; overflow-x: auto; overscroll-behavior: contain; scrollbar-width: none; }
+.annotation-filter-viewport::-webkit-scrollbar { display: none; }
+.annotation-filter-content { width: max-content; }
+.annotation-filter-buttons { display: flex; gap: 6px; }
+.annotation-marker-filters button { white-space: nowrap; }
+.annotation-marker-filters button[aria-pressed="true"] { background: var(--pressed); border-color: color-mix(in srgb, var(--focus) 45%, transparent); }
+.annotation-marker-filters button span:last-child { color: var(--muted); }
+.annotation-group-heading { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 11px; padding: 8px 6px 4px; font-weight: 600; }
+.annotation-group-heading span:last-child { margin-left: auto; }
+.line-markers-panel .annotation-row > .annotation-marker-ball { width: 12px; height: 12px; margin: 2px; }
+.annotation-marker-filters .annotation-filter-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 22px; height: 22px; border-radius: 50%; padding: 0; background: var(--dialog); box-shadow: 0 2px 6px #0003; }
+.annotation-filter-arrow.is-left { left: 16px; }
+.annotation-filter-arrow.is-right { right: 16px; }

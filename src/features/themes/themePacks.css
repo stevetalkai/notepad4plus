@@ -1,0 +1,20 @@
+.theme-pack-panel h3 { margin: 18px 0 12px; font-size: 11px; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.theme-pack-grid { display: grid; grid-template-columns: repeat(3, 180px); gap: 14px; padding: 2px 16px 18px; }
+.settings-dialog .theme-card { position: relative; display: flex; flex-direction: column; align-items: stretch;
+  gap: 0; width: 180px; border: 1px solid var(--hairline); padding: 0; background: var(--toolbar); border-radius: 10px;
+  overflow: hidden; box-shadow: 0 2px 6px rgb(0 0 0 / .06); text-align: left;
+  transition: border-color var(--dur-fast) ease, box-shadow var(--dur-fast) ease, transform var(--dur-fast) ease; }
+.settings-dialog .theme-card[aria-pressed="true"] { border-color: var(--theme-card-accent);
+  box-shadow: inset 0 0 0 1px var(--theme-card-accent), 0 4px 14px color-mix(in srgb, var(--theme-card-accent) 26%, transparent); }
+.settings-dialog .theme-card:hover { border-color: var(--muted); transform: translateY(-2px); box-shadow: 0 6px 16px rgb(0 0 0 / .1); }
+.theme-card-swatch { display: flex; height: 7px; }
+.theme-card-swatch span { flex: 1; }
+.theme-card-preview { display: flex; flex-direction: column; justify-content: center; gap: 5px;
+  height: 80px; padding: 0 10px; font: 9px Menlo, Consolas, "Liberation Mono", monospace; white-space: pre; }
+.theme-card-name { display: flex; align-items: center; gap: 5px; padding: 8px 10px; font-size: 12px; font-weight: 550; }
+.theme-card-name svg { color: var(--theme-card-accent); }
+.theme-card-check { margin-left: auto; }
+.theme-card-cell { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.theme-library-heading { display: flex; justify-content: space-between; align-items: center; }
+@media (max-width: 700px) { .theme-pack-grid { grid-template-columns: repeat(2, 180px); padding-left: 0; } }
+@media (max-width: 450px) { .theme-pack-grid { grid-template-columns: 180px; } }

@@ -1,0 +1,26 @@
+.editor-groups.split-editor-group { display: grid; flex: 1; height: 100%; min-height: 0; }
+.editor-groups .split-editor-pane { width: 100%; height: 100%; }
+.editor-groups .editor-pane-header { flex-shrink: 0; justify-content: flex-start; }
+.editor-groups .editor-pane-header > button { margin-left: auto; }
+.editor-groups .is-focused > .editor-pane-header { box-shadow: inset 0 -2px var(--focus); }
+.editor-group-empty { position: absolute; inset: 0; display: grid; place-content: center; padding: 24px; color: var(--muted); pointer-events: none; text-align: center; }
+.editor-group-divider { position: relative; display: flex; align-items: center; justify-content: center; background: var(--hairline); touch-action: none; z-index: 5; transition: background-color var(--dur-fast) ease; }
+.editor-group-divider:hover { background: color-mix(in srgb, var(--focus) 45%, var(--border)); }
+.editor-group-divider.direction-columns { cursor: col-resize; }
+.editor-group-divider.direction-rows { cursor: row-resize; }
+.editor-pair-controls { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--hairline); border-radius: var(--radius-md); background: var(--toolbar); box-shadow: var(--popover-shadow); }
+.direction-columns .editor-pair-controls { flex-direction: column; }
+.editor-pair-controls button { display: grid; place-content: center; width: 22px; height: 22px; padding: 0; border: 0; border-radius: 5px; color: var(--text); background: transparent; cursor: pointer; }
+.editor-pair-controls button:hover:not(:disabled) { background: var(--hover); color: var(--focus); }
+.editor-pair-controls button:disabled { opacity: .35; cursor: default; }
+.editor-layout-menu { position: relative; flex: 0 0 auto; align-self: center; margin: 0 6px; }
+.editor-layout-menu > summary { display: grid; place-content: center; width: 28px; height: 28px; cursor: pointer; color: var(--focus); list-style: none; border-radius: 8px; }
+.editor-layout-menu > summary:hover { background: color-mix(in srgb, var(--focus) 12%, transparent); }
+.editor-layout-menu[open] > summary { background: var(--pressed); }
+.editor-layout-options { position: absolute; top: 34px; right: 0; z-index: 50; display: grid; grid-template-columns: repeat(2, minmax(106px, 1fr)); gap: 5px; padding: 8px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--dialog); box-shadow: var(--popover-shadow); animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.editor-layout-options button { display: flex; align-items: center; gap: 7px; padding: 8px 10px; color: var(--text); background: transparent; border: 1px solid transparent; border-radius: var(--radius-sm); font: inherit; white-space: nowrap; }
+.editor-layout-options button[aria-pressed="true"] { border-color: color-mix(in srgb, var(--focus) 60%, transparent); background: var(--pressed); font-weight: 550; }
+.editor-group-picker { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; padding: 6px; }
+.editor-group-picker button { min-width: 70px; padding: 7px 10px; color: var(--text); background: var(--control-surface); border: 1px solid var(--hairline); border-radius: 5px; }
+.tab-group-picker { position: fixed; z-index: 80; background: var(--dialog); border: 1px solid var(--hairline); border-radius: 9px; box-shadow: var(--popover-shadow); animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.workspace-node-menu details > summary { padding: 6px; cursor: pointer; }

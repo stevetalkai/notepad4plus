@@ -1,0 +1,16 @@
+.app-dialog.file-info-dialog { box-sizing: border-box; width: 390px; min-width: 0; max-width: calc(100vw - 32px); height: 430px; max-height: calc(100vh - 32px); padding: 0; overflow: hidden; }
+.file-info-dialog[open] { display: flex; flex-direction: column; }
+.file-info-heading { display: flex; align-items: center; justify-content: space-between; padding: 11px 16px; border-bottom: 1px solid var(--hairline); background: var(--toolbar); flex: none; }
+.file-info-heading h2 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 13px; font-weight: 600; }
+.file-info-heading h2 svg { color: var(--focus); }
+.file-info-heading button { display: grid; place-items: center; width: 24px; height: 24px; padding: 0; color: var(--muted); background: transparent; border: none; border-radius: 5px; }
+.file-info-heading button:hover { background: var(--hover); color: var(--text); }
+.file-info-body { flex: 1; min-height: 0; overflow: auto; padding-bottom: 12px; }
+.file-info-section h3 { padding: 14px 16px 5px; margin: 0; font-size: 10px; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.file-info-section dl { margin: 0; }
+.file-info-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; align-items: start; padding: 6px 16px; font-size: 11.5px; line-height: 1.4; }
+.file-info-row:nth-child(even) { background: color-mix(in srgb, var(--muted) 4%, transparent); }
+.file-info-row dt { text-align: right; color: var(--muted); font-weight: 500; }
+.file-info-row dd { margin: 0; user-select: text; overflow: hidden; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.file-info-mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+.app-dialog .file-info-error { margin: 10px 16px 0; font-size: 11px; color: var(--text); }

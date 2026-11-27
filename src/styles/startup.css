@@ -1,0 +1,10 @@
+.startup-message {
+  height: 100%; display: grid; justify-items: center; align-content: center; gap: 14px; padding: 24px;
+  background: radial-gradient(420px 260px at 50% 45%, color-mix(in srgb, var(--file) 7%, transparent), transparent 70%), var(--canvas);
+  color: var(--muted);
+}
+.startup-message .product-icon { filter: drop-shadow(0 8px 18px rgb(0 0 0 / 16%)); }
+.startup-message p { margin: 0; font-size: 13px; line-height: 1.6; font-weight: 500; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .startup-message { color-scheme: dark; background: Canvas; color: CanvasText; }
+}

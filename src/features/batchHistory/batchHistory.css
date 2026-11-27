@@ -1,0 +1,81 @@
+.batch-history-sidebar { flex-shrink: 0; border-top: 1px solid var(--hairline); font-size: 11px; }
+.batch-history-list { max-height: 360px; overflow: auto; padding: 0 12px 10px; }
+.batch-history-list > p { color: var(--muted); font-size: 11px; }
+.batch-history-row { padding: 8px 0; border-top: 1px solid var(--hairline); }
+.batch-history-row-title { display: flex; align-items: center; gap: 5px; }
+.batch-history-row-title > svg { color: var(--edit); flex-shrink: 0; }
+.batch-history-row-title strong { flex: 1; min-width: 0; font-size: 11px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.batch-history-row button, .batch-history-error button { border: 0; padding: 2px 4px; border-radius: 4px; background: none; color: var(--muted); }
+.batch-history-row p { margin: 4px 0 0; font-size: 10px; overflow-wrap: anywhere; }
+.batch-history-row-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px; margin-top: 5px; font-size: 9px; color: var(--muted); }
+.batch-history-row-meta span { color: var(--edit); }
+.batch-history-error, .batch-history-detail-errors { color: #dc8044; font-size: 11px; overflow-wrap: anywhere; }
+.batch-history-retention { margin: 6px 0 0; line-height: 1.5; }
+.app-dialog.batch-history-details { width: 520px; height: 420px; max-width: calc(100vw - 32px); max-height: calc(100vh - 32px); padding: 0; border-radius: var(--radius-xl); overflow: hidden; color: var(--text); }
+.app-dialog.batch-history-details.comparing { width: 1040px; height: 640px; }
+.batch-history-details[open] { display: flex; flex-direction: column; }
+.batch-history-details > header { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--hairline); background: var(--toolbar); cursor: grab; }
+.batch-history-details h2 { font-size: 13.5px; margin: 0; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.batch-history-details > header button { padding: 3px; border: 0; border-radius: var(--radius-sm); background: none; color: var(--muted); }
+.batch-history-details > header > div { min-width: 0; }
+.batch-history-details > header p { margin: 3px 0 0; color: var(--muted); font-size: 10px; }
+.batch-history-mode-badge { background: #9762c7; color: #fff; border-radius: 10px; font-size: 9px; padding: 1px 6px; }
+.batch-history-lines { display: flex; gap: 7px; font-size: 10px; margin-top: 4px; }
+.batch-history-lines span:first-child { color: var(--run-script); }
+.batch-history-lines span:last-child { color: #d34d51; }
+.batch-history-details-body { display: flex; flex: 1; min-height: 0; }
+.batch-history-file-panel { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.batch-history-file-panel h3 { font-size: 11px; padding: 10px 12px; margin: 0; color: var(--muted); }
+.batch-history-file-panel > p { padding: 0 12px; font-size: 11px; color: var(--muted); }
+.comparing .batch-history-file-panel { flex: 0 0 280px; border-right: 1px solid var(--hairline); }
+.comparing .focus-list .batch-history-file-panel { flex-basis: 440px; }
+.batch-history-files-scroll { flex: 1; min-height: 0; overflow: auto; }
+.batch-history-files-space { position: relative; }
+.batch-history-file { position: absolute; left: 0; right: 0; box-sizing: border-box; display: flex; align-items: center; gap: 6px; padding: 4px 12px; }
+.batch-history-file.selected { background: var(--pressed); }
+.batch-history-file > svg { flex-shrink: 0; color: var(--edit); }
+.batch-history-file > div { min-width: 0; flex: 1; }
+.batch-history-file strong { display: block; font-size: 11px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.batch-history-file span { display: block; color: var(--muted); font-size: 9px; margin-top: 2px; }
+.batch-history-file code { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font-size: 10px; }
+.batch-history-file.restored > svg, .batch-history-file.restored > span, .batch-history-restored-label { color: var(--run-script); }
+.batch-history-restored-label { display: block; font-size: 9px; }
+.batch-history-file button { padding: 3px 7px; font-size: 10px; border: 1px solid var(--hairline); border-radius: 5px; color: var(--text); background: var(--control-surface); }
+.batch-history-comparison { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.batch-history-comparison .side-by-side-diff { flex: 1; min-height: 0; }
+.batch-history-comparison > header { display: flex; align-items: center; gap: 7px; padding: 8px 12px; border-bottom: 1px solid var(--hairline); font-size: 11px; }
+.batch-history-comparison > header > div { flex: 1; min-width: 0; }
+.batch-history-comparison > header code { display: block; margin-top: 3px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; }
+.batch-history-comparison > header button { border: 0; padding: 2px; border-radius: 4px; background: none; color: var(--muted); }
+.batch-history-details > header .batch-history-focus-buttons { display: flex; gap: 4px; margin-left: auto; flex-shrink: 0; }
+.batch-history-details > header .batch-history-focus-buttons button { padding: 4px 8px; border-radius: 5px; font-size: 10px; background: var(--hover); color: var(--edit); }
+.batch-history-details > header .batch-history-focus-buttons button[aria-pressed="true"] { background: var(--edit); color: #fff; }
+.batch-history-status { display: flex; gap: 5px; align-items: center; padding: 4px 12px; color: var(--muted); font-size: 11px; }
+.batch-history-restore-result { flex-shrink: 0; max-height: 140px; overflow: auto; font-size: 11px; }
+.batch-history-restore-result > p { margin: 4px 12px; overflow-wrap: anywhere; }
+.batch-history-status button { margin-left: auto; padding: 3px 6px; font-size: 10px; }
+.batch-history-details > .batch-history-error, .batch-history-detail-errors { padding: 0 12px; margin: 4px 0; }
+.batch-history-details > footer { display: flex; align-items: center; gap: 8px; padding: 10px 16px; border-top: 1px solid var(--hairline); background: var(--toolbar); font-size: 11px; }
+.batch-history-details > footer > div { flex: 1; min-width: 0; color: var(--muted); }
+.batch-history-details footer small { display: block; margin-top: 3px; font-size: 10px; }
+.batch-history-details footer button { flex-shrink: 0; font-size: 11px; }
+.batch-history-report-section { display: flex; flex-direction: column; flex: 1; min-height: 90px; }
+.batch-history-report-section > p { margin: 0 12px 5px; font-size: 10px; color: var(--muted); }
+.batch-history-report-scroll { flex: 1; overflow: auto; min-height: 0; border-bottom: 1px solid var(--hairline); }
+.batch-history-report-space { position: relative; }
+.batch-history-report-row { position: absolute; left: 0; right: 0; height: 38px; display: flex; justify-content: flex-start;
+  gap: 6px; padding: 5px 12px; border: 0; border-bottom: 1px solid var(--hairline); border-radius: 0; background: none; font-size: 10px; }
+.batch-history-report-row strong { flex: 1; min-width: 0; text-align: left; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.batch-history-report-row > span { color: var(--muted); }
+.batch-history-report-row svg { transform: rotate(-90deg); }
+.batch-history-report-row[aria-expanded="true"] svg { transform: none; }
+.batch-history-report-row[aria-expanded="true"] { background: var(--hover); }
+.batch-history-report-detail { position: absolute; left: 0; right: 0; padding: 8px 12px; font-size: 10px; user-select: text; overflow-wrap: anywhere; }
+.batch-history-report-detail article > code { color: var(--muted); }
+.batch-history-report-summary { margin: 6px 0; white-space: pre-wrap; }
+.batch-history-report-summary p { margin: 4px 0; color: var(--muted); }
+.batch-history-report-diagnostics > div { margin-top: 5px; padding: 6px; background: var(--hover); border-radius: 5px; }
+.batch-history-report-diagnostics span, .batch-history-report-diagnostics code { margin-right: 6px; color: var(--muted); }
+.batch-history-report-diagnostics pre { margin: 3px 0 0; white-space: pre-wrap; font: inherit; color: var(--muted); }
+.batch-history-report-more, .batch-history-report-detail button { margin: 5px 12px; font-size: 10px; padding: 3px 7px; }
+.batch-history-report-scroll > p { display: flex; gap: 5px; margin: 5px 12px; font-size: 10px; color: var(--muted); }

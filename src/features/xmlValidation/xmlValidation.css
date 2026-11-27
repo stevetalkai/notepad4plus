@@ -1,0 +1,29 @@
+.xml-validation-toolbar { position: absolute; top: 10px; right: 16px; z-index: 9; color: var(--text); font-size: 12px; line-height: 1.5; }
+.xml-validation-toolbar button, .xml-validation-toolbar select { border: 1px solid var(--hairline); border-radius: 7px;
+  padding: 5px 10px; color: inherit; background: var(--control-surface); box-shadow: var(--control-shadow); font: inherit; }
+.xml-validation-toolbar button:hover:not(:disabled) { background: var(--hover); border-color: color-mix(in srgb, var(--focus) 36%, var(--border)); }
+.xml-validation-toolbar button:focus-visible, .xml-validation-toolbar select:focus-visible { outline: 2px solid var(--accent, var(--focus)); outline-offset: 1px; }
+.xml-validation-toolbar button:disabled, .xml-validation-toolbar select:disabled { opacity: .5; }
+.xml-validation-panel { position: absolute; top: 38px; right: 0; width: min(394px, calc(100vw - 40px));
+  max-height: calc(100vh - 90px); overflow: auto; display: grid; gap: 12px; padding: 14px; box-sizing: border-box;
+  border: 1px solid var(--hairline); border-radius: 10px; background: var(--dialog); box-shadow: var(--popover-shadow);
+  animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.xml-validation-panel header, .xml-validation-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.xml-validation-panel header { justify-content: space-between; }
+.xml-validation-panel label { display: grid; gap: 5px; }
+.xml-validation-panel select { width: 100%; min-width: 0; }
+.xml-validation-panel p { margin: 0; color: var(--muted); }
+.xml-validation-status.valid { color: var(--success, #388a58); }
+.xml-validation-status.invalid, .xml-validation-error { color: var(--danger, #d24848); }
+.xml-validation-issues { padding-left: 22px; margin: 0; max-height: 220px; overflow: auto; user-select: text; }
+.xml-validation-issues li { margin: 6px 0; overflow-wrap: anywhere; }
+.xml-validation-issues button { text-align: left; justify-content: flex-start; width: 100%; }
+.xml-validation-resource-actions { display: grid; grid-template-rows: auto; gap: 8px; }
+.xml-validation-resource-actions button { width: 100%; min-height: 34px; }
+
+.xml-validation-access-warning { border: 1.5px solid var(--danger, #d24848); border-radius: var(--radius-md); padding: 10px 12px;
+  background: color-mix(in srgb, #d24848 7%, transparent); display: grid; gap: 8px; overflow-wrap: anywhere; }
+.xml-validation-access-warning strong { font-size: 13.5px; font-weight: 700; color: var(--danger, #d24848); }
+.xml-validation-access-warning p { color: var(--text); }
+.xml-validation-access-warning ul { margin: 0; padding-left: 18px; user-select: text; }
+.xml-validation-status.resource_failed { color: var(--danger, #d24848); font-weight: 600; }

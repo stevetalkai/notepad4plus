@@ -1,0 +1,10 @@
+.monaco-editor .fullwidth-punctuation-highlight {
+  color: #d97706 !important;
+  text-decoration: underline solid rgba(217, 119, 6, .72);
+  text-underline-offset: 2px;
+}
+.monaco-editor .fullwidth-space-highlight {
+  background: rgba(217, 119, 6, .22);
+  border-radius: 2px;
+  outline: 1px solid rgba(217, 119, 6, .34);
+}

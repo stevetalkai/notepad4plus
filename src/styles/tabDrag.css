@@ -1,0 +1,7 @@
+.tab-scroll { position: relative; }
+.tab-scroll.is-tab-dragging, .tab-scroll.is-tab-dragging * { cursor: grabbing; user-select: none; }
+.document-tab.is-dragging { z-index: 100; transform: translateX(var(--tab-drag-offset)) scale(1.03);
+  background: var(--tab); box-shadow: var(--popover-shadow); border-color: var(--hairline); }
+.document-tab.is-dragging.is-selected { background: var(--active-tab); }
+.tab-drag-indicator { position: absolute; top: 8px; bottom: 8px; width: 2px; border-radius: 2px;
+  background: var(--file); box-shadow: 0 0 6px color-mix(in srgb, var(--file) 60%, transparent); z-index: 200; pointer-events: none; transform: translateX(-1px); }

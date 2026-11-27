@@ -1,0 +1,48 @@
+.folder-replace-controls { margin-top: 4px; }
+.folder-replace-controls form { display: flex; gap: 5px; }
+.folder-replace-controls input { flex: 1; width: 0; min-width: 0; height: 24px; padding: 3px 7px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--canvas); color: var(--text); font-size: 11px; }
+.folder-replace-controls input:focus { outline: none; border-color: var(--focus); box-shadow: 0 0 0 2px var(--ring); }
+.folder-replace-controls form button { width: 25px; min-width: 25px; height: 24px; padding: 0; border: 0; border-radius: var(--radius-sm); background: var(--edit); color: white; box-shadow: 0 1px 3px color-mix(in srgb, var(--edit) 35%, transparent); }
+.folder-replace-controls form button:hover:not(:disabled) { background: color-mix(in srgb, var(--edit) 88%, black); }
+.folder-replace-controls form button:disabled { opacity: .42; }
+.folder-replace-controls p { overflow: hidden; margin: 4px 0 0; color: var(--muted); font-size: 10px; white-space: nowrap; text-overflow: ellipsis; }
+.folder-replace-controls p.folder-replace-error { color: #dc8044; }
+.app-dialog.folder-replace-preview { box-sizing: border-box; width: 540px; min-width: 0; max-width: calc(100vw - 24px); max-height: calc(100vh - 32px); margin: auto; padding: 0; overflow: auto; border: 1px solid var(--hairline); border-radius: var(--radius-xl); background: var(--dialog); color: var(--text); box-shadow: var(--panel-shadow); }
+.folder-replace-preview[open] { display: flex; flex-direction: column; }
+.folder-replace-preview::backdrop { background: var(--dialog-backdrop); backdrop-filter: blur(4px); }
+.folder-replace-preview-header { display: flex; align-items: center; gap: 10px; padding: 13px 16px; border-bottom: 1px solid var(--hairline); background: var(--toolbar); cursor: grab; touch-action: none; user-select: none; }
+.folder-replace-preview-badge { display: grid; place-items: center; flex: 0 0 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, var(--edit), #7752b2); color: white; box-shadow: 0 3px 8px color-mix(in srgb, var(--edit) 30%, transparent); }
+.folder-replace-preview-heading { min-width: 0; flex: 1; }
+.folder-replace-preview-heading h2 { margin: 0 0 4px; font-size: 13.5px; font-weight: 600; }
+.folder-replace-query { display: flex; align-items: center; gap: 5px; color: var(--muted); font-size: 11px; }
+.folder-replace-query code { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--text); }
+.folder-replace-query code.empty { color: var(--muted); }
+.folder-replace-query svg { flex-shrink: 0; }
+.folder-replace-scope { overflow: hidden; margin: 4px 0 0; color: var(--muted); font-family: var(--font-mono, monospace); font-size: 10px; white-space: nowrap; text-overflow: ellipsis; }
+.folder-replace-file-count { flex-shrink: 0; padding: 3px 9px; border-radius: 99px; background: color-mix(in srgb, var(--edit) 14%, transparent); color: var(--edit); font-size: 10px; font-weight: 600; }
+.folder-replace-close { flex-shrink: 0; width: 24px; height: 24px; padding: 3px; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--muted); }
+.folder-replace-file-list { max-height: 360px; overflow: auto; }
+.folder-replace-file-space { position: relative; }
+.folder-replace-file { box-sizing: border-box; position: absolute; left: 0; right: 0; display: flex; align-items: center; justify-content: flex-start; gap: 8px; height: 42px; padding: 6px 14px; }
+.folder-replace-file.alternate { background: color-mix(in srgb, var(--muted) 3.5%, transparent); }
+.folder-replace-file-number { flex: 0 0 28px; text-align: right; font-family: var(--font-mono, monospace); font-variant-numeric: tabular-nums; color: var(--muted); font-size: 10px; }
+.folder-replace-file > svg { flex-shrink: 0; width: 16px; color: var(--edit); }
+.folder-replace-file-name { min-width: 0; flex: 1; }
+.folder-replace-file-name strong, .folder-replace-file-name code { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.folder-replace-file-name strong { font-size: 12px; font-weight: 500; }
+.folder-replace-file-name code { margin-top: 2px; color: var(--muted); font-size: 10px; }
+.folder-replace-empty { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 80px; padding: 12px; color: var(--muted); font-size: 11px; }
+.folder-replace-preview-status { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 10px; padding: 7px 14px; color: var(--muted); font-size: 10px; }
+.folder-replace-preview-error { margin: 0 14px 8px; color: #dc8044; white-space: pre-wrap; font-size: 11px; }
+.folder-replace-preview-footer { display: flex; align-items: center; gap: 8px; padding: 11px 16px; border-top: 1px solid var(--hairline); background: var(--toolbar); color: var(--muted); font-size: 10px; }
+.folder-replace-preview-footer > span { flex: 1; min-width: 0; }
+.folder-replace-preview-footer button { flex-shrink: 0; min-height: 28px; padding: 4px 13px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--text); font-size: 12px; font-weight: 500; }
+.folder-replace-preview-footer small { display: block; margin-top: 3px; font-size: 9px; line-height: 1.4; }
+.folder-replace-preview-footer .folder-replace-confirm { display: flex; align-items: center; gap: 5px; background: var(--edit); border-color: transparent; color: white; box-shadow: 0 1px 3px color-mix(in srgb, var(--edit) 35%, transparent), inset 0 1px 0 #ffffff28; }
+.folder-replace-preview-footer .folder-replace-confirm:hover:not(:disabled) { background: color-mix(in srgb, var(--edit) 88%, black); }
+.folder-replace-execution { margin-top: 6px; font-size: 10px; }
+.folder-replace-execution-state { display: flex; align-items: center; gap: 5px; color: var(--muted); }
+.folder-replace-execution-state > span { min-width: 0; flex: 1; white-space: normal; line-height: 1.4; }
+.folder-replace-execution-state svg { flex-shrink: 0; }
+.folder-replace-execution-cancel { flex-shrink: 0; padding: 3px 7px; border: 1px solid var(--hairline); border-radius: 5px; background: var(--control-surface); color: var(--text); font-size: 10px; }
+.folder-replace-controls .folder-replace-execution p { white-space: normal; overflow-wrap: anywhere; font-size: 10px; line-height: 1.4; }

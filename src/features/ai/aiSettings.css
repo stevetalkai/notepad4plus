@@ -1,0 +1,67 @@
+.ai-settings-panel { display: flex; flex-direction: column; gap: 6px; padding-bottom: 12px; font-size: 13px; }
+.ai-settings-header h3 { margin: 6px 0 4px; font-size: 15px; font-weight: 600; color: var(--text); }
+.ai-settings-header p { margin: 0 0 6px; color: var(--muted); line-height: 1.6; font-size: 12px; }
+.ai-settings-section { padding: 12px 0; border-top: 1px solid var(--hairline); }
+.ai-settings-label { display: flex; align-items: center; gap: 6px; font-weight: 600; margin-bottom: 8px; }
+.ai-settings-label svg { color: var(--focus); }
+.ai-settings-field { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.settings-dialog .ai-settings-field input { padding: 5px 9px; color: var(--text); background: var(--canvas); border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.settings-dialog .ai-key-input { flex: 1; min-width: 240px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.settings-dialog .ai-wide-input { flex: 1; min-width: 260px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.ai-settings-field select { min-width: 180px; }
+.ai-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; padding: 0;
+  border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--muted); }
+.ai-icon-button:hover { color: var(--text); }
+.ai-text-button, .ai-link-button, .ai-gift-button, .ai-test-button { display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 11px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--text); font-size: 12px; font-weight: 500; }
+.ai-link-button { border-color: transparent; background: transparent; box-shadow: none; color: var(--focus); padding: 4px 0; }
+.ai-link-button:hover { text-decoration: underline; background: transparent; }
+.ai-settings-links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 6px; }
+.ai-gift-button { margin-top: 10px; border-color: color-mix(in srgb, #8b5cf6 45%, var(--border));
+  background: linear-gradient(135deg, color-mix(in srgb, #8b5cf6 14%, var(--canvas)), color-mix(in srgb, #3b82f6 10%, var(--canvas))); }
+.ai-gift-button svg { color: #8b5cf6; }
+.ai-test-button { background: var(--action-fill); color: #fff; border-color: transparent; box-shadow: 0 1px 3px color-mix(in srgb, var(--action-fill) 32%, transparent), inset 0 1px 0 #ffffff28; }
+.ai-test-button:hover:not(:disabled) { background: color-mix(in srgb, var(--action-fill) 90%, black); }
+.ai-test-button:disabled { opacity: 0.5; }
+.ai-settings-hint { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 6px 0 0; }
+.ai-settings-ok, .ai-settings-error, .ai-settings-warning { display: inline-flex; align-items: flex-start; gap: 6px; font-size: 12px; line-height: 1.6; margin: 6px 0 0; }
+.ai-settings-ok { color: #16a34a; }
+.ai-settings-ok .ai-settings-hint { color: var(--muted); margin: 0; }
+.ai-settings-error { color: #dc2626; user-select: text; }
+.ai-settings-warning { color: #d97706; }
+.ai-test-text { user-select: text; overflow-wrap: anywhere; }
+.ai-privacy-note { display: flex; gap: 8px; align-items: flex-start; margin: 8px 0 0; padding: 10px 12px; border-radius: 8px;
+  background: color-mix(in srgb, var(--focus) 7%, var(--canvas)); color: var(--muted); font-size: 12px; line-height: 1.6; }
+.ai-privacy-note svg { color: var(--focus); flex: none; margin-top: 2px; }
+
+.app-dialog.ai-guide-dialog { width: 640px; max-width: calc(100vw - 48px); }
+.ai-guide-subtitle { margin-left: 8px; color: var(--muted); font-weight: 400; font-size: 12px; }
+.ai-guide-dialog .dialog-heading h2 svg, .ai-deepseek-dialog .dialog-heading h2 svg { color: #8b5cf6; }
+.ai-guide-body { max-height: min(560px, calc(100vh - 220px)); overflow-y: auto; margin-top: 12px; padding-right: 4px; }
+.ai-guide-section { margin: 0 0 10px; font-size: 12px; }
+.ai-guide-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: var(--canvas); }
+.ai-guide-card-head { display: flex; align-items: center; gap: 8px; }
+.ai-guide-index { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%;
+  background: color-mix(in srgb, var(--focus) 14%, transparent); color: var(--focus); font-size: 11px; font-weight: 700; flex: none; }
+.ai-guide-symbol { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 6px; color: #fff; font-weight: 700; font-size: 12px; }
+.ai-guide-badge { padding: 1px 8px; border-radius: 999px; font-size: 11px; }
+.ai-guide-open { margin-left: auto; }
+.tone-teal { --tone: #0d9488; } .tone-green { --tone: #16a34a; } .tone-blue { --tone: #2563eb; } .tone-orange { --tone: #ea580c; }
+.ai-guide-symbol.tone-teal, .ai-guide-symbol.tone-green, .ai-guide-symbol.tone-blue, .ai-guide-symbol.tone-orange { background: var(--tone); }
+.ai-guide-badge.tone-teal, .ai-guide-badge.tone-green, .ai-guide-badge.tone-blue, .ai-guide-badge.tone-orange {
+  color: var(--tone); background: color-mix(in srgb, var(--tone) 12%, transparent); }
+.ai-guide-summary { margin: 8px 0; font-size: 12px; }
+.ai-guide-card dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 0; font-size: 12px; }
+.ai-guide-card dt { color: var(--muted); }
+.ai-guide-card dd { margin: 0; }
+.ai-guide-value { display: inline-flex; align-items: center; gap: 6px; }
+.ai-guide-value code { font-size: 11px; padding: 2px 6px; border-radius: 4px; background: color-mix(in srgb, var(--border) 45%, transparent); }
+.ai-guide-value .ai-icon-button { width: 22px; height: 22px; }
+.ai-guide-disclaimer { color: var(--muted); font-size: 11px; line-height: 1.6; }
+
+.app-dialog.ai-deepseek-dialog { width: 520px; }
+.ai-deepseek-price { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 8px; font-size: 12px; line-height: 1.6;
+  background: color-mix(in srgb, #f59e0b 12%, var(--canvas)); }
+.ai-deepseek-steps { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-direction: column; gap: 10px; }
+.ai-deepseek-steps li { display: flex; gap: 10px; }
+.ai-deepseek-steps p { margin: 2px 0 0; font-size: 12px; }

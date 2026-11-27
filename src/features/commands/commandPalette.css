@@ -1,0 +1,23 @@
+.dialog-commands { width: 540px; padding: 14px; }
+.command-query input { min-width: 0; font-size: 13px; }
+.command-query .command-query-clear { padding: 0 4px; font-size: 18px; border: 0; background: none; color: var(--muted); }
+.command-results { max-height: 380px; padding-right: 2px; }
+.command-group-title { padding: 12px 12px 4px; font-size: 10px; font-weight: 650; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.command-results [role="option"] { align-items: center; gap: 10px; padding: 8px 10px; border-radius: var(--radius-md); }
+.command-results [role="option"][aria-disabled="true"] { opacity: .48; }
+.command-group-icon { display: grid; flex: 0 0 28px; place-items: center; height: 28px; border-radius: 7px; color: white; background: #5b85bf; box-shadow: inset 0 1px 0 #ffffff30; }
+.command-group-file { background: #338ce8; }
+.command-group-view { background: #925dbf; }
+.command-group-bookmarks { background: #f56b47; }
+.command-group-settings { background: #757c8a; }
+.command-group-ai { background: linear-gradient(135deg, #8c59e6, #4f7cf0); }
+.command-row-text { display: grid; flex: 1; min-width: 0; gap: 2px; }
+.command-row-text strong { font-size: 13px; font-weight: 500; }
+.command-row-text small { font-size: 11px; color: var(--muted); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.command-results kbd { flex-shrink: 0; font-size: 10px; color: var(--muted); }
+.command-empty { padding: 24px; text-align: center; color: var(--muted); }
+.command-empty button { display: inline-block; width: auto; margin: 3px; padding: 6px 11px; border-radius: var(--radius-sm); background: var(--hover); }
+.command-warning { font-size: 12px; margin: 8px 0; color: var(--muted); }
+.command-hints { display: flex; gap: 18px; justify-content: center; border-top: 1px solid var(--hairline); padding-top: 10px; margin-top: 10px; font-size: 10.5px; color: var(--muted); }
+.command-hints span { display: flex; align-items: center; gap: 5px; }
+.command-hints kbd { padding: 2px 5px; background: var(--hover); border-radius: 4px; }

@@ -1,0 +1,92 @@
+@import "./previewThemeStructured.css";
+@import "./previewThemeHTML.css";
+
+/* All overrides are confined to the app's preview. Export documents, iframe
+   contents and image elements deliberately have no selectors in these files. */
+:root[data-custom-preview-theme] .document-content {
+  background-color: var(--np-preview-background);
+  color: var(--np-preview-foreground);
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content {
+  background-color: var(--np-preview-background);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content.preview-image-mode {
+  background-color: var(--np-preview-background);
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(h1, h2, th, td, hr) {
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(code, pre, th) {
+  background: var(--np-preview-surface);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content pre code {
+  background: transparent;
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content blockquote {
+  color: var(--np-preview-muted);
+  border-color: var(--np-preview-accent);
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content a {
+  color: var(--np-preview-accent);
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(.hljs-comment, .hljs-quote) {
+  color: var(--np-preview-comment);
+}
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(.hljs-keyword, .hljs-selector-tag, .hljs-literal) {
+  color: var(--np-preview-keyword);
+}
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(.hljs-string, .hljs-doctag) {
+  color: var(--np-preview-string);
+}
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(.hljs-number, .hljs-regexp) {
+  color: var(--np-preview-number);
+}
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(.hljs-title, .hljs-section, .hljs-selector-id) {
+  color: var(--np-preview-title);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.markdown-toc-panel, .markdown-toc-title) {
+  background: var(--np-preview-surface);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.markdown-toc-level, .preview-empty) {
+  color: var(--np-preview-muted);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.markdown-preview-action, .preview-close-button),
+:root[data-custom-preview-theme] .document-content .markdown-preview-content .markdown-code-copy-button {
+  background: var(--np-preview-surface);
+  color: var(--np-preview-accent);
+  border-color: var(--np-preview-border);
+  box-shadow: none;
+}
+
+:root[data-custom-preview-theme] .document-content :is(.markdown-preview-action:hover, .markdown-toc-toggle.is-active,
+  .preview-close-button:hover, .markdown-toc-item:hover),
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(.markdown-code-copy-button:hover, .markdown-connection-target) {
+  background: var(--np-preview-selected);
+  color: var(--np-preview-accent);
+  border-color: var(--np-preview-accent);
+  outline-color: var(--np-preview-accent);
+  box-shadow: none;
+}
+
+:root[data-custom-preview-theme] .document-content .markdown-preview-content :is(.markdown-render-error, .preview-error) {
+  background: var(--np-preview-surface);
+  color: var(--np-preview-error);
+  border-color: var(--np-preview-error);
+}

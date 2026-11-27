@@ -1,0 +1,67 @@
+/* Never set color-scheme here: it can change an iframe's own media queries. */
+:root[data-custom-preview-theme] .document-content .html-device-preview {
+  color: var(--np-preview-foreground);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-device-preview-toolbar,
+  .html-device-mode-selector, .html-device-zoom, .html-structure-panel, .html-preview-errors) {
+  background: var(--np-preview-surface);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-device-preview-stage, .html-device-preview-canvas) {
+  background: var(--np-preview-background);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-device-preset-select,
+  .html-device-size-inputs input, .html-device-rotate-button) {
+  background: var(--np-preview-background);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-device-mode-selector button,
+  .html-device-responsive-note, .html-device-size-inputs, .html-structure-empty,
+  .html-structure-header button, .html-preview-errors-close, .html-preview-errors-empty,
+  .html-preview-error-repeat, .html-structure-item small) {
+  color: var(--np-preview-muted);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-device-mode-selector button.is-active,
+  .html-device-mode-selector button:hover, .html-device-rotate-button:hover,
+  .html-structure-item:hover, .html-structure-header button:hover, .html-preview-errors-close:hover) {
+  background: var(--np-preview-selected);
+  color: var(--np-preview-accent);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-structure-header, .html-preview-errors-header) {
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-tools-trigger, .html-tools-popover,
+  .html-quick-edit-action) {
+  background: var(--np-preview-surface);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-tools-action, .html-quick-edit-header strong) {
+  color: var(--np-preview-foreground);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-tools-chevron, .html-tools-action small,
+  .html-quick-edit-back, .html-quick-edit-section h3) {
+  color: var(--np-preview-muted);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-tools-action-icon, .html-tools-action-check,
+  .html-quick-edit-action code) {
+  color: var(--np-preview-accent);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.html-tools-trigger:hover, .html-tools-trigger.is-open,
+  .html-tools-action:hover, .html-tools-action-icon, .html-quick-edit-back:hover, .html-quick-edit-action:hover) {
+  background: var(--np-preview-selected);
+  border-color: var(--np-preview-accent);
+}

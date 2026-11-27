@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name={{name}}
+Comment={{comment}}
+Exec={{exec}} %U
+Icon={{icon}}
+Terminal=false
+StartupNotify=true
+Categories={{categories}}
+MimeType=application/vnd.notepadpppp.script+json;inode/directory;text/plain;text/markdown;text/x-markdown;text/x-log;application/json;application/xml;text/xml;text/csv;text/tab-separated-values;application/yaml;application/x-yaml;application/toml;text/html;text/css;text/x-scss;text/x-csrc;text/x-chdr;text/x-c++src;text/x-c++hdr;text/x-objcsrc;text/x-csharp;text/x-vb;text/x-java;text/x-kotlin;text/x-scala;text/x-go;text/rust;text/x-swift;application/javascript;text/javascript;application/x-typescript;text/x-python;text/x-python3;application/x-ruby;application/x-php;application/x-perl;application/x-shellscript;text/x-lua;text/x-r;application/sql;text/x-dart;text/x-elixir;text/x-clojure;text/x-protobuf;text/x-jsonc;text/x-json5;text/x-mdx;

@@ -1,0 +1,58 @@
+{
+  "name": "notepad-tauri-rebuild",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:desktop": "npm run build && node scripts/native-distribution-notices.mjs",
+    "preview": "vite preview",
+    "test": "node --test src/*.test.js src/features/documents/*.test.js src/features/editor/*.test.js src/features/editor/logs/*.test.js src/features/editor/streamed/*.test.js src/features/split/*.test.js src/features/comparison/*.test.js src/features/layout/*.test.js src/platform/*.test.js src/features/themes/*.test.js src/features/icons/*.test.js src/features/focus/*.test.js src/i18n/*.test.js src/features/snippets/*.test.js src/features/fileInfo/*.test.js src/features/annotations/*.test.js src/features/commands/*.test.js src/features/shortcuts/*.test.js src/features/dialogs/*.test.js src/features/workspace/*.test.js src/features/navigation/*.test.js src/features/search/*.test.js src/features/search/streamed/*.test.js src/features/folderSearch/*.test.js src/features/folderReplace/*.test.js src/features/batchHistory/*.test.js src/features/notifications/*.test.js scripts/generate-monaco-swedish.test.mjs src/features/scripts/*.test.js src/features/scriptWindow/*.test.js src/features/textDiff/*.test.js src/features/externalFiles/*.test.js src/features/jsonExplorer/*.test.js src/features/jsonExplorer/core/*.test.js src/features/jsonFormatting/*.test.js src/features/jsonPreview/*.test.js src/features/yamlExplorer/*.test.js src/features/yamlExplorer/core/*.test.js src/features/yamlSchema/*.test.js src/features/structuredPreview/*.test.js src/features/xmlValidation/*.test.js src/features/markdownPreview/core/*.test.js src/features/markdownPreview/*.test.js src/features/preview/*.test.js src/features/markdownEditing/core/*.test.js src/features/markdownEditing/*.test.js src/features/markdownInspection/*.test.js src/features/markdownImages/*.test.js src/features/sqlPreview/*.test.js src/features/htmlPreview/*.test.js src/features/imagePreview/*.test.js src/features/export/*.test.js src/features/ai/*.test.js src/features/migration/*.test.js src/features/buildLanguages/*.test.js src/features/textActions/*.test.js src/features/toolbar/*.test.js src/features/statusHistory/*.test.js",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.12.1",
+    "acorn": "8.17.0",
+    "github-slugger": "2.0.0",
+    "highlight.js": "11.11.2",
+    "json5": "2.2.3",
+    "jsonc-parser": "3.3.1",
+    "katex": "0.18.2",
+    "lowlight": "3.3.0",
+    "lucide-react": "1.50.0",
+    "mdast-util-to-string": "4.0.0",
+    "mermaid": "11.17.2",
+    "monaco-editor": "0.54.0",
+    "monaco-yaml": "5.5.1",
+    "prettier": "3.9.6",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "rehype-autolink-headings": "7.1.0",
+    "rehype-highlight": "7.0.2",
+    "rehype-katex": "7.0.1",
+    "rehype-raw": "7.0.0",
+    "rehype-sanitize": "6.0.0",
+    "rehype-slug": "6.0.0",
+    "rehype-stringify": "10.0.1",
+    "remark-frontmatter": "5.0.0",
+    "remark-gfm": "4.0.1",
+    "remark-math": "6.0.0",
+    "remark-parse": "11.0.0",
+    "remark-rehype": "11.1.2",
+    "unicode-segmenter": "0.17.3",
+    "unified": "11.0.5",
+    "unist-util-visit": "5.1.0",
+    "yaml": "2.9.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.1",
+    "@vitejs/plugin-react": "4.4.1",
+    "vite": "6.4.3"
+  },
+  "overrides": {
+    "dompurify": "3.4.17",
+    "katex": "$katex"
+  }
+}

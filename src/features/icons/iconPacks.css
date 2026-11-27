@@ -1,0 +1,17 @@
+.pack-icon { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; overflow: hidden; vertical-align: middle; }
+.pack-icon-image { display: block; width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
+.pack-icon > svg { flex: 0 0 auto; }
+.icon-pack-panel { margin-top: 20px; }
+.icon-pack-panel h3 { margin: 0 0 8px; color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.icon-pack-list { display: flex; flex-direction: column; gap: 8px; }
+.icon-pack-card { display: grid; grid-template-columns: 116px minmax(152px, 1fr) 22px; column-gap: 12px; align-items: center; min-height: 56px; padding: 10px 14px; border: 1px solid var(--hairline); border-radius: var(--radius-md); color: var(--text); background: var(--canvas); box-shadow: var(--control-shadow); text-align: left; transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease, box-shadow var(--dur-fast) ease; }
+.icon-pack-card:not(:disabled):hover { border-color: color-mix(in srgb, var(--focus) 36%, var(--border)); background: color-mix(in srgb, var(--hover) 32%, var(--canvas)); }
+.icon-pack-card[aria-pressed="true"],
+.icon-pack-card[aria-pressed="true"]:hover { border-color: var(--file); background: color-mix(in srgb, var(--file) 6%, var(--canvas)); box-shadow: inset 0 0 0 0.5px var(--file), 0 2px 8px color-mix(in srgb, var(--file) 14%, transparent); }
+.icon-pack-name-column { display: flex; flex-direction: column; gap: 3px; width: 116px; }
+.icon-pack-name { display: flex; gap: 4px; align-items: center; }
+.icon-pack-name strong { font-size: 13px; font-weight: 600; }
+.icon-pack-description { color: var(--muted); font-size: 11px; line-height: 1.4; }
+.icon-pack-preview { display: flex; justify-content: center; gap: 10px; color: var(--edit); }
+.icon-pack-state { display: flex; align-items: center; justify-content: center; width: 22px; color: var(--muted); }
+.icon-pack-check { color: var(--file); }

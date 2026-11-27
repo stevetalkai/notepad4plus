@@ -1,0 +1,85 @@
+[package]
+name = "notepad-tauri-rebuild"
+version = "0.1.0"
+description = "notePad+++ Windows and Linux rebuild"
+license = "GPL-3.0-or-later"
+edition = "2021"
+rust-version = "1.90"
+
+[features]
+# Test fixtures for apps that wrap this library (their tests only).
+test-support = []
+
+[lib]
+name = "notepad_tauri_rebuild_lib"
+# Desktop binaries link this Rust library directly; no mobile shared library is needed.
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+pkg-config = "=0.3.34"
+cc = "=1.6.0"
+cmake = "=0.1.58"
+sha2 = "0.10"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "=2.4.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+md-5 = "0.10.6"
+tempfile = "3"
+uuid = { version = "1", features = ["v4", "serde"] }
+encoding_rs = "0.8"
+chardetng = "0.1"
+cap-std = "=4.0.3"
+cap-fs-ext = "=4.0.3"
+icu_collator = "=2.3.1"
+icu_locale_core = "=2.3.0"
+notify = "=8.2.0"
+icu_casemap = "=2.3.0"
+icu_normalizer = "=2.3.0"
+unicode-segmentation = "=1.13.3"
+rquickjs = { version = "=0.14.0", default-features = false }
+regex = "=1.13.1"
+markup5ever = "=0.39.0"
+chrono = { version = "=0.4.45", default-features = false, features = ["std", "clock"] }
+reqwest = { version = "=0.13.5", default-features = false, features = ["rustls", "gzip", "brotli", "deflate"] }
+tokio = { version = "=1.53.3", default-features = false, features = ["sync", "time"] }
+# Explicit Markdown preview image copy: decode the registered image, never a path.
+image = { version = "=0.25.10", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "ico", "tiff"] }
+base64 = "=0.22.1"
+# AI API key: macOS Keychain, Windows Credential Manager, Linux Secret Service
+# (pure Rust D-Bus); never stored in settings files or the web view.
+# R14: read UserDefaults copied from the macOS edition (binary or XML plist).
+plist = "=1.10.1"
+keyring = { version = "=3.6.3", default-features = false, features = ["apple-native", "windows-native", "async-secret-service", "tokio", "crypto-rust"] }
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+clipboard-rs = { version = "0.3.5", default-features = false, features = ["image"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.18.2"
+# Export: print the hidden render view to a PDF file and take full-page snapshots.
+webkit2gtk = "=2.0.2"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Win32_Storage_FileSystem", "Wdk_Storage_FileSystem", "Win32_System_IO", "Win32_Foundation", "Win32_Security", "Win32_System_JobObjects", "Win32_System_Threading", "Win32_Globalization"] }
+windows = { version = "=0.62.2", features = ["ApplicationModel_DataTransfer", "Foundation", "Storage", "Storage_Streams", "Win32_Foundation", "Win32_System_Com", "Win32_System_SystemInformation", "Win32_System_WinRT", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_UI_WindowsAndMessaging"] }
+windows-core = "=0.62.2"
+windows-collections = "=0.3.2"
+# Export: DevTools Page.printToPDF / captureScreenshot on the hidden render view.
+webview2-com = "=0.39.1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "=0.6.4"
+objc2-foundation = { version = "=0.3.2", default-features = false, features = ["std", "NSFileManager", "NSURL", "NSString", "NSError", "NSLocale", "NSData"] }
+objc2-app-kit = { version = "=0.3.2", default-features = false, features = ["std", "NSWorkspace", "NSImage", "NSApplication", "NSGraphics", "block2", "objc2-core-foundation"] }
+# Development builds only: export PDF and snapshots from the hidden WKWebView.
+objc2-web-kit = { version = "=0.3.2", default-features = false, features = ["std", "objc2-app-kit", "block2", "WKWebView", "WKPDFConfiguration", "WKSnapshotConfiguration"] }
+block2 = "=0.6.2"

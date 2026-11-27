@@ -1,0 +1,36 @@
+.workspace-window { display: flex; flex-direction: column; height: 100%; min-width: 0; min-height: 0; }
+.workspace-window > .app-shell { flex: 1; height: auto; min-height: 0; }
+.file-navigation-header {
+  display: flex; align-items: stretch; height: 44px; flex: none;
+  background: var(--toolbar); border-bottom: 1px solid var(--hairline);
+}
+.file-navigation-brand {
+  display: flex; align-items: center; flex: 0 0 var(--navigation-brand-width, 144px);
+  gap: 8px; padding-inline: 14px; min-width: 0; border-inline-end: 1px solid var(--hairline);
+  background: var(--sidebar); font-size: 13.5px; font-weight: 700; letter-spacing: -.35px;
+}
+.product-icon { object-fit: contain; flex: none; filter: drop-shadow(0 2px 4px rgb(0 0 0 / 12%)); }
+.file-navigation-tools {
+  flex: 1; min-width: 0; display: grid; grid-template-columns: 1fr minmax(140px, 420px) 1fr;
+  align-items: center; gap: 12px; padding: 0 12px;
+}
+.file-navigation-arrows { display: flex; align-items: center; gap: 2px; }
+.file-navigation-arrows button { width: 26px; height: 26px; padding: 0; border: 0; background: transparent; color: var(--muted); border-radius: var(--radius-sm); }
+.file-navigation-quick-open {
+  justify-content: flex-start; gap: 8px; min-width: 0; height: 30px; padding: 0 8px 0 10px;
+  border-radius: 9px; border: 1px solid var(--hairline); background: var(--canvas);
+  box-shadow: var(--control-shadow); color: var(--muted);
+}
+:root[data-theme="dark"] .file-navigation-quick-open { background: var(--control-surface); }
+.file-navigation-quick-open:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--focus) 38%, var(--border));
+  box-shadow: 0 2px 6px rgb(0 0 0 / 6%), var(--control-shadow);
+}
+.file-navigation-quick-open span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.file-navigation-quick-open kbd { margin-inline-start: auto; font-size: 10px; }
+.file-navigation-header button:hover:not(:disabled) { background: var(--hover); color: var(--text); }
+.file-navigation-header button:disabled { opacity: .35; }
+@media (max-width: 760px) {
+  .file-navigation-tools { display: flex; gap: 6px; }
+  .file-navigation-quick-open { flex: 1; }
+}

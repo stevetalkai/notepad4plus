@@ -1,0 +1,42 @@
+.toolbar-preferences { container-type: inline-size; }
+.toolbar-preferences-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 8px; }
+.toolbar-preferences h3 { margin: 0; color: var(--muted); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.toolbar-preferences-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.toolbar-preferences-actions button { min-height: 24px; padding: 2px 9px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--text); font-size: 12px; }
+.toolbar-preferences-actions button:disabled { color: var(--muted); opacity: .55; }
+.toolbar-preferences-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+  background: var(--toolbar);
+}
+.toolbar-preferences-grid label {
+  display: grid;
+  grid-template-columns: 16px 18px minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  min-height: 26px;
+  padding: 2px 6px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color var(--dur-fast) ease;
+}
+.toolbar-preferences-grid label:hover { background: color-mix(in srgb, var(--hover) 65%, transparent); }
+.toolbar-preferences-grid .pack-icon { color: var(--muted); }
+.toolbar-preferences-label { font-size: 12px; line-height: 1.35; overflow-wrap: anywhere; }
+.toolbar-preferences p { margin: 7px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+@container (max-width: 640px) { .toolbar-preferences-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container (max-width: 480px) { .toolbar-preferences-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 310px) { .toolbar-preferences-grid { grid-template-columns: minmax(0, 1fr); } }
+.compact-toolbar-tip button { padding: 5px 11px; border: 1px solid var(--hairline); border-radius: var(--radius-sm); color: var(--text); background: var(--control-surface); box-shadow: var(--control-shadow); }
+.compact-toolbar-control { position: relative; display: flex; align-items: center; padding: 0 4px; }
+.compact-toolbar-button { display: grid; place-content: center; width: 30px; height: 30px; border: 1px solid var(--hairline); border-radius: 8px; background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--focus); }
+.compact-toolbar-button:not(:disabled):hover { border-color: color-mix(in srgb, var(--focus) 36%, var(--border)); background: color-mix(in srgb, var(--focus) 10%, var(--control-surface)); }
+.compact-toolbar-button:not(:disabled):hover .pack-icon > svg { transform: scale(1.06); }
+.compact-toolbar-button[aria-pressed="true"] { color: #e98828; border-color: color-mix(in srgb, #e98828 45%, var(--border)); background: color-mix(in srgb, #e98828 10%, var(--canvas)); }
+.compact-toolbar-tip { position: absolute; top: 38px; right: 0; z-index: 60; width: min(320px, calc(100vw - 36px)); padding: 15px; border: 1px solid var(--hairline); border-radius: 10px; background: var(--dialog); color: var(--text); box-shadow: var(--popover-shadow); font-size: 13px; line-height: 1.5; animation: ui-fade-in var(--dur-fast) var(--ease-out); }
+.compact-toolbar-tip p { margin: 8px 0 12px; color: var(--muted); font-size: 12px; }
+.compact-toolbar-tip button + button { margin-left: 6px; }

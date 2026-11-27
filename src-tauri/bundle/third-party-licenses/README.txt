@@ -1,0 +1,1 @@
+Desktop release builds include the application license and third-party notices in Notices.txt in this directory. The dependency list includes links to the source code of the exact Rust packages used by the build.

@@ -1,0 +1,65 @@
+:root[data-custom-preview-theme] .document-content .json-explorer {
+  --json-border: var(--np-preview-border);
+  --json-muted: var(--np-preview-muted);
+  --json-hover: var(--np-preview-surface);
+  --json-selected: var(--np-preview-selected);
+  --json-selected-border: var(--np-preview-accent);
+  background: var(--np-preview-background);
+  color: var(--np-preview-foreground);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.json-explorer-toolbar, .json-explorer-footer,
+  .json-explorer-column-title, .json-explorer-details, .json-explorer-search-summary,
+  .json-explorer-search-results, .json-explorer-value-preview-body.is-image) {
+  background: var(--np-preview-surface);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.json-explorer-columns, .json-explorer-search,
+  .json-explorer-search-scope, .json-explorer-related-lock, .json-explorer-related-samples button,
+  .json-explorer-copy-actions button, .json-explorer-message button, .json-explorer-value-preview-body pre,
+  .yaml-explorer-document-selector, .yaml-explorer-metadata > span) {
+  background: var(--np-preview-background);
+  color: var(--np-preview-foreground);
+  border-color: var(--np-preview-border);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.json-explorer-detail-main code,
+  .json-explorer-detail-value, .yaml-explorer-metadata code) {
+  color: var(--np-preview-foreground);
+}
+
+:root[data-custom-preview-theme] .document-content :is(.json-explorer-breadcrumbs button.is-view-root,
+  .json-explorer-search-trigger:hover, .json-explorer-copy-actions button:hover,
+  .json-explorer-related-samples button:hover, .json-explorer-node.is-selected) {
+  background: var(--np-preview-selected);
+  color: var(--np-preview-foreground);
+}
+
+:root[data-custom-preview-theme] .document-content .json-explorer .type-object { --json-type: var(--np-preview-title); }
+:root[data-custom-preview-theme] .document-content .json-explorer .type-array { --json-type: var(--np-preview-keyword); }
+:root[data-custom-preview-theme] .document-content .json-explorer .type-string { --json-type: var(--np-preview-string); }
+:root[data-custom-preview-theme] .document-content .json-explorer .type-number { --json-type: var(--np-preview-number); }
+:root[data-custom-preview-theme] .document-content .json-explorer .type-boolean { --json-type: var(--np-preview-keyword); }
+:root[data-custom-preview-theme] .document-content .json-explorer .type-null { --json-type: var(--np-preview-muted); }
+:root[data-custom-preview-theme] .document-content .json-explorer .type-alias { --json-type: var(--np-preview-accent); }
+
+:root[data-custom-preview-theme] .document-content .json-explorer :is(.json-explorer-node-value, .json-explorer-type-badge.is-node)[class*="type-"] {
+  color: var(--json-type);
+  --json-type-border: var(--json-type);
+  --json-type-background: var(--np-preview-surface);
+}
+
+:root[data-custom-preview-theme] .document-content .json-explorer-type-badge.is-solid[class*="type-"],
+:root[data-custom-preview-theme] .document-content .json-explorer-type-badge.is-node .json-explorer-type-binary > .is-active {
+  color: var(--np-preview-background);
+}
+
+:root[data-custom-preview-theme] .document-content .json-explorer-loading {
+  background: var(--np-preview-surface);
+}
+
+:root[data-custom-preview-theme] .document-content .json-explorer-message.tone-error {
+  color: var(--np-preview-error);
+}

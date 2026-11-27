@@ -1,0 +1,31 @@
+/* Fixed main ToastView: 24px sides, 36px bottom, 500px max, 56px minimum. */
+.notification-overlay { position: absolute; left: 24px; right: 24px; bottom: 36px; z-index: 35;
+  display: flex; justify-content: center; pointer-events: none; }
+.notification-bubble { --notification-success: #2ec761; display: flex; align-items: center; gap: 14px;
+  width: max-content; max-width: 500px; min-width: 0; min-height: 56px; padding: 13px 16px;
+  color: var(--text); background: color-mix(in srgb, var(--dialog) 92%, var(--notification-success) 8%);
+  border: 1px solid color-mix(in srgb, var(--notification-success) 26%, transparent); border-radius: 16px;
+  box-shadow: 0 10px 26px #2ec7612b, 0 3px 10px #0000001f, inset 0 1px 0 #ffffff24; backdrop-filter: blur(24px);
+  pointer-events: auto; cursor: pointer; animation: notification-enter .4s cubic-bezier(.22, 1, .36, 1); }
+/* Warning/error reuse the same bubble with the original ToastView tint colors. */
+.notification-bubble[data-type="info"] { --notification-success: #3b82f6; box-shadow: 0 10px 26px #3b82f62b, 0 3px 10px #0000001f, inset 0 1px 0 #ffffff24; }
+.notification-bubble[data-type="info"] .notification-icon { background: linear-gradient(135deg, #60a5fa, #3b82f6); box-shadow: 0 4px 10px #3b82f666; }
+.notification-bubble[data-type="warning"] { --notification-success: #f5a524; box-shadow: 0 10px 26px #f5a5242b, 0 3px 10px #0000001f, inset 0 1px 0 #ffffff24; }
+.notification-bubble[data-type="error"] { --notification-success: #ef4444; box-shadow: 0 10px 26px #ef44442b, 0 3px 10px #0000001f, inset 0 1px 0 #ffffff24; }
+.notification-bubble[data-type="warning"] .notification-icon { background: linear-gradient(135deg, #f8bd4f, #f5a524); box-shadow: 0 4px 10px #f5a52466; }
+.notification-bubble[data-type="error"] .notification-icon { background: linear-gradient(135deg, #f87171, #ef4444); box-shadow: 0 4px 10px #ef444466; }
+.notification-bubble[data-leaving] { animation: notification-exit .22s ease-out forwards; }
+.notification-body { display: flex; align-items: center; gap: 14px; flex: 1; min-width: 0; padding: 0;
+  border: 0; background: transparent; text-align: left; color: inherit; }
+.notification-body:not(:disabled):hover { background: transparent; }
+.notification-icon { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0;
+  border-radius: 10px; color: white; background: linear-gradient(135deg, #42d677, var(--notification-success));
+  box-shadow: 0 4px 10px #2ec76166; }
+.notification-message { min-width: 0; font-size: 13px; font-weight: 600; line-height: 1.4;
+  overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; }
+.notification-close { width: 22px; height: 22px; flex-shrink: 0; margin-left: 6px; padding: 0; border: 0;
+  border-radius: 50%; color: var(--muted); background: color-mix(in srgb, var(--muted) 12%, transparent); }
+.notification-close:hover:not(:disabled) { color: var(--text); background: color-mix(in srgb, var(--muted) 22%, transparent); }
+@keyframes notification-enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes notification-exit { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(14px); } }
+@media (prefers-reduced-motion: reduce) { .notification-bubble, .notification-bubble[data-leaving] { animation: none; } }

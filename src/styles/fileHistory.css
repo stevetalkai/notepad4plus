@@ -1,0 +1,29 @@
+.file-history-dialog { width: min(680px, calc(100vw - 48px)); max-width: none; padding: 0; overflow: hidden; }
+.file-history-dialog .dialog-heading { padding: 14px 20px; margin: 0; border-bottom: 1px solid var(--hairline); background: var(--toolbar); }
+.history-heading { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.history-heading > svg { color: var(--focus); flex-shrink: 0; }
+.history-heading h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.history-heading span { color: var(--muted); font-size: 11px; }
+.history-content { display: grid; grid-template-columns: 224px minmax(0, 1fr); height: 380px; max-height: 60vh; }
+.history-list { overflow: auto; border-right: 1px solid var(--hairline); background: var(--sidebar); padding: 6px; display: flex; flex-direction: column; gap: 2px; }
+.history-list > button { display: flex; align-items: center; justify-content: flex-start; gap: 8px; width: 100%; padding: 8px 10px; text-align: left; font-size: 12px; background: transparent; border: 1px solid transparent; border-radius: var(--radius-sm); }
+.history-list > button[aria-selected="true"] { background: var(--pressed); border-color: color-mix(in srgb, var(--focus) 32%, transparent); font-weight: 550; }
+.history-list small { display: block; margin-top: 3px; color: var(--muted); font-size: 10px; }
+.history-preview { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: var(--canvas); }
+.history-preview-heading { padding: 8px 12px; display: flex; gap: 8px; align-items: center; background: var(--toolbar); font-size: 11px; color: var(--muted); border-bottom: 1px solid var(--hairline); }
+.history-preview-heading > span { margin-left: auto; font-size: 10px; }
+.history-preview pre { flex: 1; margin: 0; padding: 12px 14px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: 11.5px/1.65 Menlo, Consolas, "Noto Sans Mono", monospace; user-select: text; }
+.history-preview > p { padding: 12px; color: var(--muted); }
+.history-empty { margin: 0; padding: 48px 24px; text-align: center; color: var(--muted); }
+.history-footer { display: flex; align-items: center; gap: 8px; padding: 12px 20px; border-top: 1px solid var(--hairline); background: var(--toolbar); }
+.history-footer > span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font-size: 11px; }
+.history-footer > button, .history-delete-confirm > button, .snapshot-settings > button { border: 1px solid var(--hairline); border-radius: var(--radius-sm); padding: 6px 12px; background: var(--control-surface); box-shadow: var(--control-shadow); white-space: nowrap; }
+.history-footer .primary-button { background: var(--action-fill); color: white; border-color: transparent; }
+.history-delete-button { display: flex; align-items: center; }
+.history-error { margin: 0; padding: 12px 20px; color: #d78c37; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 180px; overflow: auto; }
+.history-delete-confirm { padding: 12px 20px; border-top: 1px solid var(--hairline); }
+.history-delete-confirm p { margin: 0 0 10px; }
+.history-delete-confirm .discard-button { margin-left: 8px; color: #de6560; }
+.snapshot-settings { border-top: 1px solid var(--hairline); padding-top: 14px; }
+.snapshot-settings > p { margin: 8px 0; color: var(--muted); font-size: 12px; }
+.snapshot-settings .history-error { padding: 0; color: #d78c37; }

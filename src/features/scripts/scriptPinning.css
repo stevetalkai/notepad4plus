@@ -1,0 +1,16 @@
+.script-pin-controls { row-gap: 8px; }
+.script-pin-control { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; color: var(--muted); }
+.script-pin-control input { width: 13px; height: 13px; margin: 0; accent-color: var(--script); }
+.script-pin-control:has(input:disabled), .script-shortcut-control:has(select:disabled) { opacity: .5; }
+.script-pin-hint { display: flex; align-items: center; gap: 5px; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.45; }
+.script-pin-hint svg { flex-shrink: 0; color: var(--run-script); }
+.script-pinned-toolbar-button { color: color-mix(in srgb, var(--run-script) 35%, var(--text)); background: transparent; }
+.script-pinned-toolbar-button svg { color: inherit; }
+.script-pinned-toolbar-button.is-selected { background: color-mix(in srgb, var(--run-script) 15%, transparent); }
+.script-pinned-toolbar-button:not(:disabled):hover { background: color-mix(in srgb, var(--run-script) 12%, transparent); }
+.script-pinned-toolbar-button:disabled { opacity: .4; }
+.script-pinned-run-dialog.app-dialog { width: min(430px, calc(100vw - 48px)); min-width: 0; padding: 20px; }
+.script-pinned-run-heading { display: flex; align-items: flex-start; gap: 12px; }
+.script-pinned-run-heading svg { flex-shrink: 0; margin-top: 2px; color: var(--run-script); }
+.script-pinned-run-heading h2 { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+.script-pinned-run-dialog p { margin: 12px 0 0; font-size: 12px; overflow-wrap: anywhere; }

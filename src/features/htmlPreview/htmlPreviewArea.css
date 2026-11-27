@@ -1,0 +1,19 @@
+/* Same pane metrics as the Markdown preview; the device preview owns its toolbar. */
+.html-preview-row { display: flex; flex: 1 1 0%; position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.html-preview-editor-group { display: flex; position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.html-preview-pane { display: flex; flex-direction: column; position: relative; min-width: 0; min-height: 0; overflow: hidden;
+  border-left: 1px solid var(--hairline); background: var(--canvas); }
+.html-preview-pane > .html-device-preview { flex: 1 1 0%; min-height: 0; padding-right: 40px; }
+.html-preview-resize-handle { position: relative; z-index: 5; flex: 0 0 12px; touch-action: none; cursor: col-resize;
+  background: linear-gradient(90deg, transparent, var(--hairline), transparent); }
+.html-preview-resize-handle::after { content: ''; position: absolute; top: 50%; left: 50%; width: 3px; height: 44px;
+  border-radius: 99px; background: var(--muted); opacity: .46; transform: translate(-50%, -50%); }
+.html-preview-resize-handle:hover::after, .html-preview-resize-handle:focus-visible::after,
+.is-html-resizing .html-preview-resize-handle::after { background: var(--focus); opacity: .8; }
+.is-html-resizing, .is-html-resizing * { cursor: col-resize !important; user-select: none !important; }
+.is-html-resizing iframe { pointer-events: none; }
+.html-preview-close { position: absolute; z-index: 6; top: 9px; right: 10px; display: inline-flex; align-items: center; justify-content: center;
+  width: 26px; height: 26px; padding: 0; border: 1px solid var(--hairline); border-radius: 999px; background: var(--control-surface); box-shadow: var(--control-shadow); color: var(--muted); }
+.html-preview-close:hover:not(:disabled) { background: var(--hover); color: var(--text); }
+.html-preview-error { position: absolute; left: 12px; right: 12px; bottom: 12px; margin: 0; padding: 8px 12px; border-radius: var(--radius-md);
+  background: var(--dialog); border: 1px solid var(--hairline); box-shadow: var(--popover-shadow); color: var(--danger, #b54444); font-size: 12px; }

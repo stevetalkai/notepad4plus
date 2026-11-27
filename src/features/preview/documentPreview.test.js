@@ -1,0 +1,35 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { DocumentSession } from '../documents/DocumentSession.js';
+import { annotationModel } from '../annotations/annotationTestSupport.js';
+import { StructuredPreviewController } from '../structuredPreview/StructuredPreviewController.js';
+import { documentPreviewKind, primaryPreviewEntry } from './previewTarget.js';
+
+test('JSON and Markdown share the window preference while large Markdown skips automatic preview and tab preview activates its real document', t => {
+  const session = new DocumentSession({ createBuffer: file => annotationModel(file.text, file.id), platform: {} });
+  const preview = new StructuredPreviewController(session, primaryPreviewEntry);
+  t.after(() => { preview.dispose(); session.dispose(); });
+  session.add({ id: 'json', name: 'first.json', text: '{}', path: null });
+  session.add({ id: 'markdown', name: 'second.mdx', text: '# Second', path: null });
+  const markdown = session.getBuffer('markdown'); markdown.performanceLarge = true;
+  markdown.getValueLength = () => 3 * 1024 * 1024; markdown.getLineCount = () => 60000;
+  preview.connect();
+  assert.deepEqual(preview.getSnapshot(), { enabled: false, available: false, documentId: null });
+  preview.close(); session.activate('json');
+  assert.equal(preview.getSnapshot().enabled, false);
+  session.activate('markdown'); assert.equal(preview.getSnapshot().enabled, false);
+  assert.equal(preview.toggle('json'), true); assert.equal(session.activeId, 'json');
+  assert.equal(preview.getSnapshot().enabled, true);
+  session.activate('markdown'); assert.equal(preview.getSnapshot().enabled, false);
+  assert.equal(session.getBuffer('markdown'), markdown);
+  session.getBuffer('json').performanceLarge = true;
+  assert.equal(primaryPreviewEntry(session, 'json'), null);
+  assert.equal(preview.toggle('json'), false); assert.equal(session.activeId, 'markdown');
+  session.add({ id: 'plain', name: 'plain.txt', text: 'plain', path: null });
+  assert.equal(preview.getSnapshot().available, false);
+  assert.equal(preview.toggle('markdown'), false); assert.equal(session.activeId, 'plain');
+  session.add({ id: 'mixed', name: 'mixed.md', text: '{}', path: null });
+  session.getBuffer('mixed').requestedLanguage = 'json';
+  assert.equal(documentPreviewKind(session.entries.get('mixed')), 'json');
+  assert.equal(primaryPreviewEntry(session).buffer, session.getBuffer('mixed'));
+});

@@ -1,0 +1,21 @@
+.keyboard-shortcuts-dialog { width: 540px; max-width: calc(100vw - 32px); height: 640px; max-height: calc(100vh - 32px); padding: 0; border-radius: var(--radius-xl); overflow: hidden; }
+.keyboard-shortcuts-dialog[open] { display: flex; flex-direction: column; }
+.keyboard-shortcuts-heading { display: flex; align-items: center; gap: 12px; padding: 18px 22px 14px; cursor: grab; }
+.keyboard-shortcuts-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; color: var(--focus); background: color-mix(in srgb, var(--focus) 12%, transparent); }
+.keyboard-shortcuts-heading > div { flex: 1; }
+.keyboard-shortcuts-heading h2 { margin: 0; font-size: 16px; font-weight: 600; }
+.keyboard-shortcuts-heading p { margin: 4px 0 0; color: var(--muted); font-size: 11px; }
+.keyboard-shortcuts-heading button, .keyboard-shortcuts-search button { display: grid; place-items: center; border: 0; padding: 4px; border-radius: var(--radius-sm); background: transparent; color: var(--muted); }
+.keyboard-shortcuts-search { display: flex; align-items: center; gap: 9px; margin: 0 22px 14px; padding: 8px 11px; border: 1px solid var(--border); border-radius: var(--radius-md); color: var(--muted); background: var(--canvas); }
+.keyboard-shortcuts-search:focus-within { border-color: var(--focus); box-shadow: 0 0 0 2px var(--ring); }
+.keyboard-shortcuts-search input { flex: 1; min-width: 0; border: 0; background: transparent; outline: none; color: var(--text); padding: 0; }
+.keyboard-shortcuts-list { flex: 1; min-height: 0; overflow: auto; padding: 8px 22px 16px; border-block: 1px solid var(--hairline); }
+.keyboard-shortcuts-list h3 { margin: 18px 0 8px; color: var(--muted); font-size: 10.5px; font-weight: 650; text-transform: uppercase; letter-spacing: .04em; }
+.keyboard-shortcuts-list section:first-child h3 { margin-top: 6px; }
+.keyboard-shortcuts-list dl { margin: 0; }
+.keyboard-shortcuts-row { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 34px; padding: 0 6px; border-radius: var(--radius-sm); font-size: 13px; }
+.keyboard-shortcuts-row:hover { background: color-mix(in srgb, var(--hover) 45%, transparent); }
+.keyboard-shortcuts-row dd { margin: 0; flex: 0 0 auto; }
+.keyboard-shortcuts-row kbd { display: inline-block; padding: 3px 8px; border: 1px solid var(--hairline); border-radius: 5px; color: var(--text); background: var(--surface-subtle); font: 11.5px ui-monospace, Menlo, Consolas, monospace; box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--border) 60%, transparent); }
+.keyboard-shortcuts-empty { padding: 50px 0; text-align: center; color: var(--muted); font-size: 13px; }
+.keyboard-shortcuts-footer { margin-top: 0; padding: 12px 22px; background: var(--toolbar); }
