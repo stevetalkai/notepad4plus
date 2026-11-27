@@ -1,8 +1,8 @@
-# notePad++++ — Windows 和 Linux 开源文本编辑器
+# notePad++++ — 适用于 macOS、Windows 和 Linux 的文本编辑器
 
 [English](README.md) · **简体中文**
 
-支持编辑最大 2 GiB 的文本文件、在整个文件夹中查找和替换文本，并在替换前自动备份文件。写 Markdown 时可以实时预览。本仓库提供 Windows 和 Linux 免费版源码。
+本仓库提供 notePad++++ 的 Windows 和 Linux 免费开源版。支持编辑最大 2 GiB 的文本文件、在整个文件夹中查找和替换文本，并在替换前自动备份文件。写 Markdown 时可以实时预览。
 
 ## 下载
 

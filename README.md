@@ -1,8 +1,8 @@
-# notePad++++ — Open-source text editor for Windows and Linux
+# notePad++++ — Text editor for macOS, Windows, and Linux
 
 **English** · [简体中文](README.zh-CN.md)
 
-Edit text files up to 2 GiB, replace text across folders with automatic backups, and preview Markdown as you write. This repository contains the source code for the free Windows and Linux edition.
+This repository contains the free, open-source Windows and Linux edition of notePad++++. Edit text files up to 2 GiB, replace text across folders with automatic backups, and preview Markdown as you write.
 
 ## Downloads
 
