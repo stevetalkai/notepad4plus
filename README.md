@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-This repository contains the free, open-source Windows and Linux edition of notePad++++. Edit text files up to 2 GiB, replace text across folders with automatic backups, and preview Markdown as you write.
+notePad++++ (also known as notePad4plus) is a Notepad++ alternative for Mac. This repository contains the free, open-source edition for Windows and Linux. Edit text files up to 2 GiB, replace text across folders with automatic backups, and preview Markdown as you write.
 
 ## Downloads
 

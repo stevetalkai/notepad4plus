@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**
 
-本仓库提供 notePad++++ 的 Windows 和 Linux 免费开源版。支持编辑最大 2 GiB 的文本文件、在整个文件夹中查找和替换文本，并在替换前自动备份文件。写 Markdown 时可以实时预览。
+本仓库提供 notePad++++（也叫 notePad4plus）的 Windows 和 Linux 免费开源版。支持编辑最大 2 GiB 的文本文件、在整个文件夹中查找和替换文本，并在替换前自动备份文件。写 Markdown 时可以实时预览。
 
 ## 下载
 
