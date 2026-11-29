@@ -7,7 +7,9 @@ notePad++++ (also known as notePad4plus) is a Notepad++ alternative for Mac. Thi
 ## Downloads
 
 - On **macOS**, download the app for free and purchase Pro in the app to unlock advanced features. [Explore notePad++++ for Mac](https://notepad-plus-plus-mac.com/en/) · **[Download on the Mac App Store](https://apps.apple.com/us/app/notepad-code-markdown/id6759166160?mt=12)**
-- On **Windows and Linux**, you can build the free edition from source. Installer links will appear here when available. [Build instructions](#development)
+- **Windows x64**: [Download Lite](https://github.com/stevetalkai/notepad4plus/releases/tag/v0.1.0-windows-lite.1).
+- **Linux amd64**: [Download the DEB preview](https://github.com/stevetalkai/notepad4plus/releases/tag/v0.1.0-deb.1), tested on Ubuntu 24.04 LTS and Debian 13.
+- [Build the Windows or Linux edition from source](#development).
 
 **Mac App Store rating snapshot** · 4.8 out of 5 from 611 ratings
 

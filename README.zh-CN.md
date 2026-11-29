@@ -7,7 +7,9 @@
 ## 下载
 
 - **macOS** 免费下载，可在应用内购买 Pro。[了解 notePad++++ Mac 版](https://notepad-plus-plus-mac.com) · **[从 Mac App Store 下载](https://apps.apple.com/us/app/notepad-code-markdown/id6759166160?mt=12)**
-- **Windows 和 Linux** 目前可以从源码构建。安装包发布后会在这里提供下载。[构建说明](#开发)
+- **Windows x64**：[下载 Lite 版](https://github.com/stevetalkai/notepad4plus/releases/tag/v0.1.0-windows-lite.1)。
+- **Linux amd64**：[下载 DEB 预览版](https://github.com/stevetalkai/notepad4plus/releases/tag/v0.1.0-deb.1)，已在 Ubuntu 24.04 LTS 和 Debian 13 测试。
+- [从源码构建 Windows 或 Linux 版](#开发)。
 
 **macOS 评分截图** · 4.8 / 5，611 个评分
 
